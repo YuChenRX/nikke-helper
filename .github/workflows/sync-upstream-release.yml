@@ -54,6 +54,7 @@ jobs:
           STRUCTURAL_FILES=(
             "assets/interface.json"
             ".github/workflows/install.yml"
+            ".gitattributes"
             "agent/go-service/taskersink/membership/memberdata.go"
             "scripts/check-desc.mjs"
           )
@@ -96,7 +97,7 @@ jobs:
 
             if [ -f tools/apply_fork_overrides.py ]; then
               python tools/apply_fork_overrides.py
-              git add -A assets/interface.json .github/workflows/install.yml || true
+              git add -A assets/interface.json .github/workflows/install.yml .gitattributes || true
             fi
 
             # 取上游的会员实现后回写离线 checkMembership，避免保留整份旧文件导致编译不过

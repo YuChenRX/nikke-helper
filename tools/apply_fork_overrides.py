@@ -3,6 +3,7 @@
 只做确定性、幂等的改写：
 - assets/interface.json：github 指向 fork 仓库（上游会写回自己的地址）
 - .github/workflows/install.yml：确保存在 contents/actions 写权限（同步工作流需要）
+- .gitattributes：在上游版本后补回 fork 的 merge=ours 规则（会员测试文件）
 """
 from __future__ import annotations
 
@@ -12,6 +13,10 @@ from pathlib import Path
 
 FORK_GITHUB = "https://github.com/YuChenRX/nikke-helper"
 PERMISSIONS = "permissions:\n  contents: write\n  actions: write\n"
+MERGE_OURS = (
+    "# fork 自有的会员离线测试：同步上游时自动保留本地版本，避免每次手工解冲突\n"
+    "agent/go-service/taskersink/membership/memberdata_test.go merge=ours\n"
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -83,8 +88,20 @@ def patch_packaging(path: Path) -> bool:
     return True
 
 
+def patch_gitattributes(path: Path) -> bool:
+    """上游与 fork 都改过此文件；取上游后补回 merge=ours，避免整点同步再冲突。"""
+    text = path.read_text(encoding="utf-8")
+    if "memberdata_test.go merge=ours" in text:
+        return False
+    path.write_text(text.rstrip("\n") + "\n\n" + MERGE_OURS, encoding="utf-8")
+    return True
+
+
 def main() -> int:
     changed = []
+    attributes = ROOT / ".gitattributes"
+    if attributes.exists() and patch_gitattributes(attributes):
+        changed.append(".gitattributes")
     interface = ROOT / "assets" / "interface.json"
     if interface.exists() and patch_interface(interface):
         changed.append(str(interface.relative_to(ROOT)))
