@@ -24,21 +24,22 @@ on:
       - "**.py"
       - "pyproject.toml"
       - "uv.lock"
-      - "update-and-start.ps1"
-      - "tools/updater-launcher/**"
   pull_request:
     branches:
       - "**"
     paths:
       - ".github/workflows/install.yml"
-      - "update-and-start.ps1"
       - "assets/**"
       - "agent/**"
-      - "tools/updater-launcher/**"
       - "**.py"
       - "pyproject.toml"
       - "uv.lock"
   workflow_dispatch:
+    inputs:
+      logo_theme:
+        description: "Logo 主题覆盖（auto 按规则表自动选择，default 为默认版，或填 schedule.json 中的主题名）"
+        type: string
+        default: "auto"
 
 jobs:
   meta:
@@ -47,6 +48,15 @@ jobs:
       - uses: actions/checkout@v5
         with:
           fetch-depth: 0
+      - name: Check for a release tag on this commit
+        id: release_tag
+        if: ${{ github.event_name == 'push' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
+        run: |
+          release_tags=$(git tag --list 'v*' --points-at HEAD)
+          if [[ -n "$release_tags" ]]; then
+            echo "skip_desktop=true" >> "$GITHUB_OUTPUT"
+            echo "A release tag points to this commit. Skipping the duplicate desktop build."
+          fi
       - id: set_tag
         run: |
           # 检查标签格式
@@ -77,6 +87,7 @@ jobs:
           echo is_release=$is_release | tee -a $GITHUB_OUTPUT
           echo is_prerelease=$is_prerelease | tee -a $GITHUB_OUTPUT
       - id: maafw
+        if: ${{ steps.release_tag.outputs.skip_desktop != 'true' }}
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PINNED: ${{ env.MAAFW_VERSION }}
@@ -98,15 +109,17 @@ jobs:
       is_release: ${{ steps.set_tag.outputs.is_release }}
       is_prerelease: ${{ steps.set_tag.outputs.is_prerelease }}
       maafw_version: ${{ steps.maafw.outputs.version }}
+      skip_desktop: ${{ steps.release_tag.outputs.skip_desktop }}
 
   install:
+    if: ${{ needs.meta.outputs.skip_desktop != 'true' }}
     needs: meta
     runs-on: ${{ matrix.os == 'win' && 'windows-latest' || (matrix.os == 'macos' &&
       'macos-latest' || 'ubuntu-latest') }}
     strategy:
       matrix:
-        os: [ win ]
-        arch: [ x86_64 ]
+        os: [ win, macos, linux ]
+        arch: [ x86_64, aarch64 ]
       fail-fast: false
 
     steps:
@@ -172,6 +185,9 @@ jobs:
           uv run --frozen --only-group install python tools/install.py --build-go-only ${{ needs.meta.outputs.tag }} ${{ matrix.os }} ${{ matrix.arch }}
 
       - name: Install
+        env:
+          MDA_LOGO_THEME: ${{ inputs.logo_theme || 'auto' }}
+          MDA_LOGO_MODE: release
         shell: bash
         run: |
           uv run --frozen --only-group install python tools/install.py ${{ needs.meta.outputs.tag }} ${{ matrix.os }} ${{ matrix.arch }}
@@ -186,8 +202,8 @@ jobs:
             # 先把 MXU 可执行文件统一落到最终命名，避免后续步骤改错目标文件
             if [[ "${{ matrix.os }}" == "win" ]]; then
               if [ -f "MXU/mxu.exe" ]; then
-                cp "MXU/mxu.exe" "install/alas-app.exe"
-                echo "Copied MXU executable to install/alas-app.exe"
+                cp "MXU/mxu.exe" "install/MDA.exe"
+                echo "Copied MXU executable to install/MDA.exe"
               fi
             else
               if [ -f "MXU/mxu" ]; then
@@ -207,33 +223,26 @@ jobs:
             echo "MXU directory not found, skipping MXU integration."
           fi
 
-      - name: Install app icon
+      - name: Render SVG to ICO
         if: matrix.os == 'win' && matrix.arch == 'x86_64'
+        env:
+          MDA_LOGO_THEME: ${{ inputs.logo_theme || 'auto' }}
+          MDA_LOGO_MODE: release
         shell: bash
         run: |
-          cp assets/nkas.ico install/logo.ico
-          cp update-and-start.ps1 install/update-and-start.ps1
-
-      - name: Build updater launcher
-        if: matrix.os == 'win' && matrix.arch == 'x86_64'
-        shell: pwsh
-        run: |
-          $csc = Join-Path $env:WINDIR "Microsoft.NET\Framework64\v4.0.30319\csc.exe"
-          if (!(Test-Path $csc)) {
-            throw "csc.exe not found: $csc"
-          }
-          & $csc /nologo /target:winexe /win32icon:assets\nkas.ico /out:install\alas.exe tools\updater-launcher\AlasLauncher.cs
+          uv run --frozen --only-group install python tools/render_logo.py --ico MDA.ico
+          cp MDA.ico install/logo.ico
 
       - name: Modify MXU exe icon
         if: matrix.os == 'win' && matrix.arch == 'x86_64'
         shell: bash
         run: |
           curl -L https://github.com/electron/rcedit/releases/download/v2.0.0/rcedit-x64.exe -o rcedit.exe
-          if [ -f "install/alas-app.exe" ]; then
-            ./rcedit.exe "install/alas-app.exe" --set-icon "assets/nkas.ico"
+          if [ -f "install/MDA.exe" ]; then
+            ./rcedit.exe "install/MDA.exe" --set-icon "MDA.ico"
             echo "MXU icon modified successfully"
           elif [ -f "install/mxu.exe" ]; then
-            ./rcedit.exe "install/mxu.exe" --set-icon "assets/nkas.ico"
+            ./rcedit.exe "install/mxu.exe" --set-icon "MDA.ico"
             echo "MXU icon modified successfully"
           else
             echo "MXU exe not found, skipping icon update."
@@ -250,14 +259,6 @@ jobs:
             echo "❌ interface.json NOT found"
             exit 1
           fi
-          if [[ "${{ matrix.os }}" == "win" && ! -f "install/alas.exe" ]]; then
-            echo "❌ alas.exe NOT found"
-            exit 1
-          fi
-          if [[ "${{ matrix.os }}" == "win" && ! -f "install/alas-app.exe" ]]; then
-            echo "❌ alas-app.exe NOT found"
-            exit 1
-          fi
 
       - uses: actions/upload-artifact@v6
         with:
@@ -270,7 +271,7 @@ jobs:
     needs: meta
     runs-on: ubuntu-latest
     outputs:
-      release_body: ${{ steps.release-body.outputs.content }}
+      release_body: ${{ steps.git-cliff.outputs.content }}
     steps:
       - name: Checkout
         uses: actions/checkout@v5
@@ -291,39 +292,6 @@ jobs:
           OUTPUT: CHANGES.md
           GITHUB_REPO: ${{ github.repository }}
 
-      - name: Append commit summary
-        id: release-body
-        shell: bash
-        run: |
-          current="${{ needs.meta.outputs.tag }}"
-          target="$current"
-          if ! git rev-parse --verify -q "${target}^{commit}" >/dev/null; then
-            target="HEAD"
-          fi
-          previous="$(git describe --tags --match 'v*' --abbrev=0 "${target}^" 2>/dev/null || true)"
-
-          {
-            cat CHANGES.md
-            echo
-            echo "## 更新信息"
-            echo
-            if [ -n "$previous" ]; then
-              echo "从 \`$previous\` 到 \`$current\`："
-              echo
-              git log --no-merges --max-count=100 --pretty=format:'- %s (%h)' "$previous..$target"
-            else
-              echo "当前版本提交："
-              echo
-              git log --no-merges --max-count=100 --pretty=format:'- %s (%h)' "$target"
-            fi
-            echo
-          } > RELEASE_BODY.md
-
-          {
-            echo "content<<EOF"
-            cat RELEASE_BODY.md
-            echo "EOF"
-          } >> "$GITHUB_OUTPUT"
   release:
     if: ${{ needs.meta.outputs.is_release == 'true' }}
     needs: [ meta, install, changelog ]
