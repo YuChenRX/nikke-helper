@@ -33,7 +33,7 @@ python -m unittest tools.verify.test_sync_permissions -v
 | ------------------ | ----------------------------------------------------------- | ------------------------------ | ------------------------------------------------------------------ |
 | fork 自有          | `agent/go-service/taskersink/membership/memberdata_test.go` | 保留 fork 版本                 | 测试约束的是离线会员行为，上游没有这条路径                         |
 | 结构文件           | `assets/interface.json`                                     | 取上游后回写                   | 需要 fork 的 `github` 地址，且不能带回 `mirrorchyan_rid`           |
-| 工作流 | `.github/workflows/` | 保留本仓库版本 | 包含无冲突的变更 |
+| 工作流             | `.github/workflows/`                                        | 保留本仓库版本                 | 包含无冲突的变更                                                   |
 | 结构文件           | `agent/go-service/taskersink/membership/memberdata.go`      | 取上游后回写 `checkMembership` | 上游的超时预算、缓存回退、新增字段要保留，只把会员校验换回离线实现 |
 | 结构文件           | `scripts/check-desc.mjs`                                    | 直接取上游                     | desc 护栏由上游持续加规则，fork 不保留旧版                         |
 | 上游所有的资源路径 | `assets/resource/pipeline/**`、`assets/resource/model/**`   | 直接取上游                     | fork 在这两处没有定制；不兜底会让整点同步小时级反复失败            |
