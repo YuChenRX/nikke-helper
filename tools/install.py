@@ -7,7 +7,7 @@ import subprocess
 import sys
 import json
 
-from configure import configure_ocr_model
+from configure import configure_ocr_model, verify_ocr_model
 
 if __package__:
     from .generate_zh_tw import generate_zh_tw
@@ -71,13 +71,14 @@ def install_deps():
 
 def install_resource():
 
-    configure_ocr_model()
+    configure_ocr_model(working_dir / "assets")
 
     shutil.copytree(
         working_dir / "assets" / "resource",
         install_path / "resource",
         dirs_exist_ok=True,
     )
+    verify_ocr_model(install_path / "resource/model/ocr")
     shutil.copytree(
         working_dir / "assets" / "tasks",
         install_path / "tasks",
