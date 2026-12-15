@@ -48,12 +48,11 @@ jobs:
 
           # 结构文件：优先采用上游版本，合并后再回写 fork 定制
           #   interface.json  = github 指向 fork 仓库
-          #   install.yml     = 保留 contents/actions 写权限（同步推送需要）
+          # 工作流由 fork 独立维护，远端合并只同步其他路径。
           #   memberdata.go   = 取上游结构（超时预算、缓存回退、新增字段），再回写离线 checkMembership
           #   check-desc.mjs  = 上游 desc 护栏持续加规则（如 C6）， fork 不应保留旧版
           STRUCTURAL_FILES=(
             "assets/interface.json"
-            ".github/workflows/install.yml"
             ".gitattributes"
             "agent/go-service/taskersink/membership/memberdata.go"
             "scripts/check-desc.mjs"
@@ -66,9 +65,9 @@ jobs:
             "assets/resource/model/"
           )
 
-          if git merge --no-edit upstream/main; then
-            echo "合并干净，无冲突"
-          else
+          # 禁止快进和自动提交，确保无冲突的工作流变更也在提交前被排除。
+          if ! git merge --no-ff --no-commit upstream/main; then
+            git rev-parse --verify MERGE_HEAD >/dev/null || exit 1
             echo "合并出现冲突，尝试按白名单处理："
             for f in "${KNOWN_FORK_FILES[@]}"; do
               if git diff --name-only --diff-filter=U -- "$f" | grep -q .; then
@@ -95,6 +94,7 @@ jobs:
               done <<< "$(git diff --name-only --diff-filter=U -- "$prefix*")"
             done
 
+            git restore --source="$before" --staged --worktree -- .github/workflows/
             if [ -f tools/apply_fork_overrides.py ]; then
               python tools/apply_fork_overrides.py
               git add -A assets/interface.json .github/workflows/install.yml .gitattributes || true
@@ -106,7 +106,12 @@ jobs:
               git add -A agent/go-service/taskersink/membership/memberdata.go || true
             fi
 
-            remaining="$(git diff --name-only --diff-filter=U || true)"
+          fi
+
+          if git rev-parse --verify -q MERGE_HEAD >/dev/null; then
+            git restore --source="$before" --staged --worktree -- .github/workflows/
+            git diff --cached --exit-code "$before" -- .github/workflows/
+            remaining="$(git diff --name-only --diff-filter=U)"
             if [ -n "$remaining" ]; then
               echo "::error::存在未处理的合并冲突，需要人工解决："
               echo "$remaining"
@@ -118,6 +123,9 @@ jobs:
 
           after=$(git rev-parse HEAD)
           echo "changed=$([ "$before" != "$after" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+          publish=false
+          if ! git diff --quiet "$before" "$after" --; then publish=true; fi
+          echo "publish=$publish" >> "$GITHUB_OUTPUT"
           echo "sha=$(git rev-parse --short HEAD)" >> "$GITHUB_OUTPUT"
 
       - name: Push branch
@@ -127,7 +135,7 @@ jobs:
           git push origin HEAD:main
 
       - name: Create release tag
-        if: steps.merge.outputs.changed == 'true'
+        if: steps.merge.outputs.publish == 'true'
         id: tag
         run: |
           patch=$((10#$(date -u +%H%M)))
@@ -138,7 +146,7 @@ jobs:
 
       # PAT 推送标签会自动触发 install；默认令牌才需要显式 dispatch。
       - name: Trigger release build
-        if: steps.merge.outputs.changed == 'true' && env.HAS_SYNC_TOKEN != 'true'
+        if: steps.merge.outputs.publish == 'true' && env.HAS_SYNC_TOKEN != 'true'
         run: gh workflow run install.yml --repo "$GITHUB_REPOSITORY" --ref "${{ steps.tag.outputs.tag }}"
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

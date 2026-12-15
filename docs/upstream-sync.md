@@ -15,25 +15,15 @@ without workflows permission
 
 ## 持续自动同步
 
-在 fork 的 Settings → Secrets and variables → Actions 中配置仓库 secret `UPSTREAM_SYNC_TOKEN`：
+`.github/workflows/` 由本仓库独立维护。同步使用 `git merge --no-ff --no-commit`，提交前从合并前的本仓库版本还原整个工作流目录。上游新增、修改、删除的工作流均不会进入最终文件树。需要引入上游构建变化时单独审查。
 
-- 优先使用仅授权本 fork 的 fine-grained PAT，授予 **Contents: Read and write** 与 **Workflows: Read and write**。
-- 如使用 classic PAT，需 `workflow` scope 及适用的仓库写入 scope（公开仓库可用 `public_repo`）。
-- 不要把令牌写入源码、日志或聊天。令牌的权限和有效期由仓库所有者管理。
-
-配置后 checkout 和 Git 推送使用专用令牌，标签推送会自然触发 `install.yml`，不再额外 dispatch 同一标签的构建。未配置时仍使用默认令牌：纯资源/代码更新可正常同步，涉及工作流则提前输出明确错误，不丢弃上游工作流，也不悄悄跳过更新。
+只有工作流发生变化时，推送合并记录以保留祖先关系，跳过发布标签和打包。其他代码或资源发生变化时照常发布。默认令牌即可执行日常同步，仍保留推送前的工作流差异检查。
 
 本地可运行权限检查的回归测试：
 
 ```powershell
 python -m unittest tools.verify.test_sync_permissions -v
 ```
-
-## 不配置令牌的一次性处理
-
-也可在本地合并上游、验证后，由用户用具有工作流写权限的身份推送到 fork。推送成功后，默认 Actions 令牌可以继续同步不涉及工作流文件的更新；将来再次出现工作流变更，仍需手动处理或配置专用令牌。
-
-本地 commit 不会自动推送。仅修改本地文件不能修复远端正在运行的旧工作流；需由用户确认推送后才会生效。
 
 ## 冲突自动处置清单
 
@@ -43,7 +33,7 @@ python -m unittest tools.verify.test_sync_permissions -v
 | ------------------ | ----------------------------------------------------------- | ------------------------------ | ------------------------------------------------------------------ |
 | fork 自有          | `agent/go-service/taskersink/membership/memberdata_test.go` | 保留 fork 版本                 | 测试约束的是离线会员行为，上游没有这条路径                         |
 | 结构文件           | `assets/interface.json`                                     | 取上游后回写                   | 需要 fork 的 `github` 地址，且不能带回 `mirrorchyan_rid`           |
-| 结构文件           | `.github/workflows/install.yml`                             | 取上游后回写                   | 需要 `contents/actions` 写权限、去安卓作业、单包打包               |
+| 工作流 | `.github/workflows/` | 保留本仓库版本 | 包含无冲突的变更 |
 | 结构文件           | `agent/go-service/taskersink/membership/memberdata.go`      | 取上游后回写 `checkMembership` | 上游的超时预算、缓存回退、新增字段要保留，只把会员校验换回离线实现 |
 | 结构文件           | `scripts/check-desc.mjs`                                    | 直接取上游                     | desc 护栏由上游持续加规则，fork 不保留旧版                         |
 | 上游所有的资源路径 | `assets/resource/pipeline/**`、`assets/resource/model/**`   | 直接取上游                     | fork 在这两处没有定制；不兜底会让整点同步小时级反复失败            |
