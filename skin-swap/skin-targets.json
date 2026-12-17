@@ -989,8 +989,8 @@
           "sha256": "23e35e65fceb8bac6c1eebb7bc9e6449432fea47d9a2bb1a538ba7b4d4f75aba",
           "bundle_key": "spotskillcutscene_assets_c511_00_cut_scene_35f8e04e9d9ad536442520009c09f3bf.bundle",
           "source": "work/research/burst_c511/repaired/applied.json",
-          "runtime_verified": false,
-          "runtime_status": "待实机确认"
+          "runtime_verified": true,
+          "runtime_status": "用户确认演出正常"
         },
         "sd-character": {
           "operation": "已回退到更新后的官方基线（大厅加载异常）",
@@ -1023,9 +1023,10 @@
           "state": "字幕已指向皮肤键 8/8 行，日文文本齐全"
         },
         "burst": {
-          "status": "待实机确认（层级已修复）",
-          "runtime_verified": false,
-          "feedback": "迁移残留的 6 个 Transform 未登记在父节点子表，加载期重建层级会读空指针；已接回父节点并整包读回"
+          "status": "实机确认通过",
+          "runtime_verified": true,
+          "feedback": "用户实机确认：修复后的层级加载正常，大招演出可播放",
+          "evidence": "work/research/burst_c511/repaired/applied.json"
         },
         "sd-character": {
           "status": "实机失败（小人不动），已回退",
