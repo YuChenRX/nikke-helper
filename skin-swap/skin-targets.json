@@ -1,0 +1,2151 @@
+{
+  "说明": "目标编号来自既有记录；实际投放和实机确认单独记录。Emilia不再新增替换，已有写入尚未要求恢复。",
+  "targets": [
+    {
+      "character": "c162",
+      "name": "米哈拉：羁绊锁链",
+      "skin": "01",
+      "invalidated_history": {
+        "combat": {
+          "installed_skin": "01",
+          "aim_hd": "written_readback_verified",
+          "cover_hd": "written_readback_verified",
+          "runtime_verified": false
+        },
+        "subtitle": {
+          "rows": 8
+        },
+        "voice_ja": "已换"
+      },
+      "current_status": "待重新核验，历史成功状态作废",
+      "current_evidence": {
+        "standing/hd": {
+          "operation": "付费立绘已安装，CAB 与入口一致；文件验证通过，实机未确认",
+          "rollback_recorded": false,
+          "runtime_verified": false,
+          "source": "work/research/c162_paid_rebuild/layout/applied.json",
+          "previous_feedback": "此前默认立绘显示正常，不适用于本次付费候选"
+        },
+        "standing/normal": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "f88cc9b809af2e1f73ee6fe74a294205ac11fa4b6016b513a6e923c3249b05b3",
+          "bundle_key": "spinestandingprefabgroup(hd)_assets_spine/standing/c162/00_normal_7b22d8efffdb814f49c97f08cf42e19d.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c162_standing_normal_ext_20261125_231630_215005.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c162\\standing_normal\\nikke_helper_c162_01_standing_normal_e3b0c44298fc1c149afb.resS",
+          "rollback_recorded": true
+        },
+        "combat/aim_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        },
+        "combat/cover_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        },
+        "icon-mini/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "353ef5147cb2c2b3cf0bc0f2fdf2475c9ec9eb033805c64c38aab4b67c1c8223",
+          "bundle_key": "icons-char-mi(hd)_assets_mi_c162_00_s_634fee113b19ef7c81c6b530221e6aa2.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c162_icon_mini_hd_ext_20261125_223952_184815.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c162\\icon-mini_hd\\nikke_helper_c162_01_icon-mini_hd_d394203927904a64a9b8.resS",
+          "rollback_recorded": true
+        },
+        "combat/physics": "本轮已配套投放：aim(合并)、cover；未覆盖 aim-shooting: 目标配置最长排版仍超出默认长度，不能等长替换",
+        "subtitle": "字幕已指向皮肤键 8/8 行，日文文本齐全",
+        "icon-full/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "c82e1c3eba7c3ed7a918f302a3e0c91296e648661544ff079fe9a4183cfe33b6",
+          "bundle_key": "icons-char-full(hd)_assets_c162_00_d989420e9d07bc92351262b133da8488.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c162_icon_full_hd_ext_20261125_225503_318063.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c162\\icon-full_hd\\nikke_helper_c162_01_icon-full_hd_f9f24ad048d453bab6de.resS",
+          "rollback_recorded": true
+        },
+        "sd-character": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "91ed4e694969efdd18bc00da2398232c45365eb68b440be5e67c53343758258b",
+          "bundle_key": "sdcharacters_assets_c162_00_var_b359216b2b19e069ea7d2a940f20c040.bundle",
+          "external_stream": "E:\\game\\nikke\\NIKKE\\game\\NIKKE_Data\\nikke_helper_c162_01_sdm_ac434644b774848ae9a8.resS",
+          "external_sha256": "ac434644b774848ae9a8ebb1041f41312be891f9e40721006b2c70a8af4f022b",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c162_sd_model_external_20261116_221846_282784.json",
+          "source": "work/research/sd_model_external/c162_01/layout/applied.json",
+          "runtime_verified": false,
+          "note": "仅模型；SD动画未替换（容量不足），动作仍为默认",
+          "rollback_recorded": true
+        }
+      },
+      "runtime_results": {
+        "combat": {
+          "physics_pairing": {
+            "operation": "默认入口战斗弹簧参数已换成目标皮肤版本",
+            "poses": [
+              "aim(合并)",
+              "cover"
+            ],
+            "backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
+            "evidence": "work/research/physics_repair_all/build_report.json",
+            "runtime_verified": false
+          }
+        },
+        "subtitle": {
+          "state": "字幕已指向皮肤键 8/8 行，日文文本齐全"
+        },
+        "icon-full/hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "sd-character": {
+          "status": "实机失败（小人不动），已回退",
+          "runtime_verified": false,
+          "feedback": "只换模型不换动画会导致小人完全不动，模型与动画必须成套替换"
+        },
+        "combat/aim_hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "combat/cover_hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "icon-mini/hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "standing/hd": {
+          "status": "实机失败（大厅卡住），已回退",
+          "runtime_verified": false,
+          "feedback": "立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线"
+        },
+        "standing/normal": {
+          "status": "实机失败（大厅卡住），已回退",
+          "runtime_verified": false,
+          "feedback": "立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线"
+        }
+      },
+      "blocked": {
+        "sd-character": "SD 动画装不下私有容量；单独换模型会让小人不动（已实测），需与动画成套"
+      },
+      "user_feedback_current": "立绘原版，攻击正确，头像正确",
+      "invalidated_history_note": "旧替换记录键已随版本失效，本次为新键下的重新安装"
+    },
+    {
+      "character": "c222",
+      "name": "红莲",
+      "skin": "01",
+      "invalidated_history": {
+        "combat": {
+          "installed_skin": "01",
+          "aim_hd": "written_readback_verified",
+          "cover_hd": "written_readback_verified",
+          "runtime_verified": false
+        },
+        "subtitle": {
+          "rows": 8
+        },
+        "voice_ja": "已换"
+      },
+      "current_status": "待重新核验，历史成功状态作废",
+      "current_evidence": {
+        "standing/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "b5a91e3c050dfc5da9e6f9bf46f30678d6b66a1aaac07486c93154b3c30b6c9b",
+          "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c222/00_hd_a515c4809cd3481ff3b1418e722d8fe5.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c222_standing_hd_ext_20261125_231755_967556.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c222\\standing_hd\\nikke_helper_c222_01_standing_hd_58e329ef5a825acb42cb.resS",
+          "rollback_recorded": true
+        },
+        "standing/normal": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "bc4c749d01f967af43cd6dba4803548faf110ba479a4e7a911b55b6d1b52e600",
+          "bundle_key": "spinestandingprefabgroup(hd)_assets_spine/standing/c222/00_normal_94b0b664df7245f5612d4135e4e78106.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c222_standing_normal_ext_20261125_231811_025809.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c222\\standing_normal\\nikke_helper_c222_01_standing_normal_e3b0c44298fc1c149afb.resS",
+          "rollback_recorded": true
+        },
+        "combat/aim_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        },
+        "combat/cover_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        },
+        "icon-mini/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "d85210383abe1d1a716e2eed8604782bb33a266a2a7d0ea6de526ad49302d1c9",
+          "bundle_key": "icons-char-mi(hd)_assets_mi_c222_00_s_229d2eb6fdf2d726ca11a37e7cb9fcaf.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c222_icon_mini_hd_ext_20261125_224026_923936.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c222\\icon-mini_hd\\nikke_helper_c222_01_icon-mini_hd_74faaab99813ee565b9d.resS",
+          "rollback_recorded": true
+        },
+        "icon-full/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "ab00f7a5d4acd3135e7f38808876e5241d94bb5908c522c082a0ae59d64efed5",
+          "bundle_key": "icons-char-full(hd)_assets_c222_00_da6286d2c794e30fd56299e331e846e6.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c222_icon_full_hd_ext_20261125_225521_099663.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c222\\icon-full_hd\\nikke_helper_c222_01_icon-full_hd_52da56a76bdb1e877a7c.resS",
+          "rollback_recorded": true
+        },
+        "combat/physics": "本轮已配套投放：aim；未覆盖 cover: 分片压缩容量不足，保留默认配置；aim-shooting: 分片压缩容量不足，保留默认配置",
+        "subtitle": "字幕已指向皮肤键 8/8 行，日文文本齐全",
+        "sd-character": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "aedf1ff4c5d2e456a367d09fd072edc9dc5106cf794386db9af9858b607ee6bf",
+          "bundle_key": "sdcharacters_assets_c222_00_var_e93bc721d4672fa7c54e1ab00c3f5970.bundle",
+          "external_stream": "E:\\game\\nikke\\NIKKE\\game\\NIKKE_Data\\nikke_helper_c222_01_sdm_58431d8136293348b534.resS",
+          "external_sha256": "58431d8136293348b5347dc6c26acc4733bb8db05b15fe631bfe47f191a78f57",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c222_sd_model_external_20261116_221852_168021.json",
+          "source": "work/research/sd_model_external/c222_01/layout/applied.json",
+          "runtime_verified": false,
+          "note": "仅模型；SD动画未替换（容量不足），动作仍为默认",
+          "rollback_recorded": true
+        }
+      },
+      "runtime_results": {
+        "combat": {
+          "physics_pairing": {
+            "operation": "默认入口战斗弹簧参数已换成目标皮肤版本",
+            "poses": [
+              "aim"
+            ],
+            "backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
+            "evidence": "work/research/physics_repair_all/build_report.json",
+            "runtime_verified": false
+          }
+        },
+        "subtitle": {
+          "state": "字幕已指向皮肤键 8/8 行，日文文本齐全"
+        },
+        "sd-character": {
+          "status": "实机失败（小人不动），已回退",
+          "runtime_verified": false,
+          "feedback": "只换模型不换动画会导致小人完全不动，模型与动画必须成套替换"
+        },
+        "combat/aim_hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "combat/cover_hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "icon-mini/hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "icon-full/hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "standing/hd": {
+          "status": "实机失败（大厅卡住），已回退",
+          "runtime_verified": false,
+          "feedback": "立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线"
+        },
+        "standing/normal": {
+          "status": "实机失败（大厅卡住），已回退",
+          "runtime_verified": false,
+          "feedback": "立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线"
+        }
+      },
+      "blocked": {
+        "sd-character": "SD 动画装不下私有容量；单独换模型会让小人不动（已实测），需与动画成套"
+      }
+    },
+    {
+      "character": "c225",
+      "name": "红莲：暗影",
+      "skin": "01",
+      "invalidated_history": {
+        "combat": {
+          "installed_skin": "01",
+          "aim_hd": "written_readback_verified",
+          "cover_hd": "written_readback_verified",
+          "runtime_verified": false
+        },
+        "subtitle": {
+          "rows": 8
+        },
+        "voice_ja": "已换"
+      },
+      "current_status": "待重新核验，历史成功状态作废",
+      "current_evidence": {
+        "standing/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "3a25e4b800a83ba00f19fbdebc5fe788f879ef262c7d57a09cacbf080d33528e",
+          "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c225/00_hd_7004f7488f71f97e7ae4ac730576e510.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c225_standing_hd_ext_20261125_231917_787764.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c225\\standing_hd\\nikke_helper_c225_01_standing_hd_e2999926277421fa64b9.resS",
+          "rollback_recorded": true
+        },
+        "standing/normal": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "45b63806e69725032c8d7120c24d9353a7f03f30ced095ad99c9bcdd9e63df23",
+          "bundle_key": "spinestandingprefabgroup(hd)_assets_spine/standing/c225/00_normal_422ade385578369997b0672cfbec19db.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c225_standing_normal_ext_20261125_231938_527614.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c225\\standing_normal\\nikke_helper_c225_01_standing_normal_e3b0c44298fc1c149afb.resS",
+          "rollback_recorded": true
+        },
+        "combat/aim_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        },
+        "combat/cover_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        },
+        "icon-mini/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "d4036623700ad73c908e8f066f24957cebe278076df6de8618031c99713c468e",
+          "bundle_key": "icons-char-mi(hd)_assets_mi_c225_00_s_e58500bed54680d6546a1361eab95e6b.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c225_icon_mini_hd_ext_20261125_224136_089483.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c225\\icon-mini_hd\\nikke_helper_c225_01_icon-mini_hd_b412b995c2674bbfe682.resS",
+          "rollback_recorded": true
+        },
+        "combat/physics": "本轮已配套投放：cover(合并)；未覆盖 aim: 分片压缩容量不足，保留默认配置；aim-shooting: 分片压缩容量不足，保留默认配置",
+        "subtitle": "字幕已指向皮肤键 8/8 行，日文文本齐全",
+        "burst": {
+          "operation": "已安装并通过整包与外置流读回",
+          "sha256": "1e2abcee4480a4c5ffa4d6f98c7292058ef403efb73b61d5996afcee72b3e80e",
+          "bundle_key": "spotskillcutscene_assets_c225_00_cut_scene_fa9bbf5afb6a74cfadcc268a537715b2.bundle",
+          "source": "work/research/burst_c225/embedded_shader/large_first/preload_full/mesh_stream/layout/applied.json",
+          "runtime_verified": false,
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c225_burst_fixed_20261203_230241_903033.json",
+          "rollback_recorded": false
+        },
+        "icon-full/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "555b2164ae73762e4ad1080396c3131b520a370ce27a5058b7b8b7b8bd6ef3fc",
+          "bundle_key": "icons-char-full(hd)_assets_c225_00_135096d10b2ea0de41c1e82630ea5356.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c225_icon_full_hd_ext_20261125_225608_052431.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c225\\icon-full_hd\\nikke_helper_c225_01_icon-full_hd_a73ae8385fdefbe26b6b.resS",
+          "rollback_recorded": true
+        }
+      },
+      "runtime_results": {
+        "combat": {
+          "physics_pairing": {
+            "operation": "默认入口战斗弹簧参数已换成目标皮肤版本",
+            "poses": [
+              "cover(合并)"
+            ],
+            "backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
+            "evidence": "work/research/physics_repair_all/build_report.json",
+            "runtime_verified": false
+          }
+        },
+        "subtitle": {
+          "state": "字幕已指向皮肤键 8/8 行，日文文本齐全"
+        },
+        "burst": {
+          "status": "待实机确认",
+          "runtime_verified": false,
+          "feedback": "固定槽及两份外置流已核验，待触发大招确认演出、特效和声音"
+        },
+        "icon-full/hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "combat/aim_hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "combat/cover_hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "icon-mini/hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "standing/hd": {
+          "status": "实机失败（大厅卡住），已回退",
+          "runtime_verified": false,
+          "feedback": "立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线"
+        },
+        "standing/normal": {
+          "status": "实机失败（大厅卡住），已回退",
+          "runtime_verified": false,
+          "feedback": "立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线"
+        }
+      },
+      "blocked": {}
+    },
+    {
+      "character": "c262",
+      "name": "莉芙拉利奥",
+      "skin": "01",
+      "invalidated_history": {
+        "subtitle": {
+          "rows": 8
+        },
+        "voice_ja": "已换"
+      },
+      "current_status": "待重新核验，历史成功状态作废",
+      "user_feedback": "字幕疑似与语音不匹配",
+      "current_evidence": {
+        "subtitle": "字幕已指向皮肤键 8/8 行，日文文本齐全",
+        "runtime_verified": false,
+        "standing/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "25c4e36ce524c52c5d5ab45187c25bfaedf2ab2e72cd3ebca2bb8eae046ff3af",
+          "runtime_verified": false,
+          "source": "work/research/fill_available/report.json + report_extra.json",
+          "rollback_recorded": true
+        },
+        "standing/normal": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "48524c6a4199a6cba10ad8b071ffb3ddbb9e57f5cf3f6d06327b9020cc071be7",
+          "bundle_key": "spinestandingprefabgroup(hd)_assets_spine/standing/c262/00_normal_53519dd948738f5e3949f87aa9f48d24.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c262_standing_normal_ext_20261125_234053_160500.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c262\\standing_normal\\nikke_helper_c262_01_standing_normal_e3b0c44298fc1c149afb.resS",
+          "rollback_recorded": true
+        },
+        "combat/aim_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        },
+        "combat/cover_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        },
+        "icon-mini/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "07a04bc735bdc352a7dd4df6e95795f3155edf2165469bf03e5ac50856c949c5",
+          "bundle_key": "icons-char-mi(hd)_assets_mi_c262_00_s_9c5959a9d9bceb71f18aad8b31c699ed.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c262_icon_mini_hd_ext_20261125_224224_502830.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c262\\icon-mini_hd\\nikke_helper_c262_01_icon-mini_hd_8225127ae9e35f014a2d.resS",
+          "rollback_recorded": true
+        },
+        "icon-full/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "0e046eb8285c439362f14f4a80e4c9b870749a3751aa2b8e52dd8bf8d96078ca",
+          "bundle_key": "icons-char-full(hd)_assets_c262_00_f28c204fb9f96ae90cff12416b93609e.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c262_icon_full_hd_ext_20261125_225624_408944.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c262\\icon-full_hd\\nikke_helper_c262_01_icon-full_hd_b9f803090a4eee92915f.resS",
+          "rollback_recorded": true
+        },
+        "combat/physics": "本轮已配套投放：aim、cover；未覆盖 aim-shooting: 目标配置最长排版仍超出默认长度，不能等长替换",
+        "sd-character": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "617d65558a59bb4c4056c289e2a8d6273d60576fff1fc4baedfb477a2fc3b68c",
+          "bundle_key": "sdcharacters_assets_c262_00_var_56defb81f23463861d4f6ccac6f103b4.bundle",
+          "external_stream": "E:\\game\\nikke\\NIKKE\\game\\NIKKE_Data\\nikke_helper_c262_01_sdm_4aae30143b9ebec14508.resS",
+          "external_sha256": "4aae30143b9ebec14508628076bcac6953e86900d44ca8e44569fd3b794394d5",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c262_sd_model_external_20261116_221904_435047.json",
+          "source": "work/research/sd_model_external/c262_01/layout/applied.json",
+          "runtime_verified": false,
+          "note": "仅模型；SD动画未替换（容量不足），动作仍为默认",
+          "rollback_recorded": true
+        }
+      },
+      "runtime_results": {
+        "combat": {
+          "physics_pairing": {
+            "operation": "默认入口战斗弹簧参数已换成目标皮肤版本",
+            "poses": [
+              "aim",
+              "cover"
+            ],
+            "backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
+            "evidence": "work/research/physics_repair_all/build_report.json",
+            "runtime_verified": false
+          }
+        },
+        "subtitle": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "standing/normal": {
+          "status": "实机失败（大厅卡住），已回退",
+          "runtime_verified": false,
+          "feedback": "立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线"
+        },
+        "sd-character": {
+          "status": "实机失败（小人不动），已回退",
+          "runtime_verified": false,
+          "feedback": "只换模型不换动画会导致小人完全不动，模型与动画必须成套替换"
+        },
+        "combat/aim_hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "combat/cover_hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "icon-mini/hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "icon-full/hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        }
+      },
+      "blocked": {
+        "subtitle": "付费音频已就位，但反应表字幕文本与音频不一致，属数据层未解，不重复回退",
+        "sd-character": "SD 动画装不下私有容量；单独换模型会让小人不动（已实测），需与动画成套"
+      }
+    },
+    {
+      "character": "c321",
+      "name": "玛律恰那",
+      "skin": "01",
+      "invalidated_history": {
+        "combat": {
+          "installed_skin": "01",
+          "aim_hd": "written_readback_verified",
+          "cover_hd": "written_readback_verified",
+          "runtime_verified": false
+        },
+        "subtitle": {
+          "rows": 8
+        },
+        "voice_ja": "已换"
+      },
+      "current_status": "待重新核验，历史成功状态作废",
+      "current_evidence": {
+        "standing/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "cb162ccdb19e98d36cc3c061e0eba474a8fa11d383a7c1584bcdd0942801bc24",
+          "runtime_verified": false,
+          "source": "work/research/fill_available/report.json + report_extra.json",
+          "rollback_recorded": true
+        },
+        "standing/normal": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "4679c8a63226068fed27bf829d3e5ef90c12a242f865e1e9354f190dc9860cf4",
+          "bundle_key": "spinestandingprefabgroup(hd)_assets_spine/standing/c321/00_normal_81497cf47e0937cbb58af4830c07f8fe.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c321_standing_normal_ext_20261125_234448_219456.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c321\\standing_normal\\nikke_helper_c321_01_standing_normal_e3b0c44298fc1c149afb.resS",
+          "rollback_recorded": true
+        },
+        "combat/aim_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        },
+        "combat/cover_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        },
+        "icon-mini/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "b4125ee9ee6fee78ef5971a571a6f1dfd6448bb27ffe34862243c4a50c902768",
+          "bundle_key": "icons-char-mi(hd)_assets_mi_c321_00_s_3d013ce9dbad3658f408dd885234c591.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c321_icon_mini_hd_ext_20261125_224416_279193.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c321\\icon-mini_hd\\nikke_helper_c321_01_icon-mini_hd_e4fefa348eb7fc6d75a4.resS",
+          "rollback_recorded": true
+        },
+        "icon-full/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "d7b3e6f78b1698324b87274656d3045fd89d9877a840c55725008347ceb4d151",
+          "bundle_key": "icons-char-full(hd)_assets_c321_00_c6cec2ebfbd317eb216587b90cf89795.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c321_icon_full_hd_ext_20261125_225708_834478.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c321\\icon-full_hd\\nikke_helper_c321_01_icon-full_hd_89c81b14ad1c5224a18e.resS",
+          "rollback_recorded": true
+        },
+        "combat/physics": "本轮已配套投放：cover(合并)",
+        "subtitle": "字幕已指向皮肤键 8/8 行，日文文本齐全"
+      },
+      "runtime_results": {
+        "combat": {
+          "physics_pairing": {
+            "operation": "默认入口战斗弹簧参数已换成目标皮肤版本",
+            "poses": [
+              "cover(合并)"
+            ],
+            "backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
+            "evidence": "work/research/physics_repair_all/build_report.json",
+            "runtime_verified": false
+          }
+        },
+        "subtitle": {
+          "state": "字幕已指向皮肤键 8/8 行，日文文本齐全"
+        },
+        "combat/aim_hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "combat/cover_hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "icon-mini/hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "icon-full/hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "standing/normal": {
+          "status": "实机失败（大厅卡住），已回退",
+          "runtime_verified": false,
+          "feedback": "立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线"
+        }
+      }
+    },
+    {
+      "character": "c330",
+      "name": "皇冠",
+      "skin": "01",
+      "invalidated_history": {
+        "subtitle": {
+          "rows": 8
+        },
+        "voice_ja": "已换"
+      },
+      "current_status": "待重新核验，历史成功状态作废",
+      "current_evidence": {
+        "standing/hd": {
+          "operation": "付费立绘已安装，CAB 身份已按入口修正；用户确认显示正常",
+          "rollback_recorded": false,
+          "runtime_verified": true,
+          "source": "work/research/c330_paid_standing/layout/applied.json",
+          "previous_feedback": "此前默认立绘显示正常，不适用于本次付费候选",
+          "runtime_feedback": "我看ok了"
+        },
+        "standing/normal": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "9e5857b993d70bc951e3d71421e4506d655e599e77826e5a83d4f73d052291ca",
+          "bundle_key": "spinestandingprefabgroup(hd)_assets_spine/standing/c330/00_normal_82b78ef10d8ada720dd3dd1aa9b6d914.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c330_standing_normal_ext_20261125_233910_606582.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c330\\standing_normal\\nikke_helper_c330_01_standing_normal_e3b0c44298fc1c149afb.resS",
+          "rollback_recorded": true
+        },
+        "combat/aim_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        },
+        "combat/cover_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        },
+        "icon-mini/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "9cf367c703be44b2baf79abc6788c836bbcbee8cc128e9a7374b3dadb9d21952",
+          "bundle_key": "icons-char-mi(hd)_assets_mi_c330_00_s_dfd43c21353ad2e9b7e494088590dd82.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c330_icon_mini_hd_ext_20261125_224443_333821.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c330\\icon-mini_hd\\nikke_helper_c330_01_icon-mini_hd_eea1116cb3ac17f3c740.resS",
+          "rollback_recorded": true
+        },
+        "icon-full/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "85b1b3b570a6906eb09670fe611dca1db6f63066c3e9b4cd108adb40d4fd55df",
+          "bundle_key": "icons-char-full(hd)_assets_c330_00_5f054cc836fbb52b9a85e7788d31726c.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c330_icon_full_hd_ext_20261125_225731_215248.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c330\\icon-full_hd\\nikke_helper_c330_01_icon-full_hd_7d367fa1f346e46c93e7.resS",
+          "rollback_recorded": true
+        },
+        "combat/physics": "本轮已配套投放：aim、aim-shooting、cover",
+        "subtitle": "字幕已指向皮肤键 8/8 行，日文文本齐全"
+      },
+      "runtime_results": {
+        "combat": {
+          "physics_pairing": {
+            "operation": "默认入口战斗弹簧参数已换成目标皮肤版本",
+            "poses": [
+              "aim",
+              "aim-shooting",
+              "cover"
+            ],
+            "backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
+            "evidence": "work/research/physics_repair_all/build_report.json",
+            "runtime_verified": false
+          }
+        },
+        "subtitle": {
+          "state": "字幕已指向皮肤键 8/8 行，日文文本齐全"
+        },
+        "combat/cover_hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "icon-mini/hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "icon-full/hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "standing/normal": {
+          "status": "实机失败（大厅卡住），已回退",
+          "runtime_verified": false,
+          "feedback": "立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线"
+        }
+      },
+      "invalidated_history_note": "旧替换记录键已随版本失效，本次为新键下的重新安装"
+    },
+    {
+      "character": "c354",
+      "name": "马斯特：浪漫女仆",
+      "skin": "01",
+      "invalidated_history": {
+        "combat": {
+          "installed_skin": "01",
+          "aim_hd": "written_readback_verified",
+          "cover_hd": "written_readback_verified",
+          "runtime_verified": false
+        },
+        "subtitle": {
+          "rows": 8
+        },
+        "voice_ja": "已换"
+      },
+      "current_status": "待重新核验，历史成功状态作废",
+      "current_evidence": {
+        "standing/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "2ddc14b417635b059705a9b75ec472877969b499e3f7b966c2f7e37cddf70095",
+          "runtime_verified": false,
+          "source": "work/research/fill_available/report.json + report_extra.json",
+          "rollback_recorded": true
+        },
+        "standing/normal": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "ccc3783c5a74bf593460b1324e9eb13497835aebd7df8b9be8af52b0c6dbb928",
+          "bundle_key": "spinestandingprefabgroup(hd)_assets_spine/standing/c354/00_normal_659af6f266acacc52e02c85a4a44c802.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c354_standing_normal_ext_20261125_234232_514640.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c354\\standing_normal\\nikke_helper_c354_01_standing_normal_e3b0c44298fc1c149afb.resS",
+          "rollback_recorded": true
+        },
+        "combat/aim_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        },
+        "combat/cover_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        },
+        "icon-mini/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "d6dcc1c10a3cbd7dd4a6a450dddb475b24b0e3a0f577456a68e60e786e9c4b28",
+          "bundle_key": "icons-char-mi(hd)_assets_mi_c354_00_s_c8a70a8a62f3a5b640c135da0fad013b.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c354_icon_mini_hd_ext_20261125_224549_586342.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c354\\icon-mini_hd\\nikke_helper_c354_01_icon-mini_hd_46c6ea0700ffc57439e5.resS",
+          "rollback_recorded": true
+        },
+        "icon-full/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "b7e6d8121360db23635d18f1b596e9ce90138c4bc923ac07e2e7b2c8e1c1c52b",
+          "bundle_key": "icons-char-full(hd)_assets_c354_00_0e8b4aedd862bf52a8d621d125fb8627.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c354_icon_full_hd_ext_20261125_225803_114616.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c354\\icon-full_hd\\nikke_helper_c354_01_icon-full_hd_331d30ab4eb79f77c6d1.resS",
+          "rollback_recorded": true
+        },
+        "combat/physics": "本轮已配套投放：aim、aim-shooting、cover",
+        "subtitle": "字幕已指向皮肤键 8/8 行，日文文本齐全",
+        "sd-character": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "d58ac57d7c953ffade0b94de244be76c25da93ac7c3fcbbb1cb2acebc2510b82",
+          "bundle_key": "sdcharacters_assets_c354_00_var_5c6c30bc90b66ef179641f30dd84493f.bundle",
+          "external_stream": "E:\\game\\nikke\\NIKKE\\game\\NIKKE_Data\\nikke_helper_c354_01_sdm_1ac8dd1b18b4dd600e8a.resS",
+          "external_sha256": "1ac8dd1b18b4dd600e8a9dfe9ad163ffed7881d185bd67a82e4ccf5af051afdb",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c354_sd_model_external_20261116_221922_376504.json",
+          "source": "work/research/sd_model_external/c354_01/layout/applied.json",
+          "runtime_verified": false,
+          "note": "仅模型；SD动画未替换（容量不足），动作仍为默认",
+          "rollback_recorded": true
+        }
+      },
+      "runtime_results": {
+        "combat": {
+          "physics_pairing": {
+            "operation": "默认入口战斗弹簧参数已换成目标皮肤版本",
+            "poses": [
+              "aim",
+              "aim-shooting",
+              "cover"
+            ],
+            "backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
+            "evidence": "work/research/physics_repair_all/build_report.json",
+            "runtime_verified": false
+          }
+        },
+        "subtitle": {
+          "state": "字幕已指向皮肤键 8/8 行，日文文本齐全"
+        },
+        "sd-character": {
+          "status": "实机失败（小人不动），已回退",
+          "runtime_verified": false,
+          "feedback": "只换模型不换动画会导致小人完全不动，模型与动画必须成套替换"
+        },
+        "combat/aim_hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "combat/cover_hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "icon-mini/hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "icon-full/hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "standing/normal": {
+          "status": "实机失败（大厅卡住），已回退",
+          "runtime_verified": false,
+          "feedback": "立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线"
+        }
+      },
+      "blocked": {
+        "sd-character": "SD 动画装不下私有容量；单独换模型会让小人不动（已实测），需与动画成套"
+      }
+    },
+    {
+      "character": "c511",
+      "name": "灰姑娘",
+      "skin": "01",
+      "invalidated_history": {
+        "combat": {
+          "installed_skin": "01",
+          "aim_hd": "written_readback_verified",
+          "cover_hd": "written_readback_verified",
+          "runtime_verified": false
+        },
+        "subtitle": {
+          "rows": 8
+        },
+        "voice_ja": "已换"
+      },
+      "current_status": "待重新核验，历史成功状态作废",
+      "current_evidence": {
+        "standing/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "a9963cead3b35cfec68aeaab6ace18be509c0ee21e64ec5c3ebd16dd04941325",
+          "runtime_verified": false,
+          "source": "work/research/fill_available/report.json + report_extra.json",
+          "rollback_recorded": true
+        },
+        "standing/normal": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "158442ff0e90da6566b51c6c41d738b4e3d787bc409641f7d053a7bab67a3aeb",
+          "bundle_key": "spinestandingprefabgroup(hd)_assets_spine/standing/c511/00_normal_a5e7b8c0427e7b958da12aeaf0acb26d.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c511_standing_normal_ext_20261125_234309_503334.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c511\\standing_normal\\nikke_helper_c511_01_standing_normal_e3b0c44298fc1c149afb.resS",
+          "rollback_recorded": true
+        },
+        "combat/aim_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        },
+        "combat/cover_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        },
+        "icon-mini/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "6884288a0fdda56190d4a98ca6de0418f47e4ce8e1cbb9145917e7d1dabc249c",
+          "bundle_key": "icons-char-mi(hd)_assets_mi_c511_00_s_3ccb75b18ce42e4cc7af97c7375135f6.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c511_icon_mini_hd_ext_20261125_224623_389603.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c511\\icon-mini_hd\\nikke_helper_c511_01_icon-mini_hd_e319dd80583a2d6c88ec.resS",
+          "rollback_recorded": true
+        },
+        "icon-full/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "a1d5b5e0210aea49d078acf6598cab2ed0388c4ae4097f141dd26630e81b5f7c",
+          "bundle_key": "icons-char-full(hd)_assets_c511_00_0718f6bf83282b08c70e505ff130a9f8.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c511_icon_full_hd_ext_20261125_225824_159276.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c511\\icon-full_hd\\nikke_helper_c511_01_icon-full_hd_b913d82a632dd92d7bf2.resS",
+          "rollback_recorded": true
+        },
+        "combat/physics": "本轮已配套投放：aim、aim-shooting(合并)、cover(合并)",
+        "subtitle": "字幕已指向皮肤键 8/8 行，日文文本齐全",
+        "burst": {
+          "operation": "修复父子层级后按原固定槽重新安装，整包读回一致",
+          "sha256": "23e35e65fceb8bac6c1eebb7bc9e6449432fea47d9a2bb1a538ba7b4d4f75aba",
+          "bundle_key": "spotskillcutscene_assets_c511_00_cut_scene_35f8e04e9d9ad536442520009c09f3bf.bundle",
+          "source": "work/research/burst_c511/repaired/applied.json",
+          "runtime_verified": false,
+          "runtime_status": "待实机确认"
+        },
+        "sd-character": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "c15986be070ba329b251e0474f1f8f2e8297ae5eb0f7aba11220f9d1f691367f",
+          "bundle_key": "sdcharacters_assets_c511_00_var_cd4ca01ea49da353e71e889d0e0347f1.bundle",
+          "external_stream": "E:\\game\\nikke\\NIKKE\\game\\NIKKE_Data\\nikke_helper_c511_01_sdm_f53e3caee012285aadd6.resS",
+          "external_sha256": "f53e3caee012285aadd686b5c0f6c646569a667062dd9de79a3512ec8c8fe083",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c511_sd_model_external_20261116_221928_311454.json",
+          "source": "work/research/sd_model_external/c511_01/layout/applied.json",
+          "runtime_verified": false,
+          "note": "仅模型；SD动画未替换（容量不足），动作仍为默认",
+          "rollback_recorded": true
+        }
+      },
+      "runtime_results": {
+        "combat": {
+          "physics_pairing": {
+            "operation": "默认入口战斗弹簧参数已换成目标皮肤版本",
+            "poses": [
+              "aim",
+              "aim-shooting(合并)",
+              "cover(合并)"
+            ],
+            "backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
+            "evidence": "work/research/physics_repair_all/build_report.json",
+            "runtime_verified": false
+          }
+        },
+        "subtitle": {
+          "state": "字幕已指向皮肤键 8/8 行，日文文本齐全"
+        },
+        "burst": {
+          "status": "待实机确认（层级已修复）",
+          "runtime_verified": false,
+          "feedback": "迁移残留的 6 个 Transform 未登记在父节点子表，加载期重建层级会读空指针；已接回父节点并整包读回"
+        },
+        "sd-character": {
+          "status": "实机失败（小人不动），已回退",
+          "runtime_verified": false,
+          "feedback": "只换模型不换动画会导致小人完全不动，模型与动画必须成套替换"
+        },
+        "combat/aim_hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "combat/cover_hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "icon-mini/hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "icon-full/hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "standing/normal": {
+          "status": "实机失败（大厅卡住），已回退",
+          "runtime_verified": false,
+          "feedback": "立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线"
+        }
+      },
+      "blocked": {
+        "sd-character": "SD 动画装不下私有容量；单独换模型会让小人不动（已实测），需与动画成套"
+      }
+    },
+    {
+      "character": "c513",
+      "name": "小美人鱼",
+      "skin": "01",
+      "invalidated_history": {
+        "installed_skin": "03",
+        "subtitle": {
+          "rows": 8
+        },
+        "voice_ja": "已换(03)",
+        "note": "01 历史构建未装下；03 战斗与立绘获用户确认，头像仍未变化，不自动改动已成功战斗。"
+      },
+      "current_status": "待重新核验，历史成功状态作废",
+      "current_evidence": {
+        "standing/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "2c85c51b5962925d37e8898477b9bf3648a1c7d329488793ae63348c070c8f4c",
+          "runtime_verified": false,
+          "source": "work/research/fill_available/report.json + report_extra.json",
+          "rollback_recorded": true
+        },
+        "combat/aim_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        },
+        "combat/cover_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        },
+        "icon-mini/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "7b55bb7cb8b230b42cfa7c11797bafb3db338799223dac07e01ff7d14384abdf",
+          "bundle_key": "icons-char-mi(hd)_assets_mi_c513_00_s_76dc36d62f7deae3e473f511835b9e4f.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c513_icon_mini_hd_ext_20261125_224651_042258.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c513\\icon-mini_hd\\nikke_helper_c513_03_icon-mini_hd_f67083017b2883ff73bf.resS",
+          "rollback_recorded": true
+        },
+        "icon-full/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "b120e0a7ca0fde05f9d27af66e741dcaf43d2bb0abd47c2bf35a0082ad129eff",
+          "bundle_key": "icons-char-full(hd)_assets_c513_00_7b4714745fa0fb72df415daa06a3a5c5.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c513_icon_full_hd_ext_20261125_225846_947321.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c513\\icon-full_hd\\nikke_helper_c513_03_icon-full_hd_f983ef697f3a65bb6f15.resS",
+          "rollback_recorded": true
+        },
+        "combat/physics": "本轮已配套投放：aim、cover；未覆盖 aim-shooting: 目标配置最长排版仍超出默认长度，不能等长替换",
+        "subtitle": "字幕已指向皮肤键 8/8 行，日文文本齐全",
+        "sd-character": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "9b0c4c5ffe0576a6442ce90984fd76ee6f90d8ac23a5b080e45a9e7c692c26be",
+          "bundle_key": "sdcharacters_assets_c513_00_var_4cbded5dc9656fd16acc1342026997d7.bundle",
+          "external_stream": "E:\\game\\nikke\\NIKKE\\game\\NIKKE_Data\\nikke_helper_c513_03_sdm_116f71262d744c35ede9.resS",
+          "external_sha256": "116f71262d744c35ede9878361070e08d333a5208555ba39eecd541fe76ae0cf",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c513_sd_model_external_20261116_221934_137485.json",
+          "source": "work/research/sd_model_external/c513_03/layout/applied.json",
+          "runtime_verified": false,
+          "note": "仅模型；SD动画未替换（容量不足），动作仍为默认",
+          "rollback_recorded": true
+        }
+      },
+      "runtime_results": {
+        "combat": {
+          "physics_pairing": {
+            "operation": "默认入口战斗弹簧参数已换成目标皮肤版本",
+            "poses": [
+              "aim",
+              "cover"
+            ],
+            "backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
+            "evidence": "work/research/physics_repair_all/build_report.json",
+            "runtime_verified": false
+          }
+        },
+        "subtitle": {
+          "state": "字幕已指向皮肤键 8/8 行，日文文本齐全",
+          "status": "实机确认通过",
+          "feedback": "用户反馈语音与字幕已能对上",
+          "runtime_verified": true
+        },
+        "voice_ja": {
+          "status": "实机确认通过",
+          "feedback": "与字幕同步确认",
+          "runtime_verified": true
+        },
+        "standing/normal": {
+          "status": "不适用",
+          "feedback": "容量差49倍，未尝试写入",
+          "evidence": "work/research/check_remaining_standing 输出"
+        },
+        "sd-character": {
+          "status": "实机失败（小人不动），已回退",
+          "runtime_verified": false,
+          "feedback": "只换模型不换动画会导致小人完全不动，模型与动画必须成套替换"
+        },
+        "combat/aim_hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "icon-mini/hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "icon-full/hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        }
+      },
+      "blocked": {
+        "standing/normal": "默认普通立绘仅15,072字节（1片），付费内容745,696字节，差49倍，不可能在原槽内替换",
+        "sd-character": "SD 动画装不下私有容量；单独换模型会让小人不动（已实测），需与动画成套"
+      }
+    },
+    {
+      "character": "c223",
+      "name": "娜由塔",
+      "skin": "01",
+      "skin_name": "无为",
+      "invalidated_history": {
+        "subtitle": {
+          "rows": 8
+        },
+        "voice_ja": "已换"
+      },
+      "current_status": "待重新核验，历史成功状态作废",
+      "user_feedback": "立绘不正确",
+      "current_evidence": {
+        "standing_hd_and_action": "本轮确认原版，联合补写99片，完整读回一致",
+        "runtime_verified": false,
+        "standing/normal": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "e76e53c685096c96bd5d238787355c9c02866b8ce36edd1b983dbf5718c0f40a",
+          "bundle_key": "spinestandingprefabgroup(hd)_assets_spine/standing/c223/00_normal_d26d143d9344c591f3adcca7cabbfa24.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c223_standing_normal_ext_20261125_234022_802049.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c223\\standing_normal\\nikke_helper_c223_01_standing_normal_e3b0c44298fc1c149afb.resS",
+          "rollback_recorded": true
+        },
+        "combat/aim_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        },
+        "combat/cover_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        },
+        "icon-mini/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "3bebaf9176c280ae44e377a9d53b8b2e619854579b7e8169e1801a503a8e0292",
+          "bundle_key": "icons-char-mi(hd)_assets_mi_c223_00_s_3f100a4857e2c3f84b4ee02c95e1b98a.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c223_icon_mini_hd_ext_20261125_224100_235514.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c223\\icon-mini_hd\\nikke_helper_c223_01_icon-mini_hd_6c68debe1463aca00ca8.resS",
+          "rollback_recorded": true
+        },
+        "icon-full/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "2e6c757f1aa90f64dee313d13e82e60568aae3a987593044079adb5dfea0ead8",
+          "bundle_key": "icons-char-full(hd)_assets_c223_00_dae3961b06d8c148a56b1f69448f7bfc.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c223_icon_full_hd_ext_20261125_225545_195494.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c223\\icon-full_hd\\nikke_helper_c223_01_icon-full_hd_426b5fcfa114b4f6c661.resS",
+          "rollback_recorded": true
+        },
+        "sd-character": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "ea4131cc96327d8c55c8c88e3925998d2706cf3a4c6607b01e86ed4ffad37b20",
+          "bundle_key": "sdcharacters_assets_c223_00_var_4a88d8004dbf77d429aba5f6d2198b89.bundle",
+          "external_stream": "E:\\game\\nikke\\NIKKE\\game\\NIKKE_Data\\nikke_helper_c223_01_sdm_ce726fab980db315aa6d.resS",
+          "external_sha256": "ce726fab980db315aa6d980628c6e19b5934293e6119e5e50e95ab1e2ed91c3d",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c223_sd_model_external_20261116_221858_386579.json",
+          "source": "work/research/sd_model_external/c223_01/layout/applied.json",
+          "runtime_verified": false,
+          "note": "仅模型；SD动画未替换（容量不足），动作仍为默认",
+          "rollback_recorded": true
+        },
+        "sd-animations": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "f8ad53e8c135a15d3dda0755a0ce5c1d5fdb6f0281e55969191871b57aa77fef",
+          "runtime_verified": false,
+          "source": "work/research/fill_available/report.json + report_extra.json",
+          "rollback_recorded": true
+        },
+        "combat/physics": "本轮已配套投放：aim(合并)、cover(合并)；未覆盖 aim-shooting: 分片压缩容量不足，保留默认配置",
+        "subtitle": "字幕已指向皮肤键 8/8 行，日文文本齐全",
+        "burst": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "854dba9eb71beb5171bd9f37de60e7da940d171116571f6d8d0a35967d95c7a2",
+          "bundle_key": "spotskillcutscene_assets_c223_00_cut_scene_a0e7f15514992e77ff2b265b74cb6b87.bundle",
+          "source": "work/research/burst_c223/graph_candidate/external_expanded_layout/checksum_corrected_applied.json",
+          "runtime_verified": false,
+          "method": "追加私有帧，310共享片不变；外置resS，原分辨率/编码",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c223_burst_idx_extend_20261115_181704\\store.cdb.idx",
+          "rollback_recorded": true
+        },
+        "standing_hd": {
+          "operation": "新版立绘+动作联合安装并整包读回",
+          "sha256": "12d73fc8459ffbb8f04da3468f9eccb0d740336012f1fc006eb062a2f5fb9ccd",
+          "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c223/00_hd_713490ddd2c786329dcdd9fc2b081298.bundle",
+          "source": "work/post-update-standing-sources/c223/joint_layout/layout/applied.json",
+          "runtime_verified": true,
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c223_post_update_joint_20261205_004448_623750.json"
+        },
+        "standing_action": {
+          "operation": "同上联合安装",
+          "sha256": "8ea5ae1cefeff2287c9da3ff29a42c10bee10db05a6e755332c95a2521ed7818",
+          "bundle_key": "spinestandingprefabgroup(hd)_assets_spine/standing/c223/00_action_1a15ae6da8f8718cfd557abe21082b2d.bundle",
+          "source": "work/post-update-standing-sources/c223/joint_layout/layout/applied.json",
+          "runtime_verified": true,
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c223_post_update_joint_20261205_004448_623750.json"
+        }
+      },
+      "runtime_results": {
+        "combat": {
+          "physics_pairing": {
+            "operation": "默认入口战斗弹簧参数已换成目标皮肤版本",
+            "poses": [
+              "aim(合并)",
+              "cover(合并)"
+            ],
+            "backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
+            "evidence": "work/research/physics_repair_all/build_report.json",
+            "runtime_verified": false
+          }
+        },
+        "subtitle": {
+          "state": "字幕已指向皮肤键 8/8 行，日文文本齐全"
+        },
+        "burst": {
+          "status": "实机失败，已回退",
+          "runtime_verified": false,
+          "feedback": "修正IDX校验后进战斗失败：Destination span is too small for the chunk，destinationLength=8663B，chunkLength=103033B；catalog缓冲区无法承载扩展帧"
+        },
+        "sd-character": {
+          "status": "实机失败（小人不动），已回退",
+          "runtime_verified": false,
+          "feedback": "只换模型不换动画会导致小人完全不动，模型与动画必须成套替换"
+        },
+        "combat/aim_hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "combat/cover_hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "icon-mini/hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "icon-full/hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "standing/normal": {
+          "status": "实机失败（大厅卡住），已回退",
+          "runtime_verified": false,
+          "feedback": "立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线"
+        },
+        "standing_hd": {
+          "status": "实机通过（用户确认）",
+          "runtime_verified": true,
+          "feedback": "新版联合立绘观感正常，触摸反应无卡死"
+        }
+      },
+      "burst_redirect": {
+        "method": "catalog chunk_file_map 重定向，不写store",
+        "from_key_chunks": 321,
+        "to_key_chunks": 117,
+        "decoded_equals_paid": true,
+        "catalog_backup": "work/backups/catalog_core_burst_20261114_220300_201257.ndb",
+        "restore": "python -m work.research.redirect_burst --restore",
+        "runtime_verified": false,
+        "risk": "付费包容器键与默认不同；若客户端按容器键取资源，大招可能不播放",
+        "reverted": true,
+        "failure": "客户端校验 catalog.ndb.nds 签名，重写后报加载失败",
+        "restored_from": "work/backups/catalog_core_burst_20261114_220300_201257.ndb",
+        "restored_sha256": "c32e53312cfcc6d22655818c52259791765a410abbc1cef28d56e5efb017ce6c"
+      },
+      "blocked": {
+        "burst": "扩展IDX帧实机失败：catalog缓冲区8663B，IDX帧103033B，已回退；外置流尚未验证",
+        "sd-character": "SD 动画装不下私有容量；单独换模型会让小人不动（已实测），需与动画成套"
+      }
+    },
+    {
+      "character": "c270",
+      "name": "白兔（Blanc）",
+      "skin": "03",
+      "skin_name": "Fortune Express（转盘皮）",
+      "blocked": {
+        "standing/hd": "原包固定槽装不下付费双2048²贴图；当前显示正常由原生皮肤提供，避免覆盖",
+        "sd-character": "SD 动画装不下私有容量；单独换模型会让小人不动（已实测），需与动画成套"
+      },
+      "invalidated_history": {
+        "installed": {
+          "combat/aim_hd": "written",
+          "combat/cover_hd": "written",
+          "icon-mini/hd": "written",
+          "icon-full/hd": "written"
+        },
+        "subtitle": {
+          "rows": 8
+        },
+        "voice_ja": "已换(03)",
+        "runtime_verified": false
+      },
+      "current_status": "用户确认当前皮肤与攻击正常；保留现状，新立绘候选暂停投放",
+      "current_evidence": {
+        "combat/aim_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        },
+        "combat/cover_hd": {
+          "operation": "付费掩体改用单个未压缩 UnityFS 块，用户确认正常",
+          "source": "work/research/c270_cover_recovery/single_block/applied.json",
+          "runtime_verified": true,
+          "rollback_recorded": false,
+          "runtime_feedback": "我看ok了。",
+          "runtime_scope": "用户观察白兔新版掩体正常，反馈仅归本次替换"
+        },
+        "icon-mini/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "b303dabde61333c0cb6208d6b759300ae309e17ecb574d2d97d7ce0ca4d3aa17",
+          "bundle_key": "icons-char-mi(hd)_assets_mi_c270_00_s_25afdbbcd32089f487f81afd7cd75156.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c270_icon_mini_hd_ext_20261125_224301_479901.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c270\\icon-mini_hd\\nikke_helper_c270_03_icon-mini_hd_24d76b1293a88539448c.resS",
+          "rollback_recorded": true
+        },
+        "icon-full/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "8e6e500dab208fca2cba5d9389700ed0c7869158c08776c6cfde03c5f247d174",
+          "bundle_key": "icons-char-full(hd)_assets_c270_00_2e5f3d5b1f877f32cf9615f0268a42f9.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c270_icon_full_hd_ext_20261125_225640_521403.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c270\\icon-full_hd\\nikke_helper_c270_03_icon-full_hd_88676b3b19ac231e236f.resS",
+          "rollback_recorded": true
+        },
+        "combat/physics": "本轮已配套投放：cover(合并)；未覆盖 aim-shooting: 目标配置最长排版仍超出默认长度，不能等长替换；aim: 分片压缩容量不足，保留默认配置",
+        "subtitle": "字幕已指向皮肤键 8/8 行，日文文本齐全",
+        "standing/normal": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "59b2f04e6dd83a5293832451dc2a243d946bb657a34fb47990e779a99c3feccc",
+          "bundle_key": "spinestandingprefabgroup(hd)_assets_spine/standing/c270/00_normal_772ee47a864db4094556f8046a80ec88.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c270_standing_normal_ext_20261125_234126_823320.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c270\\standing_normal\\nikke_helper_c270_03_standing_normal_e3b0c44298fc1c149afb.resS",
+          "rollback_recorded": true
+        },
+        "standing/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "506998657e782f55cfcd136a347925d14ca997a5da745163ccaca1097c84ffe4",
+          "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c270/00_hd_b2e22bbea54d0aa503d0dced703c71b8.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c270_standing_hd_ext_20261125_234115_023705.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c270\\standing_hd\\nikke_helper_c270_03_standing_hd_0fbf617ff9d84a1797a3.resS",
+          "rollback_recorded": true
+        },
+        "sd-character": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "d1933abe00ac8e981f0b9426c2777ca1424d8c5fc0fa5e3a9d4a33e321f7cb0a",
+          "bundle_key": "sdcharacters_assets_c270_00_var_e70ba413569122ca09700b0fbf97535e.bundle",
+          "external_stream": "E:\\game\\nikke\\NIKKE\\game\\NIKKE_Data\\nikke_helper_c270_03_sdm_aefb1ac3b117d05e5fab.resS",
+          "external_sha256": "aefb1ac3b117d05e5fab156738ee41d49371058eefd616ba1e992690c4a1ca11",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c270_sd_model_external_20261116_221910_539485.json",
+          "source": "work/research/sd_model_external/c270_03/layout/applied.json",
+          "runtime_verified": false,
+          "note": "仅模型；SD动画未替换（容量不足），动作仍为默认",
+          "rollback_recorded": true
+        }
+      },
+      "runtime_results": {
+        "combat": {
+          "physics_pairing": {
+            "operation": "默认入口战斗弹簧参数已换成目标皮肤版本",
+            "poses": [
+              "cover(合并)"
+            ],
+            "backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
+            "evidence": "work/research/physics_repair_all/build_report.json",
+            "runtime_verified": false
+          }
+        },
+        "subtitle": {
+          "state": "字幕已指向皮肤键 8/8 行，日文文本齐全"
+        },
+        "combat/aim_hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "standing/hd": {
+          "status": "实机失败（大厅卡住），已回退",
+          "runtime_verified": false,
+          "feedback": "立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线"
+        },
+        "sd-character": {
+          "status": "实机失败（小人不动），已回退",
+          "runtime_verified": false,
+          "feedback": "只换模型不换动画会导致小人完全不动，模型与动画必须成套替换"
+        },
+        "combat/cover_hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "icon-mini/hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "icon-full/hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "standing/normal": {
+          "status": "实机失败（大厅卡住），已回退",
+          "runtime_verified": false,
+          "feedback": "立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线"
+        }
+      },
+      "standing_offline_candidate": {
+        "source": "work/research/c270_standing/RESULT.md",
+        "method": "Unity原生独立纹理流文件+固定槽",
+        "hd_objects": 18,
+        "normal_objects": 14,
+        "texture_dimensions": [
+          [
+            2048,
+            2048
+          ],
+          [
+            2048,
+            2048
+          ]
+        ],
+        "texture_format": 25,
+        "encoded_texture_bytes_preserved": true,
+        "sd_shared_slots_preserved": 8,
+        "snapshot_only": true,
+        "written": false,
+        "runtime_verified": false,
+        "pending": "用户已确认当前显示和攻击正常；暂停新方案，不再要求退出游戏投放，实际立绘入口待核实",
+        "paused": true
+      },
+      "current_user_observation": {
+        "time": "2026-11-14T20:14:27.737983+08:00",
+        "feedback": "用户反馈：但是我看白兔是正确替换了啊，而且攻击什么的都是正常的",
+        "current_appearance_reported_correct": true,
+        "attack_animation_reported_normal": true,
+        "appearance_resource_entry_verified": false,
+        "cover_separately_confirmed": false,
+        "new_offline_candidate_installed": false,
+        "action": "保留当前正常效果，暂停新立绘投放，先核实实际显示入口",
+        "written_to_game": false
+      }
+    },
+    {
+      "character": "c019",
+      "name": "玛丽安女王（Marian: Queen）",
+      "skin": "01",
+      "skin_name": "Last Affection（转盘皮）",
+      "blocked": {
+        "standing/normal": "普通立绘未投放：本地贴图需796KB，6个私有槽只能编320KB；5个共享槽属于SD立绘不能改；跨包archive路径客户端不支持（实机报Could not open file）",
+        "subtitle": "反应表没有该角色的默认字幕行，无字幕可路由",
+        "sd-character": "SD 动画装不下私有容量；单独换模型会让小人不动（已实测），需与动画成套"
+      },
+      "invalidated_history": {
+        "installed": {
+          "combat/aim_hd": "written",
+          "combat/cover_hd": "written",
+          "icon-mini/hd": "written",
+          "icon-full/hd": "written"
+        },
+        "subtitle": {
+          "rows": 0
+        },
+        "voice_ja": "已换",
+        "runtime_verified": false
+      },
+      "current_status": "高清立绘+动作实机通过；普通立绘未投放（容量不足）",
+      "current_evidence": {
+        "combat/aim_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        },
+        "combat/cover_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        },
+        "icon-mini/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "8dcea2f420d7356152fa9b4d1a8bf19ac853f305a17c2655a7fe64dfd02fe6da",
+          "bundle_key": "icons-char-mi(hd)_assets_mi_c019_00_s_e4a28598bcbbefe6388340d0ff8d443b.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c019_icon_mini_hd_ext_20261125_223915_398133.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c019\\icon-mini_hd\\nikke_helper_c019_01_icon-mini_hd_fd6c7df1824c4070c604.resS",
+          "rollback_recorded": true
+        },
+        "icon-full/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "d0070cd7a7a99b8613a4a84a9443754c662145c11387e81874870fc7f3ebfdf1",
+          "bundle_key": "icons-char-full(hd)_assets_c019_00_69df64fab9d58b372cff8a79b211eff6.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c019_icon_full_hd_ext_20261125_225440_242098.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c019\\icon-full_hd\\nikke_helper_c019_01_icon-full_hd_d41b77a6922ee819cff2.resS",
+          "rollback_recorded": true
+        },
+        "combat/physics": "未配套：aim: 历史映射缺少默认或目标皮肤条目；aim-shooting: 历史映射缺少默认或目标皮肤条目；cover: 历史映射缺少默认或目标皮肤条目",
+        "subtitle": "反应表无该角色默认行，无需路由",
+        "standing/hd": {
+          "operation": "清理残留层级后成对安装，21 个 Transform 通过双向检查",
+          "source": "work/research/c019_crash_rebuild/hierarchy/layout/applied.json",
+          "rollback_recorded": false,
+          "runtime_verified": false
+        },
+        "standing/action": {
+          "operation": "清理残留层级后成对安装，21 个 Transform 通过双向检查",
+          "source": "work/research/c019_crash_rebuild/hierarchy/layout/applied.json",
+          "rollback_recorded": false,
+          "runtime_verified": false
+        },
+        "standing/normal": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "bda090f10dda4943886e800bfc2a1ee94b73a64e0ff95d8360a34691e5f91364",
+          "bundle_key": "spinestandingprefabgroup(hd)_assets_spine/standing/c019/00_normal_9ea3d61d0dd35ea2c0773c6ba628d3e8.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c019_standing_normal_ext_20261125_231725_620988.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c019\\standing_normal\\nikke_helper_c019_01_standing_normal_dde968a075be89c5431c.resS",
+          "rollback_recorded": true
+        },
+        "sd-character": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "2b1535ce7adb96ba7549c788386d3e21982c425abae05a97302589de681d39b2",
+          "bundle_key": "sdcharacters_assets_c019_00_var_13b5dad76c6ed4e1e0d2bcb93b7a2300.bundle",
+          "external_stream": "E:\\game\\nikke\\NIKKE\\game\\NIKKE_Data\\nikke_helper_c019_01_sdm_51a9c77b1bb729e74d40.resS",
+          "external_sha256": "51a9c77b1bb729e74d40638194186a9c3008a99e25b872bbd93cb36e8c7a318a",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c019_sd_model_external_20261116_221840_345616.json",
+          "source": "work/research/sd_model_external/c019_01/layout/applied.json",
+          "runtime_verified": false,
+          "note": "仅模型；SD动画未替换（容量不足），动作仍为默认",
+          "rollback_recorded": true
+        }
+      },
+      "runtime_results": {
+        "subtitle": {
+          "state": "反应表无该角色默认行，无需路由",
+          "status": "无法替换",
+          "feedback": "反应表无该角色条目；语音已是付费版但无对应字幕行"
+        },
+        "standing/hd": {
+          "status": "实机确认通过",
+          "feedback": "用户实机确认：付费皮肤正常显示，动画完整播放，不再卡死",
+          "evidence": "work/research/c019_lobby_hd_joint/family_install/applied.json"
+        },
+        "standing/action": {
+          "status": "实机确认通过",
+          "feedback": "用户实机确认：付费皮肤正常显示，动画完整播放，不再卡死",
+          "evidence": "work/research/c019_lobby_hd_joint/family_install/applied.json"
+        },
+        "standing/normal": {
+          "status": "实机失败（大厅卡住），已回退",
+          "runtime_verified": false,
+          "feedback": "立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线"
+        },
+        "sd-character": {
+          "status": "实机失败（小人不动），已回退",
+          "runtime_verified": false,
+          "feedback": "只换模型不换动画会导致小人完全不动，模型与动画必须成套替换"
+        },
+        "combat/aim_hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "combat/cover_hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "icon-mini/hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "icon-full/hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        }
+      },
+      "offline_candidates": {
+        "source": "work/research/c019_lobby_hd_joint/family_install/report.json",
+        "hd_action_fixed_layout": true,
+        "dotnet_and_python_readers": true,
+        "planned_changed_chunks": 100,
+        "normal_fixed_layout": true,
+        "written_to_game": false,
+        "runtime_verified": false,
+        "action_source": "paid normal；不含decadent特殊演出",
+        "rolled_back": true,
+        "runtime_failed": true
+      },
+      "standing_family_install": {
+        "written": true,
+        "complete_bundle_readback": true,
+        "changed_chunks": 94,
+        "source": "work/research/c019_lobby_hd_joint/family_install/applied.json",
+        "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c019_lobby_family_20261114_182801_995212.json",
+        "runtime_verified": true,
+        "scope": "高清立绘+动作槽普通控制器；普通立绘保持原版；不含decadent特殊演出",
+        "normal_uses_existing_hd_texture_archive": true,
+        "normal_type_tree_metadata_removed": true,
+        "resources": {
+          "standing/hd": {
+            "operation": "本轮已写入并整包读回",
+            "sha256": "92b06a48b85e27fccf280c3ac1cbe2cc931ffe9df13d084703fe2b61080430fa",
+            "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c019/00_hd_c48b4bde3319c3aa3b13b3a2e7ec1bf1.bundle",
+            "source": "work/research/c019_lobby_hd_joint/family_install/applied.json",
+            "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c019_lobby_family_20261114_182801_995212.json",
+            "runtime_verified": false,
+            "objects": 14
+          },
+          "standing/action": {
+            "operation": "本轮已写入并整包读回",
+            "sha256": "4e365dbdd450137e95a65a075989d97de78eda672efe86573205a8bae1bb9ed5",
+            "bundle_key": "spinestandingprefabgroup(hd)_assets_spine/standing/c019/00_action_0819716072e8bd980f4fb1e43db551bc.bundle",
+            "source": "work/research/c019_lobby_hd_joint/family_install/applied.json",
+            "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c019_lobby_family_20261114_182801_995212.json",
+            "runtime_verified": false,
+            "objects": 121
+          }
+        },
+        "active": true,
+        "rolled_back": false,
+        "rollback_source": "work/research/c019_lobby_hd_joint/family_install/rollback.json",
+        "runtime_feedback": "用户实机确认：付费皮肤正常显示，动画完整播放，不再卡死",
+        "recovery_confirmed": false
+      }
+    },
+    {
+      "character": "c271",
+      "name": "黑兔（Noir）",
+      "skin": "01",
+      "skin_name": "Black Rabbit（活动通行证）",
+      "blocked": {
+        "voice_ja": "ja 组内 c271 只有 1 个 .nab 归档键，没有该皮肤独立付费语音条目可投放",
+        "subtitle": "反应表无该皮肤对应的付费日文文本，保留默认键"
+      },
+      "invalidated_history": {
+        "installed": {
+          "standing/hd": "written",
+          "combat/aim_hd": "written",
+          "combat/cover_hd": "written",
+          "icon-mini/hd": "written"
+        },
+        "subtitle": {
+          "rows": 0
+        },
+        "voice_ja": "无付费语音",
+        "runtime_verified": false
+      },
+      "current_status": "待重新核验，历史成功状态作废",
+      "current_evidence": {
+        "standing/hd": {
+          "operation": "付费立绘已安装，CAB 与入口一致；整包读回通过，实机待验",
+          "rollback_recorded": false,
+          "runtime_verified": false,
+          "source": "work/research/c271_paid_final/layout/applied.json"
+        },
+        "combat/aim_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        },
+        "combat/cover_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        },
+        "icon-mini/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "4382132d938fb885f7ff71d7c1df5072151ac6dcbf1f786c64df0f550296be63",
+          "bundle_key": "icons-char-mi(hd)_assets_mi_c271_00_s_d466136068dcae94e5aca35417919b76.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c271_icon_mini_hd_ext_20261125_224339_076640.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c271\\icon-mini_hd\\nikke_helper_c271_01_icon-mini_hd_d1a77c47ab86e275c635.resS",
+          "rollback_recorded": true
+        },
+        "sd-character": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "04d9926ba8d8cd069a816afa1bf6be134ec6f5aac94f2e96881e408784d67fa5",
+          "bundle_key": "sdcharacters_assets_c271_00_var_5378ff7d48a126bb0c2129b63e32ad30.bundle",
+          "source": "work/research/sd_c271/sd-character_joint/applied.json",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c271_sd_sd_character_20261125_235510_557759.json",
+          "runtime_verified": false,
+          "method": "object_graph_migration + joint fixed layout",
+          "rollback_recorded": true
+        },
+        "sd-animations": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "d5ac3dd2eb1c0779b5bf7a963e80af5ea3a4b0c1468934754146703a13b72b27",
+          "bundle_key": "sdcharacter-animations_assets_c271_00_36f989d30b94e2d64b83387069714249.bundle",
+          "source": "work/research/sd_c271/sd-animations_joint/applied.json",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c271_sd_sd_animations_20261125_235507_411613.json",
+          "runtime_verified": false,
+          "method": "object_graph_migration + joint fixed layout",
+          "rollback_recorded": true
+        },
+        "combat/physics": "本轮已配套投放：aim、aim-shooting、cover",
+        "subtitle": "保留默认键 8 行（无对应付费日文文本）",
+        "standing/normal": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "66d5932ac86fa776e3faf061c3c3618188aa44485aa0e0f2fb4dc3105a00d972",
+          "bundle_key": "spinestandingprefabgroup(hd)_assets_spine/standing/c271/00_normal_3ebb420649998366470eace54efe8e69.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c271_standing_normal_ext_20261125_232112_374607.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c271\\standing_normal\\nikke_helper_c271_01_standing_normal_e3b0c44298fc1c149afb.resS",
+          "rollback_recorded": true
+        },
+        "icon-full/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "1042e749687f658ae74307266d8d24fd7aefacc6372826ea57483c4836f3afaa",
+          "bundle_key": "icons-char-full(hd)_assets_c271_00_531c6a9f4036d89d99dce58c79d44c59.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c271_icon_full_hd_ext_20261125_230046_944237.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c271\\icon-full_hd\\nikke_helper_c271_01_icon-full_hd_6327899be75ab7702a24.resS",
+          "rollback_recorded": true
+        }
+      },
+      "runtime_results": {
+        "combat": {
+          "physics_pairing": {
+            "operation": "默认入口战斗弹簧参数已换成目标皮肤版本",
+            "poses": [
+              "aim",
+              "aim-shooting",
+              "cover"
+            ],
+            "backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
+            "evidence": "work/research/physics_repair_all/build_report.json",
+            "runtime_verified": false
+          }
+        },
+        "subtitle": {
+          "state": "保留默认键 8 行（无对应付费日文文本）",
+          "status": "无需替换",
+          "feedback": "无付费大厅语音（8个事件当前=原版），默认字幕即为正确"
+        },
+        "standing/normal": {
+          "status": "实机失败（大厅卡住），已回退",
+          "runtime_verified": false,
+          "feedback": "立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线"
+        },
+        "sd-character": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "sd-animations": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "icon-full/hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "combat/aim_hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "combat/cover_hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "icon-mini/hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "standing/hd": {
+          "status": "实机失败（大厅卡住），已回退",
+          "runtime_verified": false,
+          "feedback": "立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线"
+        }
+      },
+      "invalidated_history_note": "旧替换记录键已随版本失效，本次为新键下的重新安装",
+      "user_feedback_current": "头像正常；修复前立绘和攻击异常，修复后待观察"
+    },
+    {
+      "character": "c352",
+      "name": "海伦（Helm）",
+      "skin": "02",
+      "skin_name": "Post-Shower Moment（转盘皮）",
+      "current_status": "瞄准/掩体修订版＋配套物理配置已实机通过，头发拉伸已解决",
+      "blocked": {
+        "sd-animations": "付费 2.40MB vs 默认 761KB",
+        "icon-full/sd": "本地缺片",
+        "icon-mini/sd": "本地缺片",
+        "combat/aim_sd": "本地缺片",
+        "combat/cover_sd": "本地缺片",
+        "standing/sd": "本地缺片",
+        "sd-character": "SD 动画装不下私有容量；单独换模型会让小人不动（已实测），需与动画成套"
+      },
+      "current_evidence": {
+        "standing/hd": "本轮已写入并读回（DXT5 重编码）",
+        "combat/aim_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        },
+        "combat/cover_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        },
+        "icon-mini/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "ce2204a3a3c8c051f364058c98326b79a0c88e281f2be64a12f10c97d3f984a8",
+          "bundle_key": "icons-char-mi(hd)_assets_mi_c352_00_s_f65a0c47fbda33fc770521c4b226d2cb.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c352_icon_mini_hd_ext_20261125_224516_554757.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c352\\icon-mini_hd\\nikke_helper_c352_02_icon-mini_hd_b42090c40fb5b4ed6cba.resS",
+          "rollback_recorded": true
+        },
+        "icon-full/hd": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "28d1c5452c02c58c3843de23ebab5666b180fffb07f37797bb6603b0eec2c90e",
+          "bundle_key": "icons-char-full(hd)_assets_c352_00_428f33480e5e2e0f6a4c4edcc2fddb15.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c352_icon_full_hd_ext_20261125_225747_137554.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c352\\icon-full_hd\\nikke_helper_c352_02_icon-full_hd_f221e17d61c52fb20364.resS",
+          "rollback_recorded": true
+        },
+        "voice_ja": "本轮已换 3 包 102 片并读回",
+        "subtitle": "字幕已指向皮肤键 8/8 行，日文文本齐全",
+        "si": "本轮已投放并读回",
+        "runtime_verified": false,
+        "standing/normal": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "b047cfbca48bb5024d9c349b93e1b28cc77011005500a9b7052515f29398aa39",
+          "bundle_key": "spinestandingprefabgroup(hd)_assets_spine/standing/c352/00_normal_c5ffe2b035d3a94b087a4826b09a0a55.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c352_standing_normal_ext_20261125_234157_310444.json",
+          "runtime_verified": false,
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c352\\standing_normal\\nikke_helper_c352_02_standing_normal_e3b0c44298fc1c149afb.resS",
+          "rollback_recorded": true
+        },
+        "sd-character": {
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "d836c7681f081dde28629d5c4ee98e864cd4d4e7e72b20cbdd65f719172f3e59",
+          "bundle_key": "sdcharacters_assets_c352_00_var_a9a2cbe3f704c305b79763fd78080f55.bundle",
+          "external_stream": "E:\\game\\nikke\\NIKKE\\game\\NIKKE_Data\\nikke_helper_c352_02_sdm_94da4e96e222cb652477.resS",
+          "external_sha256": "94da4e96e222cb6524776005186f2604034b2405b39746df63e5b5860787e854",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c352_sd_model_external_20261116_221916_445400.json",
+          "source": "work/research/sd_model_external/c352_02/layout/applied.json",
+          "runtime_verified": false,
+          "note": "仅模型；SD动画未替换（容量不足），动作仍为默认",
+          "rollback_recorded": true
+        }
+      },
+      "runtime_feedback": "用户确认立绘/头像可用；2026-11-11 23:26截图确认战斗修订版后发仍拉伸，实机未通过；单一瞄准/掩体包归因待定",
+      "runtime_results": {
+        "combat": {
+          "status": "实机确认通过",
+          "feedback": "投放配套物理配置后用户回复正常，后发不再拉伸",
+          "root_cause": "骨骼弹簧参数不在战斗包里，而在全局spinephysicssettings包；00槽位装02骨架却仍套00弹簧参数",
+          "evidence": "修复前截图 E:/apps/PixPin/Temp/2026-11-11_23-26-09.png",
+          "next_step": "同类皮肤替换先查全局物理包是否有该角色costume配套项，有则同步投放",
+          "physics_pairing": {
+            "operation": "已写默认入口3段Spine物理配置并读回",
+            "detail": "掩体46根同名头发骨骼参数不同（FixSpringLength/LookAtChild等）；仅3个TextAsset变化，其余1246对象原字节不变",
+            "backup": "work/backups/c352_combat_physics_20261111_235157_279809.json",
+            "evidence": "work/research/helm_combat_repair/physics_repair/build_report.json",
+            "runtime_verified": true
+          }
+        },
+        "subtitle": {
+          "state": "字幕已指向皮肤键 8/8 行，日文文本齐全"
+        },
+        "standing/normal": {
+          "status": "实机失败（大厅卡住），已回退",
+          "runtime_verified": false,
+          "feedback": "立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线"
+        },
+        "sd-character": {
+          "status": "实机失败（小人不动），已回退",
+          "runtime_verified": false,
+          "feedback": "只换模型不换动画会导致小人完全不动，模型与动画必须成套替换"
+        },
+        "combat/aim_hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "combat/cover_hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "icon-mini/hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        },
+        "icon-full/hd": {
+          "status": "已回退（大厅加载异常）",
+          "runtime_verified": false,
+          "feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线"
+        }
+      },
+      "rejected_candidates": [
+        {
+          "role": "combat/aim_hd",
+          "sha256": "0bcca7197cb381ab0c34ffe0cc584580fbb46d92dd7014647a513f1863db32c2",
+          "reason": "用户实测海伦头发异常，禁止重新批量投放"
+        },
+        {
+          "role": "combat/cover_hd",
+          "sha256": "4e40c5adca0c2aa589da8c8bca7ac54f8be6c623ecc4d58c579330d5c8075e7c",
+          "reason": "用户实测海伦头发异常，禁止重新批量投放"
+        }
+      ]
+    },
+    {
+      "character": "c017",
+      "name": "阿尼斯：星光",
+      "skin": "01",
+      "current_status": "新增目标，待构建",
+      "current_evidence": {
+        "icon-mini/hd": {
+          "operation": "付费头像已安装，原编码纹理外置；完整读回通过，实机待验",
+          "rollback_recorded": false,
+          "runtime_verified": false,
+          "source": "work/research/external_roles/c017/icon-mini_hd/layout/applied.json"
+        },
+        "icon-full/hd": {
+          "operation": "付费头像已安装，原编码纹理外置；完整读回通过，实机待验",
+          "rollback_recorded": false,
+          "runtime_verified": false,
+          "source": "work/research/external_roles/c017/icon-full_hd/layout/applied.json"
+        },
+        "voice_ja": {
+          "operation": "日语皮肤语音已安装：2 个语音包 61 个物理片，默认段指向付费音频；完整读回通过，实机待验",
+          "runtime_verified": false,
+          "source": "work/backups/voice_ja_20261205_234703_499225.json"
+        },
+        "si": {
+          "operation": "编队SI头像已替换：默认 Sprite 指向付费同像素图像，整包 164 片重建，569 个 Sprite 全部可解析并解码，实机待验",
+          "runtime_verified": false,
+          "source": "work/backups/voice_dp_20261205_234945_320942.json"
+        },
+        "combat/aim_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        },
+        "combat/cover_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        }
+      }
+    },
+    {
+      "character": "c281",
+      "name": "牡丹：百花之王",
+      "skin": "02",
+      "current_status": "新增目标；立绘已投放，待实机",
+      "current_evidence": {
+        "standing/hd": {
+          "operation": "付费立绘已安装，CAB 身份已按入口修正；用户确认显示正常",
+          "rollback_recorded": false,
+          "runtime_verified": true,
+          "source": "work/research/c281_paid_standing/layout/applied.json",
+          "previous_feedback": "此前默认立绘显示正常，不适用于本次付费候选",
+          "runtime_feedback": "我看ok了"
+        },
+        "icon-mini/hd": {
+          "operation": "付费头像已安装，原编码纹理外置；完整读回通过，实机待验",
+          "rollback_recorded": false,
+          "runtime_verified": false,
+          "source": "work/research/external_roles/c281/icon-mini_hd/layout/applied.json"
+        },
+        "icon-full/hd": {
+          "operation": "付费头像已安装，原编码纹理外置；完整读回通过，实机待验",
+          "rollback_recorded": false,
+          "runtime_verified": false,
+          "source": "work/research/external_roles/c281/icon-full_hd/layout/applied.json"
+        },
+        "si": {
+          "operation": "编队SI头像已替换：默认 Sprite 指向付费同像素图像，整包 164 片重建，569 个 Sprite 全部可解析并解码，实机待验",
+          "runtime_verified": false,
+          "source": "work/backups/voice_dp_20261205_234945_320942.json"
+        },
+        "combat/aim_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        },
+        "combat/cover_hd": {
+          "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+          "source": "work/research/combat_single_block_trial/install/applied.json",
+          "runtime_verified": false,
+          "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+          "rollback_recorded": false
+        }
+      },
+      "invalidated_history_note": "旧替换记录键已随版本失效，本次为新键下的重新安装"
+    }
+  ],
+  "excluded": [
+    {
+      "character": "c821",
+      "name": "Emilia",
+      "reason": "用户明确不需要再换",
+      "restore_existing": false
+    }
+  ],
+  "updated": "2026-11-09",
+  "verification_policy": "用户宣布所有历史写入状态作废；历史报告仅作证据，所有角色及资源须重新核验，不能据此宣称生效；不代表回滚游戏文件"
+}
