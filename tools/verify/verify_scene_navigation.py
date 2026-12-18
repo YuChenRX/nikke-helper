@@ -193,7 +193,7 @@ class NavigationRun:
             return True
         pages = {
             "CommonArkEntered": {"ark", "arena_reward_info"},
-            "__CommonArkTitleTight": {"ark", "arena_reward_info"},
+            "__CommonArkTitleTight": {"ark", "arena_reward_info", "ark_before_update"},
             "__CommonArkTitleWide": {"ark", "arena_reward_info"},
             "CommonArkCornerVisible": {"arena", "interception", "simulation", "tower"},
             "CommonArkVisible": {"hall", "hall_dimmed"},
@@ -202,30 +202,35 @@ class NavigationRun:
             "CommonFreeStateVisible": {"hall", "hall_dimmed"},
             "CommonEnterOutpost": {"hall"},
             "OutpostMainPageEntered": {"outpost"},
-            "ArkEnterArena": {"ark"},
+            "ArkEnterArena": {"ark", "ark_before_update"},
             "ArkEnterInterception": {"ark"},
             "SimulationRoomEnterMain": {"ark"},
             "ArkEnterTribeTower": {"ark"},
             "RookieArenaVisible": {"arena"},
             "SpecialArenaVisible": {"arena"},
-            "ChampionArenaVisible": {"arena"},
+            "ChampionArenaVisible": {"arena", "arena_updated"},  # 通知遮罩下仍能读到首页文字
             # Arena sub pages are a distinct state: the top-left title is the
             # arena name, and only the back button can return to the hub.
-            "RookieArenaMainPageEntered": {"arena_sub"},
-            "SpecialArenaMainPageEntered": {"arena_sub"},
+            "RookieArenaMainPageEntered": {"arena_sub", "arena_opponents"},
+            "SpecialArenaMainPageEntered": {"arena_sub", "arena_opponents"},
             "ChampionArenaMainPageEntered": {"arena_sub"},
+            "ArenaClickFreeBattle": {"arena_opponents"},
+            "ArenaFreeBattleVisible": {"arena_battle"},
+            "BattleMainVisible": {"arena_battle"},
+            "BattleAvailable": {"arena_battle"},
+            "ArenaInfoUpdatedVisible": {"arena_updated"},
             # 各子页左下角都有返回键：竞技场子页退回竞技场首页，其他方舟子页直接退回方舟；
             # 竞技场首页自己也有返回到方舟（顶栏只写「竞技场」，只能由 ArenaMainPageEntered 认出来）。
-            "CommonGoBack": {"arena", "arena_sub", "interception", "simulation", "tower"},
+            "CommonGoBack": {"arena", "arena_sub", "arena_opponents", "interception", "simulation", "tower"},
             "InterceptionMainPageEntered": {"interception"},
             "SimulationRoomMainPageEntered": {"simulation"},
             "TribeTowerSelectPageEntered": {"tower"},
-            "CommonClickHomeButton": {"unknown", "outpost", "arena", "interception", "simulation", "tower", "shop"},
+            "CommonClickHomeButton": {"unknown", "outpost", "ark", "arena", "interception", "simulation", "tower", "shop"},
             "CommonClickHall": {"unknown", "outpost", "arena", "interception", "simulation", "tower"},
             "CommonClickFreeState": {"hall"},
             "CommonNoticeVisible": {"hall_notice"},
             "CommonClosePage": {"hall_notice", "arena_reward_info", "hall_dimmed"},
-            "CommonConfirmAction": {"arena_reward_info"},
+            "CommonConfirmAction": {"arena_reward_info", "arena_updated"},
             "CommonConfirmReward": {"arena_reward_popup", "hall_reward"},
             "ArenaSpecialRewardInfoVisible": {"arena_reward_info"},
             "ArenaSpecialRewardResultVisible": {"arena_reward_popup"},
@@ -235,6 +240,8 @@ class NavigationRun:
             "HallEnterCashShop": {"hall", "hall_dimmed"},
             "FriendManagementOnFriendPage": {"friend"},
             "FriendManagementClickFriendEntry": {"hall"},
+            "__ScenePrivateSortieVisible": {"hall"},
+            "MapPushingPageEntered": {"field"},
             "AdviseMainPageEntered": {"advise"},
             "AdviseNikkeMainPageEntered": {"nikke"},
             "AdviseClickAdvisePage": {"nikke"},
@@ -282,10 +289,15 @@ class NavigationRun:
                 "CommonClickFreeState": "hall_notice", "CommonClosePage": "hall",
                 "CommonClickArk": "ark",
                 "__ScenePrivateClickArk": "ark",
-                "__ScenePrivateClickOutpost": "outpost", "__SceneArkClickArena": "arena",
+                "__ScenePrivateClickOutpost": "outpost",
+                "__SceneArkClickArena": "arena_updated" if self.page == "ark_before_update" else "arena",
+                "ArenaClickFreeBattle": "arena_battle", "ArenaConfirmFreeBattle": "arena_updated",
+                "RookieArenaReturnToHub": "arena", "SpecialArenaReturnToHub": "arena",
+                "__SceneArkConfirmArenaUpdate": "hall",
                 "__SceneArkClickInterception": "interception",
                 "__SceneArkClickSimulationRoom": "simulation", "__SceneArkClickTribeTower": "tower",
                 "__ScenePrivateClickShop": "shop", "__ScenePrivateClickFriend": "friend",
+                "__ScenePrivateClickMapPushing": "field",
                 "AdviseClickAdvisePage": "advise",
             }
             if node == "CommonGoBack":
@@ -335,7 +347,7 @@ class NavigationRun:
             elif node == "CommonClickBlank":
                 pass  # Existing interception entry popup dismissal.
             elif node in {"ArenaMain", "OutpostMain", "InterceptionMain", "SimulationRoomMain", "TribeTowerMain",
-                          "AdviseMain", "CashShopMain", "AccountNurturingMain", "RedDotClearMain"}:
+                          "AdviseMain", "CashShopMain", "AccountNurturingMain", "RedDotClearMain", "MapPushingFlow"}:
                 pass  # RuntimeQuotaCheck boundary.
             else:
                 return self.unexpected(f"unexpected business action: {node}")
@@ -411,12 +423,13 @@ def check_behaviors(run):
                         ("SceneEnterOutpost", "outpost"), ("SceneEnterArena", "arena"),
                         ("SceneEnterInterception", "interception"),
                         ("SceneEnterSimulationRoom", "simulation"), ("SceneEnterTribeTower", "tower"),
-                        ("SceneEnterShop", "shop"), ("SceneEnterFriend", "friend")):
+                        ("SceneEnterShop", "shop"), ("SceneEnterFriend", "friend"),
+                        ("SceneEnterMapPushing", "field")):
         assert run.run(entry, page) == SUCCEEDED, (entry, run.completed)
         assert not run.actions, (entry, run.actions)
         assert run.page == page
         count += 1
-    print("[PASS] 9个纯导航入口已在目标页时不点击、不执行业务")
+    print(f"[PASS] {count}个纯导航入口已在目标页时不点击、不执行业务")
 
     for entry, parent, target in (("SceneEnterOutpost", "hall", "outpost"),
                                    ("SceneEnterArena", "ark", "arena"),
@@ -424,16 +437,46 @@ def check_behaviors(run):
                                    ("SceneEnterSimulationRoom", "ark", "simulation"),
                                    ("SceneEnterTribeTower", "ark", "tower"),
                                    ("SceneEnterShop", "hall", "shop"),
-                                   ("SceneEnterFriend", "hall", "friend")):
+                                   ("SceneEnterFriend", "hall", "friend"),
+                                   ("SceneEnterMapPushing", "hall", "field")):
         assert run.run(entry, parent) == SUCCEEDED, (entry, run.completed, run.actions)
         assert run.page == target and len(run.actions) == 1, (entry, run.actions)
         count += 1
     print("[PASS] 父页进入只导航，And引用没有执行原Enter业务后续")
 
+    assert run.run("SceneEnterMapPushing", "hall", missing={"__ScenePrivateSortieVisible"}) == FAILED
+    assert not run.actions and "__ScenePrivateRecoverHall" not in run.completed, run.completed
+    count += 1
+    assert run.run("SceneEnterMapPushing", "hall", missing={"MapPushingPageEntered"}) == FAILED
+    assert run.actions == ["__ScenePrivateClickMapPushing"] and run.page == "field", run.actions
+    count += 1
+    assert run.run("SceneEnterMapPushing", "unknown", visible={"__ScenePrivateSortieVisible"}) == SUCCEEDED
+    assert run.completed.index("__ScenePrivateRecoverHall") < run.completed.index("__ScenePrivateClickMapPushing")
+    assert run.page == "field", run.completed
+    count += 1
+    print("[PASS] 只在大厅点击作战出击，入口缺失时不点击，未确认野外时不放行")
+
     assert run.run("SceneEnterArena", "unknown") == SUCCEEDED, (run.completed, run.actions)
     assert run.page == "arena"
     count += 1
     print("[PASS] 未知页面经大厅和方舟恢复目标")
+
+    # 进入导航时或点击入口后遇到通知，遮罩下的首页文字都不能提前结束导航。
+    from_hall = ["__ScenePrivateClickArk", "__SceneArkClickArena"]
+    after_update = ["__SceneArkConfirmArenaUpdate"] + from_hall
+    for page, prefix in (("arena_updated", []), ("ark_before_update", ["__SceneArkClickArena"])):
+        assert run.run("SceneEnterArena", page) == SUCCEEDED, run.completed
+        assert run.page == "arena" and run.actions == prefix + after_update, (page, run.actions)
+        assert run.completed[-1] == "ArenaMainPageEntered" and "ArenaCornerFlow" not in run.completed
+        count += 1
+    for single in ("CommonConfirmAction", "ArenaInfoUpdatedVisible"):
+        assert run.run("SceneEnterArena", "arena", visible={single}) == SUCCEEDED, run.completed
+        assert not run.actions, (single, run.actions)
+        count += 1
+    assert run.run("SceneEnterArena", "arena_updated", frozen=True) == FAILED, run.completed
+    assert run.actions == ["__SceneArkConfirmArenaUpdate"], run.actions
+    count += 1
+    print("[PASS] 竞技场导航优先处理更新通知，确认后画面不变时不再点击")
 
     # 误入新人/特殊/冠军竞技场子页时，只能用左下角返回键退回首页；缺了这条
     # 逃生路径，子页上所有首页识别必然失败，整条任务会等到导航超时才判失败。
@@ -468,6 +511,7 @@ def check_behaviors(run):
     for entry, parent, click, limit in (
         ("SceneEnterArk", "hall", "__ScenePrivateClickArk", 3),
         ("SceneEnterOutpost", "hall", "__ScenePrivateClickOutpost", 6),
+        ("SceneEnterMapPushing", "hall", "__ScenePrivateClickMapPushing", 3),
         ("SceneEnterArena", "ark", "__SceneArkClickArena", 3),
         ("SceneEnterInterception", "ark", "__SceneArkClickInterception", 3),
         ("SceneEnterSimulationRoom", "ark", "__SceneArkClickSimulationRoom", 3),
@@ -480,7 +524,7 @@ def check_behaviors(run):
         else:
             assert run.actions == [click] * limit, (entry, run.actions)
         count += 1
-    print("[PASS] 画面不推进时入口点击有界：方舟/方舟模块3次，前哨基地6次，最终失败")
+    print("[PASS] 画面不推进时入口点击有界：作战出击、方舟及方舟模块3次，前哨基地6次，最终失败")
     print("[PASS] 拦截战入场点击无效时仅3次入口点击+3次空白点击，不耗尽公共预算")
 
     # Stop at business boundaries. The real Main and scene navigation are still
@@ -490,6 +534,23 @@ def check_behaviors(run):
     assert run.page == "interception" and "InterceptionBattleFlow" in run.completed
     count += 1
     print("[PASS] Main跨场景恢复后额度动作只执行一次")
+
+    map_probe = {"MapPushingTaskFlow": {"next": []}}
+    for page in ("field", "hall", "shop", "ark", "arena", "outpost", "unknown"):
+        assert run.run("MapPushingFlow", page, extra=map_probe) == SUCCEEDED, (page, run.completed)
+        assert run.page == "field" and run.completed[-1] == "MapPushingTaskFlow", run.completed
+        assert run.actions.count("MapPushingFlow") == 1, run.actions
+        assert run.actions.count("__ScenePrivateClickMapPushing") == int(page != "field"), run.actions
+        assert ("CommonReturnHall" in run.completed) == (page not in {"field", "hall"}), run.completed
+        count += 1
+    print("[PASS] 自动推图直接复用野外，其他页面按需经大厅进入，额度只检查一次")
+
+    # 模拟没有返回途径的页面，限制空白点击以便验证失败边界。
+    assert run.run("MapPushingFlow", "ark", missing={"CommonClickHomeButton", "CommonClickHall"},
+                   extra={**map_probe, "CommonClickBlank": {"max_hit": 1}}) == FAILED
+    assert "MapPushingTaskFlow" not in run.completed and "__ScenePrivateClickMapPushing" not in run.actions
+    count += 1
+    print("[PASS] 无法回大厅时不放行推图")
 
     claim_expected = run.nodes["ArenaSpecialRewardBadgeVisible"]["recognition"]["param"]["expected"]
     claim_pattern = re.compile("|".join(claim_expected))
@@ -552,6 +613,36 @@ def check_behaviors(run):
                            "ArenaDismissSpecialReward", "CommonConfirmAction"], run.actions
     count += 1
     print("[PASS] 领奖后百分比仍可见；专属确认只借用识别，不占用公共确认动作预算")
+
+    # 两种对手列表均能看到返回键，仍应优先发起免费战斗。通知处理完后只回首页分派一次。
+    battle = ["ArenaClickFreeBattle", "ArenaConfirmFreeBattle"]
+    for arena in ("RookieArena", "SpecialArena"):
+        flow, back = arena + "CornerFlow", arena + "ReturnToHub"
+        assert run.run(flow, "arena_opponents", extra=disabled, visible={"RookieArenaRedDotVisible"}) == SUCCEEDED
+        assert run.actions == battle + after_update, run.actions
+        assert run.page == "arena" and run.completed.count("ArenaCornerFlow") == 1, run.completed
+        assert run.run(flow, "arena_sub") == SUCCEEDED and run.actions == [back], run.actions
+        assert run.page == "arena" and "ArenaCornerFlow" in run.completed, run.completed
+        assert run.run(flow, "arena_sub", frozen=True) == FAILED, run.completed
+        assert run.actions == [back] and run.failed_nodes == [back], (run.actions, run.failed_nodes)
+        count += 3
+
+        # 模拟已进入分派循环后画面变化；其他竞技场子页仍有自己的标题和返回键。
+        resumed = {flow: {"recognition": {"type": "DirectHit"}}}
+        for page in ("arena_sub", "ark", "hall"):
+            assert run.run(flow, page, extra=resumed, missing={arena + "MainPageEntered"},
+                           visible={"CommonGoBack"}) == FAILED, (flow, page, run.completed)
+            assert not run.actions and "SceneEnterArena" not in run.completed, (page, run.actions)
+            count += 1
+        assert run.run(flow, "arena_updated", extra=resumed, visible={"CommonGoBack"}) == SUCCEEDED, run.completed
+        assert run.actions == after_update and run.page == "arena", run.actions
+        count += 1
+    print("[PASS] 新人和特殊竞技场优先免费战斗，仅在对应子页返回一次，通知交给场景导航")
+
+    assert run.run("SpecialArenaCornerFlow", "arena_opponents", missing={"ArenaInfoUpdatedVisible"}) == FAILED
+    assert run.actions == battle and run.failed_nodes == ["ArenaFreeBattleFlow"], (run.actions, run.failed_nodes)
+    count += 1
+    print("[PASS] 免费战斗等待期间只有确认按钮时不点击")
 
     advise_disabled = option_overrides("Advise.json", NikkeAdvise="No")
     for page in ("nikke", "advise"):
@@ -792,7 +883,7 @@ def main():
     nodes = read_nodes(args.resource)
     required = {"SceneEnterHall", "SceneEnterArk", "SceneEnterOutpost", "SceneEnterArena",
                 "SceneEnterInterception", "SceneEnterSimulationRoom", "SceneEnterTribeTower",
-                "SceneEnterShop", "SceneEnterFriend"}
+                "SceneEnterShop", "SceneEnterFriend", "SceneEnterMapPushing"}
     assert not required - nodes.keys(), f"缺少场景入口：{sorted(required - nodes.keys())}"
     log_dir = Path(tempfile.mkdtemp(prefix="mda-scene-navigation-"))
     maa, cookie = load_api(args.dll, log_dir)
