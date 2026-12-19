@@ -1,0 +1,20 @@
+{
+  "written": true,
+  "changed_chunks": 12,
+  "backup_manifest": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c225_burst_clean_rebuild_20261219_175733_564340.json",
+  "complete_bundle_readback": true,
+  "outside_allowed_references_preserved": true,
+  "runtime_verified": false,
+  "bundles": [
+    {
+      "key": "spotskillcutscene_assets_c225_00_cut_scene_fa9bbf5afb6a74cfadcc268a537715b2.bundle",
+      "sha256": "b5a68f59a74cea5aca76067b2fefb48017c9a385b4e6025b9b57a99bc1cc4d3d"
+    }
+  ],
+  "catalog_idx_sha256": {
+    "E:\\game\\nikke\\Unity\\com_proximabeta_NIKKE\\com.shiftup.patch\\core\\chunk\\store.cdb.idx": "470d34769280fcfef5f1a84d36b7bf2f0f2d0d9cdd671a49ef59c54d2f5153d0",
+    "E:\\game\\nikke\\Unity\\com_proximabeta_NIKKE\\com.shiftup.patch\\core\\catalog.ndb": "71901df6e9d0f13ebfff267996282ee2efbf4144a65b4b3d118779b60390c28b"
+  },
+  "external_stream": "E:\\game\\nikke\\NIKKE\\game\\NIKKE_Data\\nikke_helper_c225_paid_de892f539020c71bc744.resS",
+  "external_sha256": "de892f539020c71bc7444a259ac3e0329461216f9f8525c471415c7c8b67e33e"
+}

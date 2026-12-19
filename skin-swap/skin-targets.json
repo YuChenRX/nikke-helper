@@ -350,13 +350,12 @@
                 "combat/physics": "本轮已配套投放：cover(合并)；未覆盖 aim: 分片压缩容量不足，保留默认配置；aim-shooting: 分片压缩容量不足，保留默认配置",
                 "subtitle": "字幕已指向皮肤键 8/8 行，日文文本齐全",
                 "burst": {
-                    "operation": "已安装并通过整包与外置流读回",
-                    "sha256": "1e2abcee4480a4c5ffa4d6f98c7292058ef403efb73b61d5996afcee72b3e80e",
+                    "operation": "按付费包重建自洽层级后投放，纹理外置；整包读回一致",
+                    "sha256": "b5a68f59a74cea5aca76067b2fefb48017c9a385b4e6025b9b57a99bc1cc4d3d",
                     "bundle_key": "spotskillcutscene_assets_c225_00_cut_scene_fa9bbf5afb6a74cfadcc268a537715b2.bundle",
-                    "source": "work/research/burst_c225/embedded_shader/large_first/preload_full/mesh_stream/layout/applied.json",
+                    "source": "work/research/burst_c225/rebuild/applied.json",
                     "runtime_verified": false,
-                    "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c225_burst_fixed_20261203_230241_903033.json",
-                    "rollback_recorded": false
+                    "runtime_status": "待实机确认"
                 },
                 "icon-full/hd": {
                     "operation": "已回退到更新后的官方基线（大厅加载异常）",
@@ -385,9 +384,9 @@
                     "state": "字幕已指向皮肤键 8/8 行，日文文本齐全"
                 },
                 "burst": {
-                    "status": "待实机确认",
+                    "status": "待实机确认（重建包）",
                     "runtime_verified": false,
-                    "feedback": "固定槽及两份外置流已核验，待触发大招确认演出、特效和声音"
+                    "feedback": "旧包含 206 个节点、9 处父子不一致；改为按付费包 105 节点重建，配对与引用校验通过"
                 },
                 "icon-full/hd": {
                     "status": "已回退（大厅加载异常）",

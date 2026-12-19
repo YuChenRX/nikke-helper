@@ -2366,27 +2366,26 @@ window.data = [
     "column": "burst",
     "label": "大招动画",
     "target_skin": "Longing Flower",
-    "operation": "已安装并通过整包与外置流读回",
+    "operation": "按付费包重建自洽层级后投放，纹理外置；整包读回一致",
     "current_file": "文件与候选一致",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-    "runtime": "待实机确认",
+    "runtime": "待实机确认（重建包）",
     "replacement_method": "待关联构建报告",
     "classification": "待分类",
     "replacement_recorded": true,
     "next_step": null,
-    "expected_sha256": "1e2abcee4480a4c5ffa4d6f98c7292058ef403efb73b61d5996afcee72b3e80e",
-    "actual_sha256": "1e2abcee4480a4c5ffa4d6f98c7292058ef403efb73b61d5996afcee72b3e80e",
+    "expected_sha256": "b5a68f59a74cea5aca76067b2fefb48017c9a385b4e6025b9b57a99bc1cc4d3d",
+    "actual_sha256": "b5a68f59a74cea5aca76067b2fefb48017c9a385b4e6025b9b57a99bc1cc4d3d",
     "target_record": {
-      "operation": "已安装并通过整包与外置流读回",
-      "sha256": "1e2abcee4480a4c5ffa4d6f98c7292058ef403efb73b61d5996afcee72b3e80e",
+      "operation": "按付费包重建自洽层级后投放，纹理外置；整包读回一致",
+      "sha256": "b5a68f59a74cea5aca76067b2fefb48017c9a385b4e6025b9b57a99bc1cc4d3d",
       "bundle_key": "spotskillcutscene_assets_c225_00_cut_scene_fa9bbf5afb6a74cfadcc268a537715b2.bundle",
-      "source": "work/research/burst_c225/embedded_shader/large_first/preload_full/mesh_stream/layout/applied.json",
+      "source": "work/research/burst_c225/rebuild/applied.json",
       "runtime_verified": false,
-      "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c225_burst_fixed_20261203_230241_903033.json",
-      "rollback_recorded": false
+      "runtime_status": "待实机确认"
     },
-    "runtime_feedback": "固定槽及两份外置流已核验，待触发大招确认演出、特效和声音",
+    "runtime_feedback": "旧包含 206 个节点、9 处父子不一致；改为按付费包 105 节点重建，配对与引用校验通过",
     "runtime_evidence": null
   },
   {
@@ -13970,6 +13969,6 @@ window.data = [
 ];
 
 window.matrixInfo = {
-  "generated_at": "2026-12-17T23:25:59.506280+08:00",
+  "generated_at": "2026-12-19T18:07:36.389805+08:00",
   "policy": "操作、当前内容与实机确认独立；相同分类和路径复用方法验证"
 };
