@@ -118,8 +118,10 @@ jobs:
       'macos-latest' || 'ubuntu-latest') }}
     strategy:
       matrix:
-        os: [ win, macos, linux ]
-        arch: [ x86_64, aarch64 ]
+        # fork 只发 Windows 桌面包（妮姬 PC 客户端仅 Windows），打包脚本也只产出 win-x86_64；
+        # 其余平台白跑，且 macOS arm64 Runner 常因容量不足被取消，连带 release 整轮跳过。
+        os: [ win ]
+        arch: [ x86_64 ]
       fail-fast: false
 
     steps:

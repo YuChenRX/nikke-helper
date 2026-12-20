@@ -94,3 +94,14 @@ CONFLICT (content): Merge conflict in AGENTS.md
 处置：fork 约定迁移到 `docs/fork-agents.md`（上游不会碰），根目录 `AGENTS.md` 当作上游自有文件——冲突时取上游整份版本，再用 `tools/append_fork_agents.py` 把 fork 段落追加到末尾（带 `<!-- fork-agents:start -->` 标记，脚本幂等）。上游在没有改动该段落时仍可正常自动合并，`AGENTS.md` 内容始终等于上游版本加末尾 fork 段落。
 
 要改 fork 约定请改 `docs/fork-agents.md`，再本地跑一次 `python tools/append_fork_agents.py` 刷新根 `AGENTS.md`。
+
+## 2026-12-20 发布矩阵瘦身
+
+`install (macos, aarch64)` 连续多轮因 GitHub 托管 macOS arm64 Runner 容量不足被取消：
+
+```text
+The job was not acquired by Runner of type hosted even after multiple attempts
+Due to capacity constraints, jobs targeting macOS arm64 runners may experience longer queue times.
+```
+
+该作业失败会让 `release` 整轮跳过，导致上游同步成功却迟迟没有新版本。fork 的打包脚本 `tools/apply_fork_overrides.py` 只产出 `MDA-win-x86_64-$tag.zip`，其余平台产物根本不会被使用；NIKKE PC 客户端也只有 Windows。因此 `install` 矩阵改为仅 `win` / `x86_64`，构建时间从 8 份降到 1 份，也不再受 macOS 队列影响。
