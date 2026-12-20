@@ -37,7 +37,7 @@ python -m unittest tools.verify.test_sync_permissions -v
 | 结构文件           | `agent/go-service/taskersink/membership/memberdata.go`      | 取上游后回写 `checkMembership` | 上游的超时预算、缓存回退、新增字段要保留，只把会员校验换回离线实现 |
 | 结构文件           | `scripts/check-desc.mjs`                                    | 直接取上游                     | desc 护栏由上游持续加规则，fork 不保留旧版                         |
 | 上游所有的资源路径 | `assets/resource/pipeline/**`、`assets/resource/model/**`   | 直接取上游                     | fork 在这两处没有定制；不兜底会让整点同步小时级反复失败            |
-| 结构文件           | `AGENTS.md`                                                 | 取上游后追加 fork 段落         | 上游持续重构该文档，fork 约定改存 `docs/fork-agents.md`             |
+| 结构文件           | `AGENTS.md`                                                 | 取上游后追加 fork 段落         | 上游持续重构该文档，fork 约定改存 `docs/fork-agents.md`            |
 
 回写脚本：
 
