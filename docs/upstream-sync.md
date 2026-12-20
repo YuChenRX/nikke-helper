@@ -37,6 +37,7 @@ python -m unittest tools.verify.test_sync_permissions -v
 | 结构文件           | `agent/go-service/taskersink/membership/memberdata.go`      | 取上游后回写 `checkMembership` | 上游的超时预算、缓存回退、新增字段要保留，只把会员校验换回离线实现 |
 | 结构文件           | `scripts/check-desc.mjs`                                    | 直接取上游                     | desc 护栏由上游持续加规则，fork 不保留旧版                         |
 | 上游所有的资源路径 | `assets/resource/pipeline/**`、`assets/resource/model/**`   | 直接取上游                     | fork 在这两处没有定制；不兜底会让整点同步小时级反复失败            |
+| 结构文件           | `AGENTS.md`                                                 | 取上游后追加 fork 段落         | 上游持续重构该文档，fork 约定改存 `docs/fork-agents.md`             |
 
 回写脚本：
 
@@ -79,3 +80,17 @@ npm run check:theme       # 活动主题路由
 npm run test:theme
 npx --no-install maa-tools check
 ```
+
+## 2026-12-20 `AGENTS.md` 反复冲突
+
+连续 5 次定时同步（`50497852499`、`50546668055`、`50563281003`、`50591602098`、`50631439695`）都在同一处失败：
+
+```text
+CONFLICT (content): Merge conflict in AGENTS.md
+```
+
+原因：上游近期在重构 `AGENTS.md`（拆分 `docs/commit-spec.md`、`docs/event-theme-routing.md`、补充大活动扫荡约定），而 fork 的几条额外约定正好写在「项目约定」这段被改的区域里，两边都动同一批行就必然冲突。
+
+处置：fork 约定迁移到 `docs/fork-agents.md`（上游不会碰），根目录 `AGENTS.md` 当作上游自有文件——冲突时取上游整份版本，再用 `tools/append_fork_agents.py` 把 fork 段落追加到末尾（带 `<!-- fork-agents:start -->` 标记，脚本幂等）。上游在没有改动该段落时仍可正常自动合并，`AGENTS.md` 内容始终等于上游版本加末尾 fork 段落。
+
+要改 fork 约定请改 `docs/fork-agents.md`，再本地跑一次 `python tools/append_fork_agents.py` 刷新根 `AGENTS.md`。

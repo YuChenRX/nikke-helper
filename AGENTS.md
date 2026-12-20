@@ -53,14 +53,9 @@
 
 ## 项目约定
 
-- 与用户对话、生成文件内容、生成 commit 信息时优先使用中文。
-- 提及妮姬角色时，所有面向用户的说明、进度、表格和测试请求都只用角色中文名，区分不同版本时写完整称号，禁止附带或单独使用内部角色编号。
-- commit 后直接 `git push origin main`，不要停下来询问是否推送；用户已授权自动推送。（2026-11-15 更新，覆盖旧的“由用户决定何时推送”）
-- 本机 SSH 到 GitHub 会被代理挡掉（`Connection closed by 198.18.0.77:22`）；`origin` 已改为 HTTPS，凭据由 `gh auth setup-git` 提供，推送失败先试 `git push origin main`，不要回退到 SSH。
-- 远端定时同步失败时：先看 `gh run view <id> -R YuChenRX/nikke-helper --log-failed`，修好白名单/冲突后在本地合并验证并推送，必要时 `gh workflow run "sync upstream release"` 立即验证，不必等下一个整点。
-- commit 信息应使用中文并遵守 Conventional Commits 风格。
-- commit scope 涉及具体任务时，使用任务本身的正式名称并保持原有大小写和连续拼写（例如 `SoloRaid`，不要写成 `solo-raid`）。
-- commit scope 涉及活动主题时，使用对应任务的正式名称 `LargeEvent` 或 `SmallEvent`，不要使用具体主题名（例如 `ProjectMatis`）。
+- 与用户对话、生成文件内容时优先使用中文。
+- 编写、检查或重写 commit 信息前必读[提交规范](docs/commit-spec.md)。中文 Conventional Commits 的标题、任务与活动 scope、正文字段、提交核验和对话收尾以该文件为准。
+- 只提交本任务的变更，保留其他任务的暂存和工作区内容。提交后不自动 push，由用户决定何时推送。
 - 本地化 JSON 的键序由 Prettier 及其排序插件统一维护。
 - 界面任务顺序由 `assets/interface.json` 的 `import` 顺序决定（客户端按 import 逐个追加任务再按 `group` 归桶，桶内不二次排序），调整任务显示顺序时改 `import`，不要改 `tasks/*.json` 的书写顺序。
 - 大活动和小活动的主题 i18n 显示名统一使用全大写；新增或调整主题时，同时检查 `LargeEventTheme` 和 `SmallEventTheme` 的往期主题是否保持一致。
@@ -113,7 +108,7 @@
 - **延迟出现的界面用 `wait_freezes` 桥接**：`next` 每轮把每个候选各识别一次（间隔 `rate_limit`，默认 1s；总预算为当前节点 `timeout`，默认 20s），全部未命中按节点失败处理；因此每个 `next` 都需要一个必然命中的终止节点（`CommonEndTask`）。但 `DirectHit` 终止节点会**抢跑**：弹框/结算晚出现一次就被兜底拦走。凡是「点击后过一会儿才出现」的界面，都在点击节点上挂 `post_wait_freezes`（`time` 是要静止多久，`rate_limit` 是采样间隔，建议 200ms 以捕捉过渡帧）。实测：点「使用」→ 弹框约 0.3s；点弹框「使用」→ REWARD 约 1.1s；只等 200ms 会在过渡静止帧上提前返回。`wait_freezes` 失败不阻断流程（框架忽略返回值）。
 - **页面遍历用 `[JumpBack]`**：照 `DailyRewards` 的形态——分发节点的 `next` 写 `[JumpBack]各页`，页入口节点 `max_hit: 1`，末尾 `CommonEndTask`。不要造「长链 + 指向下一分类的兜底」，也不要给每页加只做转发的包装节点；弹窗式流程（如领奖）放在产生它的节点 `next` 里，不在每页开头重复兜底。
 - **调试看命中序列，不看任务成功**：`Tasker.Task.Succeeded` 只代表流程跑完。核对 `recognize_list reco hit` / `PipelineTask node done` 判断分支与跳过；`debug/vision/*_<reco_id>.jpg` 是识别失败帧，与 `debug/maafw.log` 时间戳对齐即可量出「点击 → 画面变化」的延迟。
-- **方案整体作废时先回滚**：`git checkout` + `git rm` 回到干净起点再重写，别在旧结构上叠补丁；提交信息正文写实测数据与日志时间点作为证据（提交格式、scope、push 约定见「项目约定」）。
+- **方案整体作废时先回滚**：`git checkout` + `git rm` 回到干净起点再重写，别在旧结构上叠补丁；实测数据与日志时间点按[提交规范](docs/commit-spec.md#三正文)写入正文。
 - `npx maa-tools check` 偶发要 1~2 分钟，放后台跑；改动后必过 `prettier --check` 与 `npm run check:desc`。
 - **OCR 批量会并 ROI**：同一 `next` 列表里的 OCR 节点会被合并成一个 union ROI 跑一次再按节点切分。小字号文本（约 10px 级）在大 union 里容易漏检，结果也可能串到别的节点。计数类小字节点加 `only_rec: true`（源码里 `only_rec` 直接跳过批处理），或把大字号文本与小字数字拆到不同 `next` 列表；怀疑时用 `reco` 对比单 ROI 与 union ROI。
 - **瞬态提示不要挂 `wait_freezes`**：提示条类 UI 存在时间很短；在点击节点上挂 `post_wait_freezes` 会等到提示消失、画面重新稳定才返回，之后再去查就永远查不到。做法是点击节点不等待，点完立刻在 `next` 里查提示节点。
@@ -150,6 +145,7 @@
     - `LittleWitchTrick` Normal 使用 `[-80, -30, 0, 0]`，Hard 使用独立节点的 `[-40, 45, 0, 0]`。后者根据 Hard 糖果位于南瓜右上侧的截图定位，移向左下关卡主体；截图离线回放不代替实机点击后的页面验收。
     - 新增特例主题只新增自己的点击节点并切换路由，旧主题节点与共用节点保持原样。共用扫荡路由与共用扫荡节点均不承载主题偏移，也无需给其他主题逐个写归零补丁。
     - 点击节点保留 `order_by: Vertical`、`index: -1`、`post_wait_freezes: 500`，点击后接 `SmallEventEventStageBattlePage` / `SmallEventGoBack`，不恢复历史的 `max_hit: 1` 或 `[JumpBack]` 点击流程。
+- 大活动各具体主题显式覆盖 `LargeEventEventStageQuickBattleFlow.next`，末尾固定为 `LargeEventClickStoryStageRepeatable`、`LargeEventGoBack`。需要偏移的模板从共用节点移到 `LargeEvent/Themes/{CaseName}.json`，专属点击节点排在共用节点之前。详见[大活动扫荡和小游戏](docs/event-theme-routing.md#大活动扫荡和小游戏)。
 - 大活动小游戏路由 `LargeEventMiniGame` 的 base 指向最新主题小游戏入口并接 `CommonEndTask`；无小游戏时为 `["CommonEndTask"]`。
 - 识别与动作参数的 override 仍按字段继承，换模板不会自动清除偏移。`SmallEventEnterMainPage` / `LargeEventEnterMainPage` 的 `[30, 0, 0, 0]` 属全主题通用入口调参，继续保留在 base。主题专属动作配置应集中在主题节点，避免放入共用节点后要求所有主题反向归零。
 - **`CurrentEvent` 与小游戏机制**：`CurrentEvent` **不携带 `pipeline_override`**，因此当前活动是否跑小游戏**100% 依赖 base 节点的 `LargeEventMiniGame`**！
@@ -159,10 +155,10 @@
 
 ### 适配新主题的操作顺序
 
-1. 为新主题写好完整 case：大活动覆盖三个模板节点与 `LargeEventMiniGame`；小活动覆盖 `SmallEventEnterMainPage`、`SmallEventClickStage`，并按主题是否需要专属偏移/拆分选择扫荡接线：
+1. 为新主题写好完整 case：大活动覆盖三个模板节点、扫荡路由与 `LargeEventMiniGame`；小活动覆盖 `SmallEventEnterMainPage`、`SmallEventClickStage`，并按主题是否需要专属偏移/拆分选择扫荡接线：
     - 常规主题：直接覆盖 `SmallEventClickStageRepeatable.recognition.param.template`，并将 `SmallEventEventStageQuickBattleFlow.next` 设为 `["SmallEventClickStageRepeatable", "SmallEventGoBack"]`，不在 `Themes/` 新建文件。
     - 特例主题（不同难度/Story 需独立 `target_offset` 或拆分点击节点）：先在 `Themes/{CaseName}.json` 声明独立点击节点（不同难度偏移不同时拆节点分别测量），再将完整节点列表加 `SmallEventGoBack` 写入 `SmallEventEventStageQuickBattleFlow.next`。
-2. 更新 base 的当前主题：大活动更新三个模板及小游戏路由；小活动更新 `SmallEventEnterMainPage`、`SmallEventClickStage` 及 `SmallEventEventStageQuickBattleFlow.next`（当前主题为常规主题时同步更新 `SmallEventClickStageRepeatable` 的模板）。
+2. 更新 base 的当前主题：大活动更新三个模板、扫荡路由及小游戏路由；小活动更新 `SmallEventEnterMainPage`、`SmallEventClickStage` 及 `SmallEventEventStageQuickBattleFlow.next`（当前主题为常规主题时同步更新 `SmallEventClickStageRepeatable` 的模板）。
 3. `CurrentEvent` **不动**：它没有 override，base 一改就自动跟随。
 4. 往期主题 case 的 `pipeline_override` 一律保留不动，供用户显式回选仍在开放的老活动。
 5. 跑 `npm run test:theme`、`npm run check:theme`，并执行相关框架离线回放与资源/schema 校验。
@@ -194,9 +190,9 @@
 - **断言 A**：`CurrentEvent` 不得携带非空 `pipeline_override`（否则自动跟随失效）。
 - **断言 B**：所有往期主题 case 必须逐个覆盖同一批模板类节点。漏覆盖的主题在 base 换新后会**静默继承新主题模板**，导致回选老活动时永远匹配不上且不报错——这正是护栏存在的意义。
 - **断言 C**：所有往期主题 case（含 `Other`）必须显式覆盖 `LargeEventMiniGame` 的 `next` 数组。漏覆盖的主题会**静默继承最新主题的小游戏**，导致在老活动中误识别当前小游戏。
-- **断言 D**：小活动共用扫荡节点 `SmallEventClickStageRepeatable` 禁止携带 `target_offset`；每个具体主题必须完整声明扫荡路由（复用共用节点并仅覆盖其 `template`，或使用 `Themes/{CaseName}.json` 专属节点，二者不得混用）；`Themes/` 中禁止存在与共用节点等价的纯样板单节点文件；base 路由及共用模板必须与当前入口模板对应的主题一致；特例节点、模板和动作归同一主题并接回公共后续；共用路由无识别与点击动作，case 不得覆盖主题点击节点；携带非零偏移的 Normal/Hard 混合模板会报错。
+- **断言 D**：大小活动的共用扫荡节点禁止携带 `target_offset`，具体主题必须完整声明扫荡路由。大活动将专属节点排在共用节点之前，不能重复挂载模板。小活动的两种路由不得混用。其余检查见[活动主题路由与点击参数隔离](docs/event-theme-routing.md)。
 
-新增小活动特例主题时，按 case 名命名 `Themes/{CaseName}.json`，护栏自动发现其中节点；常规主题直接复用共用节点即可。公共模板节点或大活动小游戏路由集合变化时，再更新脚本的对应清单。`npm run test:theme` 覆盖换主题漏改路由、共用节点误加偏移、纯样板文件及 Normal/Hard 偏移混用等回归。
+新增大小活动特例主题时，按 case 名命名 `Themes/{CaseName}.json`，护栏自动发现其中节点；常规主题直接复用共用节点即可。公共模板节点或大活动小游戏路由集合变化时，再更新脚本的对应清单。`npm run test:theme` 覆盖换主题漏改路由、共用节点误加偏移、纯样板文件及 Normal/Hard 偏移混用等回归。
 
 ## 大型小活动适配
 
@@ -225,3 +221,17 @@
 - **Normal / Hard 关卡全部 CLEAR 后，关卡行显示 `CLEAR` 而不是 `EVENT`，此时无法截到该模式的 EVENT 模板。**
 - 判断图层归属时不要因为"截图里没有 EVENT"就断定模板作废。更可靠的方式是**用该模板对截图做模板匹配**：若在 ROI 内找不到高分命中（如 < 0.5），才可疑；若截图上该模式已全 CLEAR，属于正常现象。
 - 需要补某模式的模板时，必须在该模式**仍有未 CLEAR 关卡**的状态下截图。
+
+<!-- fork-agents:start -->
+
+## 本 fork 的额外约定
+
+以下内容由本 fork 维护，上游 MDA 不涉及。同步脚本会把它追加到上游 `AGENTS.md` 末尾，所以请改这里，不要直接改根目录 `AGENTS.md`。
+
+- 提及妮姬角色时，所有面向用户的说明、进度、表格和测试请求都只用角色中文名，区分不同版本时写完整称号，禁止附带或单独使用内部角色编号。
+- 与用户对话、生成文件内容、生成 commit 信息时优先使用中文。
+- commit 后直接 `git push origin main`，不要停下来询问是否推送；用户已授权自动推送（2026-11-15 更新，覆盖上游「由用户决定何时推送」）。
+- 本机 SSH 到 GitHub 会被代理挡掉（`Connection closed by 198.18.0.77:22`）；`origin` 已改为 HTTPS，凭据由 `gh auth setup-git` 提供，推送失败先试 `git push origin main`，不要回退到 SSH。
+- 远端定时同步失败时：先看 `gh run view <id> -R YuChenRX/nikke-helper --log-failed`，修好白名单/冲突后在本地合并验证并推送，必要时 `gh workflow run "sync upstream release"` 立即验证，不必等下一个整点。
+
+<!-- fork-agents:end -->

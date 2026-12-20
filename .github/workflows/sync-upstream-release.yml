@@ -94,6 +94,15 @@ jobs:
               done <<< "$(git diff --name-only --diff-filter=U -- "$prefix*")"
             done
 
+            # 上游把 AGENTS.md 当自有文档维护，fork 约定放在 docs/fork-agents.md：
+            # 冲突时取上游整份版本，再把 fork 段落追加到末尾，避免整点任务反复失败。
+            if git diff --name-only --diff-filter=U -- AGENTS.md | grep -q .; then
+              git checkout --theirs -- AGENTS.md
+              python tools/append_fork_agents.py
+              git add -- AGENTS.md
+              echo "  已采用上游版本并追加 fork 段落：AGENTS.md"
+            fi
+
             git restore --source="$before" --staged --worktree -- .github/workflows/
             if [ -f tools/apply_fork_overrides.py ]; then
               python tools/apply_fork_overrides.py
