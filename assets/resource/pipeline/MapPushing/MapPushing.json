@@ -71,24 +71,26 @@
             }
         }
     },
-    "MapPushingClickMonster": {
-        "desc": "选怪并点击出发", // next 顺序即优先级：战斗/剧情已出现 → 机关 → 再选怪（点不出去就重选）
+    "MapPushingMonsterTarget": {
+        "desc": "离画面中心最近的怪物",
         "recognition": {
-            "type": "And", // 取离画面中心最近的那只怪；fallback=fail 表示没有候选就判未命中，不拿检测框兜底去点空地
+            "type": "Custom",
+            "param": {
+                "custom_recognition": "CenterPriorityRecognition",
+                "custom_recognition_param": {
+                    "entry": "MapPushingClickMonsterRaw",
+                    "fallback": "fail" // 没有候选时不点击空地
+                }
+            }
+        }
+    },
+    "MapPushingClickMonster": {
+        "desc": "选怪并点击出发",
+        "recognition": {
+            "type": "And",
             "param": {
                 "all_of": [
-                    {
-                        "recognition": {
-                            "type": "Custom",
-                            "param": {
-                                "custom_recognition": "CenterPriorityRecognition",
-                                "custom_recognition_param": {
-                                    "entry": "MapPushingClickMonsterRaw",
-                                    "fallback": "fail"
-                                }
-                            }
-                        }
-                    }, // 放首位：命中框就是选怪结果，Click 才会落在怪身上
+                    "MapPushingMonsterTarget", // 放首位以点击选中的怪物
                     "MapPushingMinimapVisible"
                 ]
             }
@@ -97,22 +99,12 @@
         "action": {
             "type": "Click"
         },
-        "post_wait_freezes": {
-            "time": 800, // 点击后等小地图区域静止 800ms 才算走完一步，最多等 3 秒
-            "target": [
-                20,
-                85,
-                122,
-                90
-            ],
-            "threshold": 0.98,
-            "rate_limit": 100,
-            "timeout": 3000
-        },
+        "post_delay": 1200, // 先给近处目标留出转场时间，准备页出现后不再等待小地图
         "next": [
-            "MapPushingTravelInterrupted",
-            "MapPushingClickPlate",
-            "MapPushingClickMonster"
+            "BattleEntryFlow",
+            "CommonSkipPlot",
+            "MapPushingWaitForTravel",
+            "CommonEndTask" // 小地图不可见时交回野外循环，重新判断转场或地图收起
         ]
     },
     "MapPushingClickPlateRaw": {
@@ -133,45 +125,49 @@
             }
         }
     },
+    "MapPushingPlateTarget": {
+        "desc": "先查全图机关，再补查近景",
+        "recognition": {
+            "type": "Or",
+            "param": {
+                "any_of": [
+                    "MapPushingFullMapPlateTarget",
+                    "MapPushingNearbyPlateTarget"
+                ]
+            }
+        }
+    },
+    "MapPushingFullMapPlateTarget": {
+        "recognition": {
+            "type": "Custom",
+            "param": {
+                "custom_recognition": "CenterPriorityRecognition",
+                "custom_recognition_param": {
+                    "entry": "MapPushingClickPlateRaw",
+                    "fallback": "fail"
+                }
+            }
+        }
+    },
+    "MapPushingNearbyPlateTarget": {
+        "recognition": {
+            "type": "Custom",
+            "param": {
+                "custom_recognition": "CenterPriorityRecognition",
+                "custom_recognition_param": {
+                    "entry": "MapPushingClickNearbyPlateRaw",
+                    "fallback": "fail"
+                }
+            }
+        }
+    },
     "MapPushingClickPlate": {
         "desc": "点未开启的机关",
         "recognition": {
-            "type": "And", // 先全图机关检测，再用中央近景补漏；两条都走中心优先、fallback=fail 不兜底
+            "type": "And",
             "param": {
                 "all_of": [
-                    {
-                        "recognition": {
-                            "type": "Or",
-                            "param": {
-                                "any_of": [
-                                    {
-                                        "recognition": {
-                                            "type": "Custom",
-                                            "param": {
-                                                "custom_recognition": "CenterPriorityRecognition",
-                                                "custom_recognition_param": {
-                                                    "entry": "MapPushingClickPlateRaw",
-                                                    "fallback": "fail"
-                                                }
-                                            }
-                                        }
-                                    },
-                                    {
-                                        "recognition": {
-                                            "type": "Custom",
-                                            "param": {
-                                                "custom_recognition": "CenterPriorityRecognition",
-                                                "custom_recognition_param": {
-                                                    "entry": "MapPushingClickNearbyPlateRaw",
-                                                    "fallback": "fail"
-                                                }
-                                            }
-                                        }
-                                    }
-                                ]
-                            }
-                        }
-                    }, // 放首位：命中框就是机关结果，Click 才会落在机关上
+                    "MapPushingPlateTarget", // 放首位以点击选中的机关
                     "MapPushingMinimapVisible"
                 ]
             }
@@ -179,8 +175,27 @@
         "action": {
             "type": "Click"
         },
+        "post_delay": 1200,
+        "next": [
+            "BattleEntryFlow",
+            "CommonSkipPlot",
+            "MapPushingWaitForTravel",
+            "CommonEndTask"
+        ]
+    },
+    "MapPushingWaitForTravel": {
+        "desc": "等待野外移动结束",
+        "recognition": {
+            "type": "And",
+            "param": {
+                "all_of": [
+                    "MapPushingMinimapVisible" // 战斗准备页会遮住小地图，不能用动态背景判断行走状态
+                ]
+            }
+        },
+        "pre_delay": 0,
         "post_wait_freezes": {
-            "time": 800, // 与选怪同一套“等小地图稳定”参数：静止 800ms、最多等 3 秒
+            "time": 800, // 等待结束后弹回野外循环，重新截图选目标
             "target": [
                 20,
                 85,
@@ -189,8 +204,9 @@
             ],
             "threshold": 0.98,
             "rate_limit": 100,
-            "timeout": 3000
-        }
+            "timeout": 1800 // 与点怪和机关的转场等待共用原有行走预算
+        },
+        "post_delay": 0
     },
     "MapPushingClickNearbyPlateRaw": {
         "desc": "中央近景机关补检",
@@ -207,18 +223,6 @@
                     2
                 ],
                 "model": "MapPushing.onnx"
-            }
-        }
-    },
-    "MapPushingTravelInterrupted": {
-        "desc": "战斗准备或剧情已出现，返回推图入口处理",
-        "recognition": {
-            "type": "Or",
-            "param": {
-                "any_of": [
-                    "BattleMainVisible",
-                    "CommonSkipPlot"
-                ]
             }
         }
     },
@@ -265,6 +269,23 @@
             }
         }
     },
+    "MapPushingEnlargedMinimapVisible": {
+        "desc": "大地图弹窗左上角的缩小镜",
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    450,
+                    170,
+                    50,
+                    50
+                ],
+                "template": [
+                    "MapPushing/MinimapEnlarged.png"
+                ]
+            }
+        }
+    },
     "MapPushingCloseMinimapPopup": {
         "desc": "关闭误开的大地图弹窗",
         "recognition": {
@@ -272,22 +293,7 @@
             "param": {
                 "all_of": [
                     "CommonClosePage", // 放首位：命中框即弹窗右上角关闭按钮，直接点击该框
-                    {
-                        "recognition": {
-                            "type": "TemplateMatch", // 弹窗左上角缩小镜只出现在大地图弹窗内，防止误关战斗页或场景杂物
-                            "param": {
-                                "roi": [
-                                    450,
-                                    170,
-                                    50,
-                                    50
-                                ],
-                                "template": [
-                                    "MapPushing/MinimapEnlarged.png"
-                                ]
-                            }
-                        }
-                    }
+                    "MapPushingEnlargedMinimapVisible" // 确认大地图弹窗，避免误关战斗页
                 ]
             }
         },
