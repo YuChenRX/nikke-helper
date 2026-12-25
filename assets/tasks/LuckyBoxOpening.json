@@ -27,7 +27,7 @@
                 {
                     "name": "Yes",
                     "pipeline_override": {
-                        "LuckyBoxOpeningUseRecruitmentItems": {
+                        "LuckyBoxOpeningClickRedDot": {
                             "enabled": true
                         }
                     }
@@ -35,7 +35,7 @@
                 {
                     "name": "No",
                     "pipeline_override": {
-                        "LuckyBoxOpeningUseRecruitmentItems": {
+                        "LuckyBoxOpeningClickRedDot": {
                             "enabled": false
                         }
                     }
@@ -54,9 +54,6 @@
                         "LuckyBoxOpeningBurstManual"
                     ],
                     "pipeline_override": {
-                        "LuckyBoxOpeningOpenManualBoxes": {
-                            "enabled": true
-                        },
                         "LuckyBoxOpeningOpenBurstManualBox": {
                             "enabled": true
                         }
@@ -133,9 +130,6 @@
                         "LuckyBoxOpeningSkillManual"
                     ],
                     "pipeline_override": {
-                        "LuckyBoxOpeningOpenManualBoxes": {
-                            "enabled": true
-                        },
                         "LuckyBoxOpeningOpenSkillManualBox": {
                             "enabled": true
                         }

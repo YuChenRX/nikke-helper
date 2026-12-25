@@ -61,8 +61,6 @@
             "[JumpBack]LuckyBoxOpeningSelectCollectionCategory",
             "[JumpBack]LuckyBoxOpeningSelectUpgradingCategory",
             "[JumpBack]LuckyBoxOpeningSelectSkillsCategory",
-            "[JumpBack]LuckyBoxOpeningUseRecruitmentItems",
-            "[JumpBack]LuckyBoxOpeningOpenManualBoxes",
             "[JumpBack]LuckyBoxOpeningOpenProfileCustomPack",
             "CommonEndTask"
         ]
@@ -103,7 +101,7 @@
             "type": "Click"
         },
         "post_wait_freezes": {
-            "time": 300,
+            "time": 500,
             "target": [
                 61,
                 173,
@@ -112,6 +110,7 @@
             ]
         },
         "next": [
+            "[JumpBack]LuckyBoxOpeningClickRedDot",
             "LuckyBoxOpeningClickUseAll",
             "CommonEndTask"
         ]
@@ -231,7 +230,7 @@
             "type": "Click"
         },
         "post_wait_freezes": {
-            "time": 300,
+            "time": 500,
             "target": [
                 61,
                 173,
@@ -240,6 +239,8 @@
             ]
         },
         "next": [
+            "[JumpBack]LuckyBoxOpeningOpenBurstManualBox",
+            "[JumpBack]LuckyBoxOpeningOpenSkillManualBox",
             "LuckyBoxOpeningClickUseAll",
             "CommonEndTask"
         ]
@@ -351,41 +352,9 @@
             "CommonEndTask"
         ]
     },
-    "LuckyBoxOpeningUseRecruitmentItems": {
-        "desc": "点红点使用招募道具", // 统一「全部使用」不勾选凭证与铸模，全部使用走完后再切回招募页逐个点红点开启
-        "enabled": true, // 由选项 LuckyBoxOpeningUseRecruitmentItems 控制，默认开启
-        "max_hit": 1,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    10,
-                    140,
-                    60,
-                    340
-                ],
-                "template": "LuckyBoxOpening/Recruitment.png"
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_wait_freezes": {
-            "time": 500,
-            "target": [
-                61,
-                173,
-                1170,
-                447
-            ]
-        },
-        "next": [
-            "[JumpBack]LuckyBoxOpeningClickRedDot",
-            "CommonEndTask"
-        ]
-    },
     "LuckyBoxOpeningClickRedDot": {
         "desc": "点击红点",
+        "enabled": true, // 由选项 LuckyBoxOpeningUseRecruitmentItems 控制，默认开启
         "recognition": {
             "type": "TemplateMatch",
             "param": {
@@ -506,40 +475,6 @@
             "CommonRecruitResultFlow",
             "CommonConfirmReward",
             "LuckyBoxOpeningClickConfirm" //兜底
-        ]
-    },
-    "LuckyBoxOpeningOpenManualBoxes": {
-        "desc": "手册自选宝箱", // 任一手册选项开启后，单独切回技能分类
-        "enabled": false,
-        "max_hit": 1,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    10,
-                    140,
-                    60,
-                    340
-                ],
-                "template": "LuckyBoxOpening/Skills.png"
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_wait_freezes": {
-            "time": 500,
-            "target": [
-                61,
-                173,
-                1170,
-                447
-            ]
-        },
-        "next": [
-            "[JumpBack]LuckyBoxOpeningOpenBurstManualBox",
-            "[JumpBack]LuckyBoxOpeningOpenSkillManualBox",
-            "CommonEndTask"
         ]
     },
     "LuckyBoxOpeningOpenProfileCustomPack": {
