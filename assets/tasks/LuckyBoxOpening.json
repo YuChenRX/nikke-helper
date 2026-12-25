@@ -261,6 +261,7 @@
         "LuckyBoxOpeningOpenProfileCustomPack": {
             "type": "switch",
             "label": "$option.LuckyBoxOpeningOpenProfileCustomPack.label",
+            "icon": "resource/image/icon/ProfileCustomPack.png",
             "cases": [
                 {
                     "name": "Yes",
