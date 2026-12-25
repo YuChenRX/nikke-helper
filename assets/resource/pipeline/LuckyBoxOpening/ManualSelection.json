@@ -120,6 +120,23 @@
             }
         }
     },
+    "LuckyBoxOpeningBurstManualBoxTitle": {
+        "desc": "爆裂手册自选宝箱标题",
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    572,
+                    279,
+                    138,
+                    37
+                ],
+                "expected": [
+                    "爆裂手册自选宝箱"
+                ]
+            }
+        }
+    },
     "LuckyBoxOpeningFindBurstManual": {
         "desc": "核对爆裂宝箱和手册",
         "recognition": {
@@ -128,22 +145,7 @@
                 "all_of": [
                     "LuckyBoxOpeningBurstManual",
                     "LuckyBoxOpeningManualBoxUnlocked",
-                    {
-                        "recognition": {
-                            "type": "OCR",
-                            "param": {
-                                "roi": [
-                                    572,
-                                    279,
-                                    138,
-                                    37
-                                ],
-                                "expected": [
-                                    "爆裂手册自选宝箱"
-                                ]
-                            }
-                        }
-                    }
+                    "LuckyBoxOpeningBurstManualBoxTitle"
                 ]
             }
         },
@@ -151,6 +153,23 @@
         "next": [
             "LuckyBoxOpeningClickManualQuantity"
         ]
+    },
+    "LuckyBoxOpeningSkillManualBoxTitle": {
+        "desc": "技能手册自选宝箱标题",
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    572,
+                    279,
+                    138,
+                    37
+                ],
+                "expected": [
+                    "技能手册自选宝箱"
+                ]
+            }
+        }
     },
     "LuckyBoxOpeningFindSkillManual": {
         "desc": "核对技能宝箱和手册",
@@ -160,22 +179,7 @@
                 "all_of": [
                     "LuckyBoxOpeningSkillManual",
                     "LuckyBoxOpeningManualBoxUnlocked",
-                    {
-                        "recognition": {
-                            "type": "OCR",
-                            "param": {
-                                "roi": [
-                                    572,
-                                    279,
-                                    138,
-                                    37
-                                ],
-                                "expected": [
-                                    "技能手册自选宝箱"
-                                ]
-                            }
-                        }
-                    }
+                    "LuckyBoxOpeningSkillManualBoxTitle"
                 ]
             }
         },
@@ -232,52 +236,56 @@
             "LuckyBoxOpeningConfirmManualQuantity"
         ]
     },
+    "LuckyBoxOpeningConfirmManualQuantityVisible": {
+        "desc": "数量弹框确认按钮",
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    634,
+                    382,
+                    49,
+                    30
+                ],
+                "expected": [
+                    "确认"
+                ]
+            }
+        }
+    },
+    "LuckyBoxOpeningManualQuantitySliderAtMax": {
+        "desc": "数量滑块已到最右端",
+        "recognition": {
+            "type": "ColorMatch",
+            "param": {
+                "roi": [
+                    775,
+                    295,
+                    23,
+                    21
+                ],
+                "lower": [
+                    0,
+                    140,
+                    190
+                ],
+                "upper": [
+                    80,
+                    255,
+                    255
+                ],
+                "count": 100
+            }
+        }
+    },
     "LuckyBoxOpeningConfirmManualQuantity": {
         "desc": "数量滑块已到最右端",
         "recognition": {
             "type": "And",
             "param": {
                 "all_of": [
-                    {
-                        "recognition": {
-                            "type": "OCR",
-                            "param": {
-                                "roi": [
-                                    634,
-                                    382,
-                                    49,
-                                    30
-                                ],
-                                "expected": [
-                                    "确认"
-                                ]
-                            }
-                        }
-                    },
-                    {
-                        "recognition": {
-                            "type": "ColorMatch",
-                            "param": {
-                                "roi": [
-                                    775,
-                                    295,
-                                    23,
-                                    21
-                                ],
-                                "lower": [
-                                    0,
-                                    140,
-                                    190
-                                ],
-                                "upper": [
-                                    80,
-                                    255,
-                                    255
-                                ],
-                                "count": 100
-                            }
-                        }
-                    }
+                    "LuckyBoxOpeningConfirmManualQuantityVisible",
+                    "LuckyBoxOpeningManualQuantitySliderAtMax"
                 ]
             }
         },
@@ -288,52 +296,56 @@
             "LuckyBoxOpeningUseManualBox"
         ]
     },
+    "LuckyBoxOpeningUseManualBoxVisible": {
+        "desc": "自选箱使用按钮",
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    635,
+                    552,
+                    44,
+                    32
+                ],
+                "expected": [
+                    "使用"
+                ]
+            }
+        }
+    },
+    "LuckyBoxOpeningUseManualBoxAvailable": {
+        "desc": "自选箱使用按钮亮起",
+        "recognition": {
+            "type": "ColorMatch",
+            "param": {
+                "roi": [
+                    592,
+                    552,
+                    84,
+                    31
+                ],
+                "lower": [
+                    0,
+                    140,
+                    190
+                ],
+                "upper": [
+                    80,
+                    215,
+                    255
+                ],
+                "count": 800
+            }
+        }
+    },
     "LuckyBoxOpeningUseManualBox": {
         "desc": "自选宝箱的使用按钮已亮起",
         "recognition": {
             "type": "And",
             "param": {
                 "all_of": [
-                    {
-                        "recognition": {
-                            "type": "OCR",
-                            "param": {
-                                "roi": [
-                                    635,
-                                    552,
-                                    44,
-                                    32
-                                ],
-                                "expected": [
-                                    "使用"
-                                ]
-                            }
-                        }
-                    },
-                    {
-                        "recognition": {
-                            "type": "ColorMatch",
-                            "param": {
-                                "roi": [
-                                    592,
-                                    552,
-                                    84,
-                                    31
-                                ],
-                                "lower": [
-                                    0,
-                                    140,
-                                    190
-                                ],
-                                "upper": [
-                                    80,
-                                    215,
-                                    255
-                                ],
-                                "count": 800
-                            }
-                        }
-                    }
+                    "LuckyBoxOpeningUseManualBoxVisible",
+                    "LuckyBoxOpeningUseManualBoxAvailable"
                 ]
             }
         },
