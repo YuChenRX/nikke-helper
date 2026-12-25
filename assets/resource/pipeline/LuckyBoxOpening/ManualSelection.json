@@ -32,7 +32,7 @@
         "next": [
             "LuckyBoxOpeningFindBurstManual",
             "[JumpBack]CommonClosePage",
-            "LuckyBoxOpeningSkillsSelected"
+            "LuckyBoxOpeningSelectionCategorySelected"
         ]
     },
     "LuckyBoxOpeningOpenSkillManualBox": {
@@ -68,7 +68,7 @@
         "next": [
             "LuckyBoxOpeningFindSkillManual",
             "[JumpBack]CommonClosePage",
-            "LuckyBoxOpeningSkillsSelected"
+            "LuckyBoxOpeningSelectionCategorySelected"
         ]
     },
     "LuckyBoxOpeningBurstManual": {
@@ -364,15 +364,20 @@
         },
         "next": [
             "[JumpBack]CommonConfirmReward",
-            "LuckyBoxOpeningSkillsSelected"
+            "LuckyBoxOpeningSelectionCategorySelected"
         ]
     },
-    "LuckyBoxOpeningSkillsSelected": {
-        "desc": "已回到技能分类",
+    "LuckyBoxOpeningSelectionCategorySelected": {
+        "desc": "已回到对应分类",
         "recognition": {
             "type": "ColorMatch",
             "param": {
-                "roi": "LuckyBoxOpeningOpenManualBoxes", // 复用手册流程进入技能分类时的图标框，等弹层遮罩消失且蓝底恢复
+                "roi": [
+                    10,
+                    140,
+                    60,
+                    340
+                ], // 检测左侧分类栏亮蓝底色恢复，确认弹层遮罩已消失
                 "lower": [
                     0,
                     140,
