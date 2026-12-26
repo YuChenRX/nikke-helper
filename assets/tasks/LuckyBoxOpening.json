@@ -10,6 +10,7 @@
             ],
             "option": [
                 "LuckyBoxOpeningUseRecruitmentItems",
+                "LuckyBoxOpeningOpenChallengerProgressBox",
                 "LuckyBoxOpeningOpenBurstManualBox",
                 "LuckyBoxOpeningOpenSkillManualBox",
                 "LuckyBoxOpeningOpenProfileCustomPack"
@@ -27,7 +28,7 @@
                 {
                     "name": "Yes",
                     "pipeline_override": {
-                        "LuckyBoxOpeningUseRecruitmentItems": {
+                        "LuckyBoxOpeningClickRedDot": {
                             "enabled": true
                         }
                     }
@@ -35,13 +36,75 @@
                 {
                     "name": "No",
                     "pipeline_override": {
-                        "LuckyBoxOpeningUseRecruitmentItems": {
+                        "LuckyBoxOpeningClickRedDot": {
                             "enabled": false
                         }
                     }
                 }
             ],
             "default_case": "Yes"
+        },
+        "LuckyBoxOpeningOpenChallengerProgressBox": {
+            "type": "switch",
+            "label": "$option.LuckyBoxOpeningOpenChallengerProgressBox.label",
+            "icon": "resource/image/icon/ChallengerProgressBox.png",
+            "cases": [
+                {
+                    "name": "Yes",
+                    "option": [
+                        "LuckyBoxOpeningChallengerProgressItem"
+                    ],
+                    "pipeline_override": {
+                        "LuckyBoxOpeningClickChallengerProgressBox": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "No",
+                    "pipeline_override": {
+                        "LuckyBoxOpeningClickChallengerProgressBox": {
+                            "enabled": false
+                        }
+                    }
+                }
+            ],
+            "default_case": "No"
+        },
+        "LuckyBoxOpeningChallengerProgressItem": {
+            "type": "select",
+            "label": "$option.LuckyBoxOpeningChallengerProgressItem.label",
+            "cases": [
+                {
+                    "name": "BattleDataSet",
+                    "label": "$option.LuckyBoxOpeningChallengerProgressItem.BattleDataSet",
+                    "icon": "resource/image/icon/BattleDataSet.png",
+                    "pipeline_override": {
+                        "LuckyBoxOpeningChallengerProgressItem": {
+                            "recognition": {
+                                "param": {
+                                    "template": "LuckyBoxOpening/ChallengerBattleDataSet.png"
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "CoreDust",
+                    "label": "$option.LuckyBoxOpeningChallengerProgressItem.CoreDust",
+                    "icon": "resource/image/icon/CoreDust.png",
+                    "pipeline_override": {
+                        "LuckyBoxOpeningChallengerProgressItem": {
+                            "recognition": {
+                                "param": {
+                                    "template": "LuckyBoxOpening/ChallengerCoreDust.png"
+                                }
+                            }
+                        }
+                    }
+                }
+            ],
+            "default_case": "CoreDust"
         },
         "LuckyBoxOpeningOpenBurstManualBox": {
             "type": "switch",
@@ -54,9 +117,6 @@
                         "LuckyBoxOpeningBurstManual"
                     ],
                     "pipeline_override": {
-                        "LuckyBoxOpeningOpenManualBoxes": {
-                            "enabled": true
-                        },
                         "LuckyBoxOpeningOpenBurstManualBox": {
                             "enabled": true
                         }
@@ -133,9 +193,6 @@
                         "LuckyBoxOpeningSkillManual"
                     ],
                     "pipeline_override": {
-                        "LuckyBoxOpeningOpenManualBoxes": {
-                            "enabled": true
-                        },
                         "LuckyBoxOpeningOpenSkillManualBox": {
                             "enabled": true
                         }
@@ -204,6 +261,7 @@
         "LuckyBoxOpeningOpenProfileCustomPack": {
             "type": "switch",
             "label": "$option.LuckyBoxOpeningOpenProfileCustomPack.label",
+            "icon": "resource/image/icon/ProfileCustomPack.png",
             "cases": [
                 {
                     "name": "Yes",

@@ -2,6 +2,7 @@ package membership
 
 import (
 	"fmt"
+	"runtime"
 	"strings"
 	"time"
 
@@ -69,6 +70,6 @@ func formatRenewalReminderMessage(status *MembershipStatus) string {
 		i18n.T("tasker.membership_check.renewal_reminder"),
 		status.RemainingDays,
 		status.ExpiresOn,
-		SponsorURL(status),
+		formatSponsorLink(runtime.GOOS, SponsorURL(status)),
 	)
 }

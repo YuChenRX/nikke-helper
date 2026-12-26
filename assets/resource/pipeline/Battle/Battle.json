@@ -21,6 +21,23 @@
             "CommonEndTask"
         ]
     },
+    "BattleModeInfoTitleVisible": {
+        "desc": "胜利目标说明弹窗标题",
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    530,
+                    184,
+                    214,
+                    32
+                ],
+                "expected": [
+                    "各种模式的胜利目标"
+                ]
+            }
+        }
+    },
     "BattleCloseModeInfo": {
         "desc": "胜利目标说明弹窗",
         "recognition": {
@@ -28,22 +45,7 @@
             "param": {
                 "all_of": [
                     "CommonClosePage", // 放首位：命中框就是关闭按钮，点击落在按钮上
-                    {
-                        "recognition": {
-                            "type": "OCR",
-                            "param": {
-                                "roi": [
-                                    530,
-                                    184,
-                                    214,
-                                    32
-                                ],
-                                "expected": [
-                                    "各种模式的胜利目标"
-                                ]
-                            }
-                        }
-                    }
+                    "BattleModeInfoTitleVisible"
                 ]
             }
         },

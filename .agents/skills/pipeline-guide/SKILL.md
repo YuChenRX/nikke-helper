@@ -130,6 +130,7 @@ description: MaaFramework Pipeline JSON 编写指南。用于编写、修改或�
 - 只有组合条件会被多个节点复用，或确实需要组合识别时，才拆出独立子节点。
 - 不要为了“看起来清楚”把单次使用的 `Visible` 节点过度拆分。
 - **`box_index` 通常不需要**：`And` 默认取 `all_of[0]` 的识别框，要取哪个子识别的框就把它放到首位；只有确实需要非首项框、又不便调整顺序时才写 `box_index`。
+- **`recognition` 中禁止嵌套 `recognition`**：`all_of` / `any_of` 一律只写节点名字符串，需要独立识别条件时另起节点引用。
 
 ### Custom
 

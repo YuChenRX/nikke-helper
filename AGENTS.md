@@ -62,6 +62,7 @@
 - Go 测试从仓库根目录运行；Go module 位于 `agent\go-service`。
 - 若本次修改涉及 Go 相关代码，则在会话收尾时自动重新构建 Go（`agent\go-service`），确保改动后的 Go Agent 已编译可用；未改动 Go 代码时不构建。
 - `And` 的 `box_index` 通常不需要：默认取 `all_of[0]` 的识别框，要取哪个子识别的框就把它放到首位；只有确实需要非首项框、又不便调整顺序时才写 `box_index`。
+- **`recognition` 中禁止嵌套 `recognition`**：`And` / `Or` 的 `all_of` / `any_of` 内不允许内联子 `recognition` 对象，如有需要一律另起独立节点并通过节点名引用。
 - 审查 pipeline 名称时，要检查每个节点的实际职责，不只根据后缀判断。
 - 对 OCR 添加 `threshold` 没有意义：OCR 节点不要写 `threshold`，阈值只对模板匹配 / 颜色匹配等识别有效。
 - `on_error` 只用于明确失败后的处置，不能当作 `next` 的 else 分支。框架只在「命中节点动作失败」或「当前节点 `next` 列表整体超时」后才进入 `on_error`，进入即产生失败事件和 `on_error` 截图；正常分派、可选功能、常态重试应写进 `next`（顺序候选、自环 + `max_hit`）或 `[JumpBack]`。

@@ -2,6 +2,7 @@ package membership
 
 import (
 	"fmt"
+	"runtime"
 	"sync"
 
 	"github.com/1204244136/MDA/agent/go-service/pkg/i18n"
@@ -85,7 +86,7 @@ func runRuntimeQuotaCheck(ctx *maa.Context, route quotaRoute, entries ...string)
 			}
 			maafocus.Print(ctx, fmt.Sprintf(
 				i18n.T("tasker.membership_check.sponsor"),
-				snapshot.SponsorURL,
+				formatSponsorLink(runtime.GOOS, snapshot.SponsorURL),
 			))
 		})
 		return true
@@ -132,19 +133,20 @@ func formatQuotaStatusMessage(snapshot QuotaSnapshot) string {
 }
 
 func formatQuotaDeniedMessage(snapshot QuotaSnapshot) string {
+	link := formatSponsorLink(runtime.GOOS, snapshot.SponsorURL)
 	if snapshot.Route == quotaRouteSpecialThenRegular {
 		return fmt.Sprintf(
 			i18n.T("tasker.membership_check.denied_special"),
 			snapshot.TierName,
 			FormatMinutes(snapshot.SpecialLimitSeconds),
 			FormatMinutes(snapshot.RegularLimitSeconds),
-			snapshot.SponsorURL,
+			link,
 		)
 	}
 	return fmt.Sprintf(
 		i18n.T("tasker.membership_check.denied_regular"),
 		snapshot.TierName,
 		FormatMinutes(snapshot.LimitSeconds),
-		snapshot.SponsorURL,
+		link,
 	)
 }

@@ -1,0 +1,95 @@
+{
+    "LuckyBoxOpeningClickChallengerProgressBox": {
+        "desc": "点击挑战者成长宝箱",
+        "enabled": false,
+        "max_hit": 1,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    61,
+                    173,
+                    1170,
+                    447
+                ],
+                "template": "LuckyBoxOpening/ChallengerProgressBox.png" // 仅取箱体上半部以避开右下角数量
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": {
+            "time": 300,
+            "target": [
+                460,
+                150,
+                360,
+                444
+            ]
+        },
+        "next": [
+            "LuckyBoxOpeningFindChallengerProgressItem",
+            "[JumpBack]CommonClosePage",
+            "LuckyBoxOpeningSelectionCategorySelected"
+        ]
+    },
+    "LuckyBoxOpeningChallengerProgressItem": {
+        "desc": "所选成长材料",
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    505,
+                    350,
+                    290,
+                    85
+                ],
+                "template": "LuckyBoxOpening/ChallengerCoreDust.png" // 仅取图标上半部避开右下角数量，由选项覆盖
+            }
+        }
+    },
+    "LuckyBoxOpeningChallengerProgressBoxTitle": {
+        "desc": "挑战者成长宝箱标题",
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    572,
+                    279,
+                    138,
+                    37
+                ],
+                "expected": [
+                    "挑战者成长宝箱"
+                ]
+            }
+        }
+    },
+    "LuckyBoxOpeningFindChallengerProgressItem": {
+        "desc": "核对成长宝箱并点选数量",
+        "recognition": {
+            "type": "And",
+            "param": {
+                "all_of": [
+                    "LuckyBoxOpeningChallengerProgressItem",
+                    "LuckyBoxOpeningManualBoxUnlocked",
+                    "LuckyBoxOpeningChallengerProgressBoxTitle"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    20,
+                    62,
+                    -40,
+                    -24
+                ] // 先向中心收敛再向下偏移到对应材料下方的数量数字，避开两侧加减按钮
+            }
+        },
+        "next": [
+            "LuckyBoxOpeningClickManualMax"
+        ]
+    }
+}

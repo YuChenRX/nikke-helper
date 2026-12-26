@@ -13,3 +13,11 @@ func SponsorURL(status *MembershipStatus) string {
 		status.DeviceCode.GUIDHash,
 	)
 }
+
+func formatSponsorLink(goos, rawURL string) string {
+	// Android 日志会把裸链接中的设备码拆成电话号码，显式指定整条链接的目标。
+	if goos == "android" {
+		return "[DoroPay](" + rawURL + ")"
+	}
+	return rawURL
+}

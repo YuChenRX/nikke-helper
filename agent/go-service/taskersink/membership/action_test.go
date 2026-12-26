@@ -11,6 +11,20 @@ func initTestI18n() {
 	i18n.Init()
 }
 
+func TestSponsorLinkPreservesDeviceURL(t *testing.T) {
+	device := androidFixture(t)
+	raw := SponsorURL(&MembershipStatus{DeviceCode: device})
+	link := formatSponsorLink("android", raw)
+	if link != "[DoroPay]("+raw+")" {
+		t.Fatal("Android focus must link the entire device URL behind a single label")
+	}
+	for _, platform := range []string{"windows", "darwin", "linux"} {
+		if formatSponsorLink(platform, raw) != raw {
+			t.Errorf("%s focus must keep the plain device URL", platform)
+		}
+	}
+}
+
 func TestFormatQuotaStatusMessageUsesRegularQuotaSummary(t *testing.T) {
 	initTestI18n()
 	message := formatQuotaStatusMessage(QuotaSnapshot{

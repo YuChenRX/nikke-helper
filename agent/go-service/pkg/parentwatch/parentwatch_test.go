@@ -225,7 +225,7 @@ func TestWatcherDetectsRealSubprocessExit(t *testing.T) {
 	if err != nil || alive {
 		t.Fatalf("IsAlive() after child exited = (%t, %v), want (false, nil)", alive, err)
 	}
-	// 必须关闭本测试自身持有的进程句柄，Windows 才会释放该进程对象并回收 PID，随后再次 OpenProcess 才能触发 ERROR_INVALID_PARAMETER。
+	// 关闭 watcher 句柄后重新按 PID 打开，覆盖 OpenProcess 成功但返回已退出进程句柄的情况。
 	w.Close()
 	wClosed = true
 

@@ -8,7 +8,7 @@
 //
 // 平台差异：
 //   - Windows：启动时 OpenProcess(SYNCHRONIZE) 持有句柄，循环中用 WaitForSingleObject(0)
-//     探活，避免后续 PID 复用导致的误判；若初始化时父进程已不存在则返回 errParentExited。
+//     探活，避免后续 PID 复用导致的误判；初始化时会检查句柄是否已信号化，若父进程已退出则返回 errParentExited。
 //   - POSIX：syscall.Kill(pid, 0) 探活，ESRCH 视为已退出。
 package parentwatch
 
