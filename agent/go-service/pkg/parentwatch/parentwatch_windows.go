@@ -24,7 +24,17 @@ func newWatcher(pid int) (watcher, error) {
 		}
 		return nil, fmt.Errorf("OpenProcess(%d): %w", pid, err)
 	}
-	return &windowsWatcher{handle: h}, nil
+	w := &windowsWatcher{handle: h}
+	alive, err := w.IsAlive()
+	if err != nil {
+		w.Close()
+		return nil, fmt.Errorf("check parent process %d during watcher initialization: %w", pid, err)
+	}
+	if !alive {
+		w.Close()
+		return nil, fmt.Errorf("OpenProcess(%d): %w", pid, errParentExited)
+	}
+	return w, nil
 }
 
 // IsAlive 通过 WaitForSingleObject(0) 探活：
