@@ -1,0 +1,363 @@
+{
+    "task": [
+        {
+            "name": "BoxOpening",
+            "label": "$task.BoxOpening.label",
+            "entry": "BoxOpeningMain",
+            "description": "$task.BoxOpening.description",
+            "group": [
+                "utility"
+            ],
+            "option": [
+                "BoxOpeningUseRecruitmentItems",
+                "BoxOpeningOpenChallengerProgressBox",
+                "BoxOpeningOpenCentralGovernmentSupplyChestI",
+                "BoxOpeningOpenBurstManualBox",
+                "BoxOpeningOpenSkillManualBox",
+                "BoxOpeningOpenProfileCustomPack"
+            ],
+            "doc": [
+                "$task.BoxOpening.doc"
+            ]
+        }
+    ],
+    "option": {
+        "BoxOpeningUseRecruitmentItems": {
+            "type": "switch",
+            "label": "$option.BoxOpeningUseRecruitmentItems.label",
+            "cases": [
+                {
+                    "name": "Yes",
+                    "pipeline_override": {
+                        "BoxOpeningClickRecruitmentRedDot": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "No",
+                    "pipeline_override": {
+                        "BoxOpeningClickRecruitmentRedDot": {
+                            "enabled": false
+                        }
+                    }
+                }
+            ],
+            "default_case": "Yes"
+        },
+        "BoxOpeningOpenChallengerProgressBox": {
+            "type": "switch",
+            "label": "$option.BoxOpeningOpenChallengerProgressBox.label",
+            "icon": "resource/image/icon/ChallengerProgressBox.png",
+            "cases": [
+                {
+                    "name": "Yes",
+                    "option": [
+                        "BoxOpeningChallengerProgressItem"
+                    ],
+                    "pipeline_override": {
+                        "BoxOpeningClickChallengerProgressBox": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "No",
+                    "pipeline_override": {
+                        "BoxOpeningClickChallengerProgressBox": {
+                            "enabled": false
+                        }
+                    }
+                }
+            ],
+            "default_case": "No"
+        },
+        "BoxOpeningChallengerProgressItem": {
+            "type": "select",
+            "label": "$option.BoxOpeningChallengerProgressItem.label",
+            "cases": [
+                {
+                    "name": "BattleDataSet",
+                    "label": "$option.BoxOpeningChallengerProgressItem.BattleDataSet",
+                    "icon": "resource/image/icon/BattleDataSet.png",
+                    "pipeline_override": {
+                        "BoxOpeningChallengerProgressItem": {
+                            "recognition": {
+                                "param": {
+                                    "template": "BoxOpening/ChallengerBattleDataSet.png"
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "CoreDust",
+                    "label": "$option.BoxOpeningChallengerProgressItem.CoreDust",
+                    "icon": "resource/image/icon/CoreDust.png",
+                    "pipeline_override": {
+                        "BoxOpeningChallengerProgressItem": {
+                            "recognition": {
+                                "param": {
+                                    "template": "BoxOpening/ChallengerCoreDust.png"
+                                }
+                            }
+                        }
+                    }
+                }
+            ],
+            "default_case": "CoreDust"
+        },
+        "BoxOpeningOpenCentralGovernmentSupplyChestI": {
+            "type": "switch",
+            "label": "$option.BoxOpeningOpenCentralGovernmentSupplyChestI.label",
+            "icon": "resource/image/icon/ChallengerProgressBox.png",
+            "cases": [
+                {
+                    "name": "Yes",
+                    "option": [
+                        "BoxOpeningCentralGovernmentSupplyChestIReward"
+                    ],
+                    "pipeline_override": {
+                        "BoxOpeningClickCentralGovernmentSupplyChestI": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "No",
+                    "pipeline_override": {
+                        "BoxOpeningClickCentralGovernmentSupplyChestI": {
+                            "enabled": false
+                        }
+                    }
+                }
+            ],
+            "default_case": "No"
+        },
+        "BoxOpeningCentralGovernmentSupplyChestIReward": {
+            "type": "select",
+            "label": "$option.BoxOpeningCentralGovernmentSupplyChestIReward.label",
+            "cases": [
+                {
+                    "name": "CreditCase",
+                    "label": "$option.BoxOpeningCentralGovernmentSupplyChestIReward.CreditCase",
+                    "icon": "resource/image/icon/CreditCase.png",
+                    "pipeline_override": {
+                        "BoxOpeningCentralGovernmentSupplyChestIReward": {
+                            "recognition": {
+                                "param": {
+                                    "template": "BoxOpening/CentralGovernmentSupplyCreditCase.png"
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "BattleDataSetCase",
+                    "label": "$option.BoxOpeningCentralGovernmentSupplyChestIReward.BattleDataSetCase",
+                    "icon": "resource/image/icon/BattleDataSetCase.png",
+                    "pipeline_override": {
+                        "BoxOpeningCentralGovernmentSupplyChestIReward": {
+                            "recognition": {
+                                "param": {
+                                    "template": "BoxOpening/CentralGovernmentSupplyBattleDataSetCase.png"
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "CoreDustCase",
+                    "label": "$option.BoxOpeningCentralGovernmentSupplyChestIReward.CoreDustCase",
+                    "icon": "resource/image/icon/CoreDustCase.png",
+                    "pipeline_override": {
+                        "BoxOpeningCentralGovernmentSupplyChestIReward": {
+                            "recognition": {
+                                "param": {
+                                    "template": "BoxOpening/CentralGovernmentSupplyCoreDustCase.png"
+                                }
+                            }
+                        }
+                    }
+                }
+            ],
+            "default_case": "CoreDustCase"
+        },
+        "BoxOpeningOpenBurstManualBox": {
+            "type": "switch",
+            "label": "$option.BoxOpeningOpenBurstManualBox.label",
+            "icon": "resource/image/icon/BurstManualSelectionBox.png",
+            "cases": [
+                {
+                    "name": "Yes",
+                    "option": [
+                        "BoxOpeningBurstManual"
+                    ],
+                    "pipeline_override": {
+                        "BoxOpeningClickBurstManualBox": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "No",
+                    "pipeline_override": {
+                        "BoxOpeningClickBurstManualBox": {
+                            "enabled": false
+                        }
+                    }
+                }
+            ],
+            "default_case": "No"
+        },
+        "BoxOpeningBurstManual": {
+            "type": "select",
+            "label": "$option.BoxOpeningBurstManual.label",
+            "cases": [
+                {
+                    "name": "I",
+                    "label": "$option.BoxOpeningBurstManual.I",
+                    "icon": "resource/image/icon/BurstManualI.png",
+                    "pipeline_override": {
+                        "BoxOpeningBurstManual": {
+                            "recognition": {
+                                "param": {
+                                    "template": "BoxOpening/BurstManualI.png"
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "II",
+                    "label": "$option.BoxOpeningBurstManual.II",
+                    "icon": "resource/image/icon/BurstManualII.png",
+                    "pipeline_override": {
+                        "BoxOpeningBurstManual": {
+                            "recognition": {
+                                "param": {
+                                    "template": "BoxOpening/BurstManualII.png"
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "III",
+                    "label": "$option.BoxOpeningBurstManual.III",
+                    "icon": "resource/image/icon/BurstManualIII.png",
+                    "pipeline_override": {
+                        "BoxOpeningBurstManual": {
+                            "recognition": {
+                                "param": {
+                                    "template": "BoxOpening/BurstManualIII.png"
+                                }
+                            }
+                        }
+                    }
+                }
+            ],
+            "default_case": "III"
+        },
+        "BoxOpeningOpenSkillManualBox": {
+            "type": "switch",
+            "label": "$option.BoxOpeningOpenSkillManualBox.label",
+            "icon": "resource/image/icon/SkillManualSelectionBox.png",
+            "cases": [
+                {
+                    "name": "Yes",
+                    "option": [
+                        "BoxOpeningSkillManual"
+                    ],
+                    "pipeline_override": {
+                        "BoxOpeningClickSkillManualBox": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "No",
+                    "pipeline_override": {
+                        "BoxOpeningClickSkillManualBox": {
+                            "enabled": false
+                        }
+                    }
+                }
+            ],
+            "default_case": "No"
+        },
+        "BoxOpeningSkillManual": {
+            "type": "select",
+            "label": "$option.BoxOpeningSkillManual.label",
+            "cases": [
+                {
+                    "name": "I",
+                    "label": "$option.BoxOpeningSkillManual.I",
+                    "icon": "resource/image/icon/SkillManualI.png",
+                    "pipeline_override": {
+                        "BoxOpeningSkillManual": {
+                            "recognition": {
+                                "param": {
+                                    "template": "BoxOpening/SkillManualI.png"
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "II",
+                    "label": "$option.BoxOpeningSkillManual.II",
+                    "icon": "resource/image/icon/SkillManualII.png",
+                    "pipeline_override": {
+                        "BoxOpeningSkillManual": {
+                            "recognition": {
+                                "param": {
+                                    "template": "BoxOpening/SkillManualII.png"
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "III",
+                    "label": "$option.BoxOpeningSkillManual.III",
+                    "icon": "resource/image/icon/SkillManualIII.png",
+                    "pipeline_override": {
+                        "BoxOpeningSkillManual": {
+                            "recognition": {
+                                "param": {
+                                    "template": "BoxOpening/SkillManualIII.png"
+                                }
+                            }
+                        }
+                    }
+                }
+            ],
+            "default_case": "III"
+        },
+        "BoxOpeningOpenProfileCustomPack": {
+            "type": "switch",
+            "label": "$option.BoxOpeningOpenProfileCustomPack.label",
+            "icon": "resource/image/icon/ProfileCustomPack.png",
+            "cases": [
+                {
+                    "name": "Yes",
+                    "pipeline_override": {
+                        "BoxOpeningSelectOthersCategory": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "No",
+                    "pipeline_override": {
+                        "BoxOpeningSelectOthersCategory": {
+                            "enabled": false
+                        }
+                    }
+                }
+            ],
+            "default_case": "Yes"
+        }
+    }
+}
