@@ -58,7 +58,7 @@ Write-Host ""
 $iface = Join-Path $release "interface.json"
 if (Test-Path $iface) {
     try {
-        $json = Get-Content -Raw -LiteralPath $iface | ConvertFrom-Json
+        $json = Get-Content -Raw -Encoding UTF8 -LiteralPath $iface | ConvertFrom-Json
         $aaa = $json.controller | Where-Object { $_.name -eq "AAA" }
         if ($aaa) {
             Say "AAA 控制器存在（mouse=$($aaa.win32.mouse), keyboard=$($aaa.win32.keyboard)）" "ok"
@@ -77,7 +77,7 @@ Write-Host ""
 $cfg = Join-Path $release "config\mxu-MDA.json"
 if (Test-Path $cfg) {
     try {
-        $c = Get-Content -Raw -LiteralPath $cfg | ConvertFrom-Json
+        $c = Get-Content -Raw -Encoding UTF8 -LiteralPath $cfg | ConvertFrom-Json
         foreach ($i in $c.instances) {
             $name = $i.name
             $ctrl = $i.controllerName

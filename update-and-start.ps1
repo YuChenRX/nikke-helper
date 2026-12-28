@@ -1,4 +1,4 @@
-param(
+﻿param(
     [switch]$NoStart,
     [switch]$CheckOnly
 )
@@ -79,7 +79,8 @@ function Get-CurrentVersion {
     }
 
     try {
-        $json = Get-Content -Raw -LiteralPath $interfaceFile | ConvertFrom-Json
+        # PS 5.1 默认按 ANSI 读取无 BOM 文件，含中文的 interface.json 会解析失败，必须显式指定 UTF8
+        $json = Get-Content -Raw -Encoding UTF8 -LiteralPath $interfaceFile | ConvertFrom-Json
         return [string]$json.version
     } catch {
         Write-Step "读取本地版本失败：$($_.Exception.Message)"
@@ -93,6 +94,8 @@ function Get-LatestRelease {
         Write-Step "使用代理：$proxy"
     }
 
+    # PS 5.1 默认不加载 System.Net.Http，需要显式引入，否则找不到 HttpClientHandler
+    Add-Type -AssemblyName System.Net.Http -ErrorAction SilentlyContinue
     $handler = [System.Net.Http.HttpClientHandler]::new()
     $handler.AllowAutoRedirect = $false
     if ($proxy) {
