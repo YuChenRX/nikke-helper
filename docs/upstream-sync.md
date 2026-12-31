@@ -105,3 +105,16 @@ Due to capacity constraints, jobs targeting macOS arm64 runners may experience l
 ```
 
 该作业失败会让 `release` 整轮跳过，导致上游同步成功却迟迟没有新版本。fork 的打包脚本 `tools/apply_fork_overrides.py` 只产出 `MDA-win-x86_64-$tag.zip`，其余平台产物根本不会被使用；NIKKE PC 客户端也只有 Windows。因此 `install` 矩阵改为仅 `win` / `x86_64`，构建时间从 8 份降到 1 份，也不再受 macOS 队列影响。
+
+## 2026-12-31 移除 `logo-pages`
+
+`logo-pages` 定时任务间歇性报：
+
+```text
+Get Pages site failed. Please verify that the repository has Pages enabled...
+Error: Not Found - https://docs.github.com/rest/pages/pages#get-a-apiname-pages-site
+```
+
+fork 没有启用 GitHub Pages（`gh api repos/YuChenRX/nikke-helper/pages` 为 404），logo 内容未变时任务会提前跳过、看起来是成功，一旦 logo 需要更新就必然失败，于是表现为“隔几天挂一次”。
+
+该工作流发布的是上游 MDA 的 logo 预览站，`README.md` / `README_en.md` 引用的是 `1204244136.github.io/MDA/logo.svg`，与 fork 无关。`.github/workflows/` 由 fork 独立维护，直接删除该工作流即可，同步上游时也不会被带回。若将来需要自己的 logo 站，再按 Pages 要求启用并恢复工作流。
