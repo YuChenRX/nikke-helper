@@ -1,0 +1,138 @@
+{
+  "written": true,
+  "changed_chunks": 152,
+  "backup_manifest": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\jan_lobby_icons_20270101_153008_844056.json",
+  "complete_bundle_readback": true,
+  "outside_allowed_references_preserved": true,
+  "runtime_verified": false,
+  "bundles": [
+    {
+      "key": "icons-char-full(hd)_assets_c017_00_3bfb928f817bdfbb783d4872533e1a7c.bundle",
+      "sha256": "15f4c6b419269245b83f84cb6c9e6ab2c7ba1df53eb97508df62e67ea90bef67"
+    },
+    {
+      "key": "icons-char-mi(hd)_assets_mi_c017_00_s_fb118856072006d1785a5d211f310c32.bundle",
+      "sha256": "357e660e5699f8ecca227f3a8820737d14617d5fe949c56433ec18d6f25e5bcf"
+    },
+    {
+      "key": "icons-char-full(hd)_assets_c019_00_69df64fab9d58b372cff8a79b211eff6.bundle",
+      "sha256": "123bb953a26c51f971f34163202a3c7fc5726d0c53b74831add5bdc15976427e"
+    },
+    {
+      "key": "icons-char-mi(hd)_assets_mi_c019_00_s_e4a28598bcbbefe6388340d0ff8d443b.bundle",
+      "sha256": "466f8c1dc398b7c023cc48b1d9623680353434ba8b0cf4e78d9fe1f6991571b9"
+    },
+    {
+      "key": "icons-char-full(hd)_assets_c162_00_d989420e9d07bc92351262b133da8488.bundle",
+      "sha256": "f41afe47329a1798aed3ac088bff33a911b89a7a99cb4a61032f645d54b1adca"
+    },
+    {
+      "key": "icons-char-mi(hd)_assets_mi_c162_00_s_634fee113b19ef7c81c6b530221e6aa2.bundle",
+      "sha256": "5b7527489fe30e445feed11e6acc2591009b547c89b945c70232859e24522e80"
+    },
+    {
+      "key": "icons-char-full(hd)_assets_c222_00_da6286d2c794e30fd56299e331e846e6.bundle",
+      "sha256": "31a01f84abe05aa186ecdf4a0e0a38734fd1b297b4213b321cd2c2e77c5aa5d8"
+    },
+    {
+      "key": "icons-char-mi(hd)_assets_mi_c222_00_s_229d2eb6fdf2d726ca11a37e7cb9fcaf.bundle",
+      "sha256": "9cff7ec1008f19627de4e16368e500e83069ae70dba8548d18ece8c801dbe682"
+    },
+    {
+      "key": "icons-char-full(hd)_assets_c223_00_dae3961b06d8c148a56b1f69448f7bfc.bundle",
+      "sha256": "414fbc8783fab62cbe9b4d8041588f7b8f5b353383732dd38a9268889464088d"
+    },
+    {
+      "key": "icons-char-mi(hd)_assets_mi_c223_00_s_3f100a4857e2c3f84b4ee02c95e1b98a.bundle",
+      "sha256": "7349df25a7f029c5ff448555dc9d829631163fb44baa6e4e9bdb957bf8a1997d"
+    },
+    {
+      "key": "icons-char-full(hd)_assets_c225_00_135096d10b2ea0de41c1e82630ea5356.bundle",
+      "sha256": "6fdda021604013a16a997f4a64b33bebbb551b2286ff92fe2bb9e689141dfe05"
+    },
+    {
+      "key": "icons-char-mi(hd)_assets_mi_c225_00_s_e58500bed54680d6546a1361eab95e6b.bundle",
+      "sha256": "8cc4a1032796f05a9fa347e3c2a0f8ed391313d9cc6f7652c7d203aa91a4782a"
+    },
+    {
+      "key": "icons-char-full(hd)_assets_c262_00_f28c204fb9f96ae90cff12416b93609e.bundle",
+      "sha256": "f1dd82d8a612490970742f6cbfaa9990b095e7236462e789c028806c2f785206"
+    },
+    {
+      "key": "icons-char-mi(hd)_assets_mi_c262_00_s_9c5959a9d9bceb71f18aad8b31c699ed.bundle",
+      "sha256": "6618f37f1417e9fe9a45269c3de7cc7617a71ade9918cc7ff707d5b92562bc1c"
+    },
+    {
+      "key": "icons-char-full(hd)_assets_c270_00_2e5f3d5b1f877f32cf9615f0268a42f9.bundle",
+      "sha256": "054051aa601c9084be893fb37d2da22548d019e9dea49a45329c32840fac156e"
+    },
+    {
+      "key": "icons-char-mi(hd)_assets_mi_c270_00_s_25afdbbcd32089f487f81afd7cd75156.bundle",
+      "sha256": "ba403201620713148d6f7351e16367b69b8f2e3eb258806f216dad0f26e98a4f"
+    },
+    {
+      "key": "icons-char-full(hd)_assets_c271_00_531c6a9f4036d89d99dce58c79d44c59.bundle",
+      "sha256": "fcba51fc3bdadde59285d825a8c4c2c15b15cb9a497cdbb8dfad2a66096b6d0c"
+    },
+    {
+      "key": "icons-char-mi(hd)_assets_mi_c271_00_s_d466136068dcae94e5aca35417919b76.bundle",
+      "sha256": "f6163ec52ac503f180fff22a7ce581dd4c92139e0b408f5b3a567e57a2db0dbd"
+    },
+    {
+      "key": "icons-char-full(hd)_assets_c281_00_aace76e326055db8e8a2ccf797fd49e2.bundle",
+      "sha256": "212cad5f85bd67c3e93d6502dd318e0a232fbd4393f27c0e87ea7a91f68af505"
+    },
+    {
+      "key": "icons-char-mi(hd)_assets_mi_c281_00_s_689d04bc9d6baee36a047ca0f7c1a84b.bundle",
+      "sha256": "a1c39bde894724878f318aab4b8a6d4f42973383fb976d20cfd984ebf1787846"
+    },
+    {
+      "key": "icons-char-full(hd)_assets_c321_00_c6cec2ebfbd317eb216587b90cf89795.bundle",
+      "sha256": "d795dcd2819d54400de0c205018a1367782b9a64448353988cf63494e88a5779"
+    },
+    {
+      "key": "icons-char-mi(hd)_assets_mi_c321_00_s_3d013ce9dbad3658f408dd885234c591.bundle",
+      "sha256": "82e4d5ba73bab15150069d2009437122056a81c86b33ca6d32810bcbf69d6361"
+    },
+    {
+      "key": "icons-char-full(hd)_assets_c330_00_5f054cc836fbb52b9a85e7788d31726c.bundle",
+      "sha256": "a1661715a503da57cb1fc5e0b3dcb446e31d93fcb60d450faa0eb0370661e871"
+    },
+    {
+      "key": "icons-char-mi(hd)_assets_mi_c330_00_s_dfd43c21353ad2e9b7e494088590dd82.bundle",
+      "sha256": "86c706004c026b7a1dbf065fcdc5239c7a7cf3e6c45e9033b7ecd5cce1f5e9ff"
+    },
+    {
+      "key": "icons-char-full(hd)_assets_c352_00_428f33480e5e2e0f6a4c4edcc2fddb15.bundle",
+      "sha256": "68641921d1db9f4d6a4e2d1a42ec4f5fb115f615fa29949c22acc2ad4c7170b3"
+    },
+    {
+      "key": "icons-char-mi(hd)_assets_mi_c352_00_s_f65a0c47fbda33fc770521c4b226d2cb.bundle",
+      "sha256": "b9255ea57e4ecefaf55d3366c67954013fa361f2a82d4c4f1ce1f5567bf0ef19"
+    },
+    {
+      "key": "icons-char-full(hd)_assets_c354_00_0e8b4aedd862bf52a8d621d125fb8627.bundle",
+      "sha256": "9e25869f3b8637fb407b9cdd5e5e7d5beee9910323fe73d1979f9f5a79b634c0"
+    },
+    {
+      "key": "icons-char-mi(hd)_assets_mi_c354_00_s_c8a70a8a62f3a5b640c135da0fad013b.bundle",
+      "sha256": "b02f2345894731d6ff18e50d3f7e5841e2758d123a5dc4b1fe08417a718747d7"
+    },
+    {
+      "key": "icons-char-full(hd)_assets_c511_00_0718f6bf83282b08c70e505ff130a9f8.bundle",
+      "sha256": "bc56da8d6f164cbecedb92e4ed975c0bb58ad5de9eb86688bb0f1009b45b06b8"
+    },
+    {
+      "key": "icons-char-mi(hd)_assets_mi_c511_00_s_3ccb75b18ce42e4cc7af97c7375135f6.bundle",
+      "sha256": "7e73d0d8026f2c8f16714bd5582e2c9b1b66443e321969e397d5522db201d2b0"
+    },
+    {
+      "key": "icons-char-full(hd)_assets_c513_00_7b4714745fa0fb72df415daa06a3a5c5.bundle",
+      "sha256": "e86b488382c8cc19900c198919e8ddd5cc59adb4b5610ebaf11bf4be0dbc98c3"
+    },
+    {
+      "key": "icons-char-mi(hd)_assets_mi_c513_00_s_76dc36d62f7deae3e473f511835b9e4f.bundle",
+      "sha256": "ccb69f4c96836d720b76f3e1884ebf40fcc169393ee49d710c09b876718e95f8"
+    }
+  ]
+}

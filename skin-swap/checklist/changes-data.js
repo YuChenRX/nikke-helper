@@ -88,11 +88,11 @@ window.data = [
         "column": "standing/hd",
         "label": "立绘素材",
         "target_skin": "Pain Eater",
-        "operation": "已写入并读回校验",
-        "current_file": "文件与候选一致",
+        "operation": "付费立绘已安装，CAB 与入口一致；文件验证通过，实机未确认",
+        "current_file": "内容已变化",
         "content_check": "待检查",
         "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-        "runtime": "待实机确认",
+        "runtime": "实机失败（大厅卡住），已回退",
         "replacement_method": "待关联构建报告",
         "classification": {
           "character": "c162",
@@ -136,26 +136,17 @@ window.data = [
         ],
         "type": "T2 大于默认 / S 共享",
         "expected_sha256": "78ce587d2433ec9bd2c6c3a1315d8e80d4b35b53cd75b85720875eab44646b58",
-        "actual_sha256": "78ce587d2433ec9bd2c6c3a1315d8e80d4b35b53cd75b85720875eab44646b58",
+        "actual_sha256": "fca0841b1ca6aa0ceb8c0cdbd6c5585bc1ed5f1f5b7453e89be5b7a91da0712d",
         "target_record": {
-          "character": "c162",
-          "name": "米哈拉：羁绊锁链",
-          "skin": "01",
-          "role": "standing_hd",
-          "group": "dp",
-          "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c162/00_hd_6cde93bb1cbfed1db6b31ae3fff8378a.bundle",
-          "sha256": "78ce587d2433ec9bd2c6c3a1315d8e80d4b35b53cd75b85720875eab44646b58",
-          "source": "work/research/c162_paid_rebuild/layout/applied.json",
-          "runtime_status": "待实机确认",
+          "operation": "付费立绘已安装，CAB 与入口一致；文件验证通过，实机未确认",
+          "rollback_recorded": false,
           "runtime_verified": false,
-          "actual_sha256": "78ce587d2433ec9bd2c6c3a1315d8e80d4b35b53cd75b85720875eab44646b58",
-          "status": "文件与候选一致"
+          "source": "work/research/c162_paid_rebuild/layout/applied.json",
+          "previous_feedback": "此前默认立绘显示正常，不适用于本次付费候选"
         },
-        "runtime_feedback": null,
+        "runtime_feedback": "立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线",
         "runtime_evidence": null,
-        "next_step": null,
-        "replacement_active": true,
-        "rollback_recorded": false
+        "next_step": null
       },
       {
         "character": "c162",
@@ -241,9 +232,9 @@ window.data = [
     "replacement_recorded": true,
     "historical_operation_recorded": true,
     "operation": "已处理 1/2 项，立绘尚未全部配套",
-    "current_file": "立绘素材：文件与候选一致；立绘预制体：未覆盖当前检查",
+    "current_file": "立绘素材：内容已变化；立绘预制体：未覆盖当前检查",
     "runtime": "待配套",
-    "runtime_feedback": "立绘预制体：立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线",
+    "runtime_feedback": "立绘素材：立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线；立绘预制体：立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线",
     "content_check": "素材、预制体和相互引用一起核对；两个包不一定都要改，但复用必须有兼容证据",
     "next_step": "按一项立绘任务处理素材与预制体，配套完成后统一验收",
     "pending_components": [
@@ -373,7 +364,7 @@ window.data = [
       {
         "项目": "立绘",
         "操作": "已处理 1/2 项，立绘尚未全部配套",
-        "当前检查": "立绘素材：文件与候选一致；立绘预制体：未覆盖当前检查"
+        "当前检查": "立绘素材：内容已变化；立绘预制体：未覆盖当前检查"
       }
     ]
   },
@@ -383,11 +374,11 @@ window.data = [
     "column": "combat/aim_hd",
     "label": "攻击动画·瞄准",
     "target_skin": "Pain Eater",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "内容已变化",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-    "runtime": "待实机确认",
+    "runtime": "已回退（大厅加载异常）",
     "replacement_method": "待关联构建报告",
     "classification": {
       "character": "c162",
@@ -450,29 +441,20 @@ window.data = [
     },
     "type": "T2 大于默认",
     "expected_sha256": "79968d94b862dfdf107c7227155fd35f5cbb17d49c462ed63b3d34602ad3cf21",
-    "actual_sha256": "79968d94b862dfdf107c7227155fd35f5cbb17d49c462ed63b3d34602ad3cf21",
+    "actual_sha256": "aeb29a285ae46a7fbde3fc13355a720f3988431c7a8466d120e82a11486d4da3",
     "target_record": {
-      "character": "c162",
-      "name": "米哈拉：羁绊锁链",
-      "skin": "01",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c162/00/aim_hd_f4d6de1ce6b1458b82c9d83a19d5cdb5.bundle",
-      "sha256": "79968d94b862dfdf107c7227155fd35f5cbb17d49c462ed63b3d34602ad3cf21",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "79968d94b862dfdf107c7227155fd35f5cbb17d49c462ed63b3d34602ad3cf21",
-      "status": "文件与候选一致"
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
     },
     "physics_pairing_operation": "配套战斗物理",
     "physics_pairing_detail": "本轮已配套投放：aim(合并)、cover；未覆盖 aim-shooting: 目标配置最长排版仍超出默认长度，不能等长替换",
     "physics_pairing_backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
-    "runtime_feedback": null,
+    "runtime_feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线",
     "runtime_evidence": null,
-    "next_step": null,
-    "replacement_active": true,
-    "rollback_recorded": false
+    "next_step": null
   },
   {
     "character": "c162",
@@ -480,11 +462,11 @@ window.data = [
     "column": "combat/cover_hd",
     "label": "攻击动画·掩体",
     "target_skin": "Pain Eater",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "内容已变化",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-    "runtime": "待实机确认",
+    "runtime": "已回退（大厅加载异常）",
     "replacement_method": "待关联构建报告",
     "classification": {
       "character": "c162",
@@ -543,29 +525,20 @@ window.data = [
     },
     "type": "T2 大于默认",
     "expected_sha256": "1d8edc1aa08ac9cba40f4ead30019a9998e0ad047a68dee5e71c894285fa2866",
-    "actual_sha256": "1d8edc1aa08ac9cba40f4ead30019a9998e0ad047a68dee5e71c894285fa2866",
+    "actual_sha256": "51527fe19916d3cee3dd6caab3cf479d4f383f24507f42ba0e8fb826afafbc86",
     "target_record": {
-      "character": "c162",
-      "name": "米哈拉：羁绊锁链",
-      "skin": "01",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c162/00/cover_hd_8ffd46c0831fac0480f9f04b4a60d86c.bundle",
-      "sha256": "1d8edc1aa08ac9cba40f4ead30019a9998e0ad047a68dee5e71c894285fa2866",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "1d8edc1aa08ac9cba40f4ead30019a9998e0ad047a68dee5e71c894285fa2866",
-      "status": "文件与候选一致"
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
     },
     "physics_pairing_operation": "配套战斗物理",
     "physics_pairing_detail": "本轮已配套投放：aim(合并)、cover；未覆盖 aim-shooting: 目标配置最长排版仍超出默认长度，不能等长替换",
     "physics_pairing_backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
-    "runtime_feedback": null,
+    "runtime_feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线",
     "runtime_evidence": null,
-    "next_step": null,
-    "replacement_active": true,
-    "rollback_recorded": false
+    "next_step": null
   },
   {
     "character": "c162",
@@ -746,8 +719,8 @@ window.data = [
       }
     ],
     "type": "T2 大于默认",
-    "expected_sha256": "353ef5147cb2c2b3cf0bc0f2fdf2475c9ec9eb033805c64c38aab4b67c1c8223",
-    "actual_sha256": "353ef5147cb2c2b3cf0bc0f2fdf2475c9ec9eb033805c64c38aab4b67c1c8223",
+    "expected_sha256": "5b7527489fe30e445feed11e6acc2591009b547c89b945c70232859e24522e80",
+    "actual_sha256": "5b7527489fe30e445feed11e6acc2591009b547c89b945c70232859e24522e80",
     "target_record": {
       "operation": "已回退到更新后的官方基线（大厅加载异常）",
       "sha256": "353ef5147cb2c2b3cf0bc0f2fdf2475c9ec9eb033805c64c38aab4b67c1c8223",
@@ -797,8 +770,8 @@ window.data = [
     "replacement_recorded": false,
     "not_replaced_reason": "需构建或补齐来源，不推断无法替换",
     "type": "T2 大于默认",
-    "expected_sha256": "6bddabae2331c552e53fc20dc012d10b745bd5154ecf3c2a2d0114d5edfd564b",
-    "actual_sha256": "6bddabae2331c552e53fc20dc012d10b745bd5154ecf3c2a2d0114d5edfd564b",
+    "expected_sha256": "f41afe47329a1798aed3ac088bff33a911b89a7a99cb4a61032f645d54b1adca",
+    "actual_sha256": "f41afe47329a1798aed3ac088bff33a911b89a7a99cb4a61032f645d54b1adca",
     "target_record": {
       "operation": "已回退到更新后的官方基线（大厅加载异常）",
       "sha256": "c82e1c3eba7c3ed7a918f302a3e0c91296e648661544ff079fe9a4183cfe33b6",
@@ -961,7 +934,7 @@ window.data = [
     "column": "standing",
     "label": "立绘",
     "target_skin": "Racer’s High",
-    "standing_state": "partial",
+    "standing_state": "pending",
     "components": [
       {
         "character": "c222",
@@ -969,11 +942,11 @@ window.data = [
         "column": "standing/hd",
         "label": "立绘素材",
         "target_skin": "Racer’s High",
-        "operation": "已写入并读回校验",
-        "current_file": "文件与候选一致",
+        "operation": "已回退到更新后的官方基线（大厅加载异常）",
+        "current_file": "内容已变化",
         "content_check": "待检查",
         "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-        "runtime": "待实机确认",
+        "runtime": "实机失败（大厅卡住），已回退",
         "replacement_method": "待关联构建报告",
         "classification": {
           "character": "c222",
@@ -995,7 +968,7 @@ window.data = [
           "reference_and_skeleton_check": "待核对引用/骨骼/动画",
           "structure_evidence": "缓存对象计数仅作线索，需核对来源版本"
         },
-        "replacement_recorded": true,
+        "replacement_recorded": false,
         "evidence": [
           {
             "source": "work\\research\\fill_available\\report.json",
@@ -1016,24 +989,20 @@ window.data = [
         ],
         "type": "T2 大于默认 / S 共享",
         "expected_sha256": "58f7283a7692ca48de130b89c01955a6e25798fbeaa62f4f1153c1899a579d0e",
-        "actual_sha256": "58f7283a7692ca48de130b89c01955a6e25798fbeaa62f4f1153c1899a579d0e",
+        "actual_sha256": "0389eb717e924165f1b55ead78cfd42d1961110fa2e670bceb7079044657c074",
         "target_record": {
-          "character": "c222",
-          "name": "红莲",
-          "skin": "01",
-          "role": "standing_hd",
-          "group": "dp",
-          "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c222/00_hd_c3a77d851ed01d12fd2f11cc2123bc33.bundle",
-          "sha256": "58f7283a7692ca48de130b89c01955a6e25798fbeaa62f4f1153c1899a579d0e",
-          "source": "work/research/external_roles/c222/standing_hd/sda_fix/applied.json",
-          "runtime_status": "待实机确认",
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "b5a91e3c050dfc5da9e6f9bf46f30678d6b66a1aaac07486c93154b3c30b6c9b",
+          "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c222/00_hd_a515c4809cd3481ff3b1418e722d8fe5.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c222_standing_hd_ext_20261125_231755_967556.json",
           "runtime_verified": false,
-          "actual_sha256": "58f7283a7692ca48de130b89c01955a6e25798fbeaa62f4f1153c1899a579d0e",
-          "status": "文件与候选一致"
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c222\\standing_hd\\nikke_helper_c222_01_standing_hd_58e329ef5a825acb42cb.resS",
+          "rollback_recorded": true
         },
-        "replacement_active": true,
-        "rollback_recorded": false,
-        "runtime_feedback": null,
+        "replacement_active": false,
+        "rollback_recorded": true,
+        "runtime_feedback": "立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线",
         "runtime_evidence": null,
         "next_step": null
       },
@@ -1118,15 +1087,16 @@ window.data = [
       }
     ],
     "complete_pairing": false,
-    "replacement_recorded": true,
-    "historical_operation_recorded": true,
-    "operation": "已处理 1/2 项，立绘尚未全部配套",
-    "current_file": "立绘素材：文件与候选一致；立绘预制体：未覆盖当前检查",
-    "runtime": "待配套",
-    "runtime_feedback": "立绘预制体：立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线",
+    "replacement_recorded": false,
+    "historical_operation_recorded": false,
+    "operation": "尚无完整立绘配套记录",
+    "current_file": "立绘素材：内容已变化；立绘预制体：未覆盖当前检查",
+    "runtime": "待实机确认",
+    "runtime_feedback": "立绘素材：立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线；立绘预制体：立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线",
     "content_check": "素材、预制体和相互引用一起核对；两个包不一定都要改，但复用必须有兼容证据",
     "next_step": "按一项立绘任务处理素材与预制体，配套完成后统一验收",
     "pending_components": [
+      "立绘素材",
       "立绘预制体"
     ],
     "component_classifications": [
@@ -1251,8 +1221,8 @@ window.data = [
     "related_resources": [
       {
         "项目": "立绘",
-        "操作": "已处理 1/2 项，立绘尚未全部配套",
-        "当前检查": "立绘素材：文件与候选一致；立绘预制体：未覆盖当前检查"
+        "操作": "尚无完整立绘配套记录",
+        "当前检查": "立绘素材：内容已变化；立绘预制体：未覆盖当前检查"
       }
     ]
   },
@@ -1262,11 +1232,11 @@ window.data = [
     "column": "combat/aim_hd",
     "label": "攻击动画·瞄准",
     "target_skin": "Racer’s High",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "内容已变化",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-    "runtime": "待实机确认",
+    "runtime": "已回退（大厅加载异常）",
     "replacement_method": "待关联构建报告",
     "classification": {
       "character": "c222",
@@ -1327,29 +1297,20 @@ window.data = [
     },
     "type": "T1 小于默认 / S 共享",
     "expected_sha256": "045671c559517288b6775dfb6bedb9dbff839775afe78f0b04373be54dddc43c",
-    "actual_sha256": "045671c559517288b6775dfb6bedb9dbff839775afe78f0b04373be54dddc43c",
+    "actual_sha256": "90836ea7266e39804abb38c9b57b4050936debcd34b4f83825ef5092d5c37c2f",
     "target_record": {
-      "character": "c222",
-      "name": "红莲",
-      "skin": "01",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c222/00/aim_hd_39338238d766e4abf7d1e24cfd85d67e.bundle",
-      "sha256": "045671c559517288b6775dfb6bedb9dbff839775afe78f0b04373be54dddc43c",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "045671c559517288b6775dfb6bedb9dbff839775afe78f0b04373be54dddc43c",
-      "status": "文件与候选一致"
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
     },
     "physics_pairing_operation": "配套战斗物理",
     "physics_pairing_detail": "本轮已配套投放：aim；未覆盖 cover: 分片压缩容量不足，保留默认配置；aim-shooting: 分片压缩容量不足，保留默认配置",
     "physics_pairing_backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
-    "runtime_feedback": null,
+    "runtime_feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线",
     "runtime_evidence": null,
-    "next_step": null,
-    "replacement_active": true,
-    "rollback_recorded": false
+    "next_step": null
   },
   {
     "character": "c222",
@@ -1357,11 +1318,11 @@ window.data = [
     "column": "combat/cover_hd",
     "label": "攻击动画·掩体",
     "target_skin": "Racer’s High",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "内容已变化",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-    "runtime": "待实机确认",
+    "runtime": "已回退（大厅加载异常）",
     "replacement_method": "待关联构建报告",
     "classification": {
       "character": "c222",
@@ -1422,29 +1383,20 @@ window.data = [
     },
     "type": "T1 小于默认 / S 共享",
     "expected_sha256": "3cd3899ae444b942564fe3a812ae3503658390a2a77e60dbc8cbec381cf9ecd8",
-    "actual_sha256": "3cd3899ae444b942564fe3a812ae3503658390a2a77e60dbc8cbec381cf9ecd8",
+    "actual_sha256": "1bdd6cc941390848ae3cd76e59d5969c4223d72a45d256f11fee5a93c4649b26",
     "target_record": {
-      "character": "c222",
-      "name": "红莲",
-      "skin": "01",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c222/00/cover_hd_e0654f92704fc6692d026334a7e23029.bundle",
-      "sha256": "3cd3899ae444b942564fe3a812ae3503658390a2a77e60dbc8cbec381cf9ecd8",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "3cd3899ae444b942564fe3a812ae3503658390a2a77e60dbc8cbec381cf9ecd8",
-      "status": "文件与候选一致"
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
     },
     "physics_pairing_operation": "配套战斗物理",
     "physics_pairing_detail": "本轮已配套投放：aim；未覆盖 cover: 分片压缩容量不足，保留默认配置；aim-shooting: 分片压缩容量不足，保留默认配置",
     "physics_pairing_backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
-    "runtime_feedback": null,
+    "runtime_feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线",
     "runtime_evidence": null,
-    "next_step": null,
-    "replacement_active": true,
-    "rollback_recorded": false
+    "next_step": null
   },
   {
     "character": "c222",
@@ -1625,8 +1577,8 @@ window.data = [
       }
     ],
     "type": "T2 大于默认",
-    "expected_sha256": "d85210383abe1d1a716e2eed8604782bb33a266a2a7d0ea6de526ad49302d1c9",
-    "actual_sha256": "d85210383abe1d1a716e2eed8604782bb33a266a2a7d0ea6de526ad49302d1c9",
+    "expected_sha256": "9cff7ec1008f19627de4e16368e500e83069ae70dba8548d18ece8c801dbe682",
+    "actual_sha256": "9cff7ec1008f19627de4e16368e500e83069ae70dba8548d18ece8c801dbe682",
     "target_record": {
       "operation": "已回退到更新后的官方基线（大厅加载异常）",
       "sha256": "d85210383abe1d1a716e2eed8604782bb33a266a2a7d0ea6de526ad49302d1c9",
@@ -1714,8 +1666,8 @@ window.data = [
       }
     ],
     "type": "T2 大于默认",
-    "expected_sha256": "ab00f7a5d4acd3135e7f38808876e5241d94bb5908c522c082a0ae59d64efed5",
-    "actual_sha256": "ab00f7a5d4acd3135e7f38808876e5241d94bb5908c522c082a0ae59d64efed5",
+    "expected_sha256": "31a01f84abe05aa186ecdf4a0e0a38734fd1b297b4213b321cd2c2e77c5aa5d8",
+    "actual_sha256": "31a01f84abe05aa186ecdf4a0e0a38734fd1b297b4213b321cd2c2e77c5aa5d8",
     "target_record": {
       "operation": "已回退到更新后的官方基线（大厅加载异常）",
       "sha256": "ab00f7a5d4acd3135e7f38808876e5241d94bb5908c522c082a0ae59d64efed5",
@@ -1877,7 +1829,7 @@ window.data = [
     "column": "standing",
     "label": "立绘",
     "target_skin": "Longing Flower",
-    "standing_state": "partial",
+    "standing_state": "pending",
     "components": [
       {
         "character": "c225",
@@ -1885,11 +1837,11 @@ window.data = [
         "column": "standing/hd",
         "label": "立绘素材",
         "target_skin": "Longing Flower",
-        "operation": "已写入并读回校验",
-        "current_file": "文件与候选一致",
+        "operation": "已回退到更新后的官方基线（大厅加载异常）",
+        "current_file": "内容已变化",
         "content_check": "待检查",
         "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-        "runtime": "待实机确认",
+        "runtime": "实机失败（大厅卡住），已回退",
         "replacement_method": "待关联构建报告",
         "classification": {
           "character": "c225",
@@ -1911,7 +1863,7 @@ window.data = [
           "reference_and_skeleton_check": "待核对引用/骨骼/动画",
           "structure_evidence": "缓存对象计数仅作线索，需核对来源版本"
         },
-        "replacement_recorded": true,
+        "replacement_recorded": false,
         "evidence": [
           {
             "source": "work\\research\\fill_available\\report.json",
@@ -1932,24 +1884,20 @@ window.data = [
         ],
         "type": "T1 小于默认 / S 共享",
         "expected_sha256": "f371eb2707bd199d58e7050cf79a536e70ae81938e18e2702ed3dc4b5e20c486",
-        "actual_sha256": "f371eb2707bd199d58e7050cf79a536e70ae81938e18e2702ed3dc4b5e20c486",
+        "actual_sha256": "e749509a6fd8b8f142ba21b32ebf00e958fab64a65f840340bf7f2357a53da52",
         "target_record": {
-          "character": "c225",
-          "name": "红莲：暗影",
-          "skin": "01",
-          "role": "standing_hd",
-          "group": "dp",
-          "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c225/00_hd_b859cc94f1f261fe9aa79f5196ab690a.bundle",
-          "sha256": "f371eb2707bd199d58e7050cf79a536e70ae81938e18e2702ed3dc4b5e20c486",
-          "source": "work/research/external_roles/c225/standing_hd/sda_fix/applied.json",
-          "runtime_status": "待实机确认",
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "3a25e4b800a83ba00f19fbdebc5fe788f879ef262c7d57a09cacbf080d33528e",
+          "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c225/00_hd_7004f7488f71f97e7ae4ac730576e510.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c225_standing_hd_ext_20261125_231917_787764.json",
           "runtime_verified": false,
-          "actual_sha256": "f371eb2707bd199d58e7050cf79a536e70ae81938e18e2702ed3dc4b5e20c486",
-          "status": "文件与候选一致"
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c225\\standing_hd\\nikke_helper_c225_01_standing_hd_e2999926277421fa64b9.resS",
+          "rollback_recorded": true
         },
-        "replacement_active": true,
-        "rollback_recorded": false,
-        "runtime_feedback": null,
+        "replacement_active": false,
+        "rollback_recorded": true,
+        "runtime_feedback": "立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线",
         "runtime_evidence": null,
         "next_step": null
       },
@@ -2034,15 +1982,16 @@ window.data = [
       }
     ],
     "complete_pairing": false,
-    "replacement_recorded": true,
-    "historical_operation_recorded": true,
-    "operation": "已处理 1/2 项，立绘尚未全部配套",
-    "current_file": "立绘素材：文件与候选一致；立绘预制体：未覆盖当前检查",
-    "runtime": "待配套",
-    "runtime_feedback": "立绘预制体：立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线",
+    "replacement_recorded": false,
+    "historical_operation_recorded": false,
+    "operation": "尚无完整立绘配套记录",
+    "current_file": "立绘素材：内容已变化；立绘预制体：未覆盖当前检查",
+    "runtime": "待实机确认",
+    "runtime_feedback": "立绘素材：立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线；立绘预制体：立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线",
     "content_check": "素材、预制体和相互引用一起核对；两个包不一定都要改，但复用必须有兼容证据",
     "next_step": "按一项立绘任务处理素材与预制体，配套完成后统一验收",
     "pending_components": [
+      "立绘素材",
       "立绘预制体"
     ],
     "component_classifications": [
@@ -2167,8 +2116,8 @@ window.data = [
     "related_resources": [
       {
         "项目": "立绘",
-        "操作": "已处理 1/2 项，立绘尚未全部配套",
-        "当前检查": "立绘素材：文件与候选一致；立绘预制体：未覆盖当前检查"
+        "操作": "尚无完整立绘配套记录",
+        "当前检查": "立绘素材：内容已变化；立绘预制体：未覆盖当前检查"
       }
     ]
   },
@@ -2178,11 +2127,11 @@ window.data = [
     "column": "combat/aim_hd",
     "label": "攻击动画·瞄准",
     "target_skin": "Longing Flower",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "内容已变化",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-    "runtime": "待实机确认",
+    "runtime": "已回退（大厅加载异常）",
     "replacement_method": "待关联构建报告",
     "classification": {
       "character": "c225",
@@ -2241,29 +2190,20 @@ window.data = [
     },
     "type": "T1 小于默认",
     "expected_sha256": "56362056c9219d363320a1491af48696a123b9a26f500084f29886319745d46a",
-    "actual_sha256": "56362056c9219d363320a1491af48696a123b9a26f500084f29886319745d46a",
+    "actual_sha256": "202f3300306b98c94382b06f373ef872ded2448398a2aa57db614eb241d088c1",
     "target_record": {
-      "character": "c225",
-      "name": "红莲：暗影",
-      "skin": "01",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c225/00/aim_hd_390351353c6588f98c8a6dd0af426003.bundle",
-      "sha256": "56362056c9219d363320a1491af48696a123b9a26f500084f29886319745d46a",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "56362056c9219d363320a1491af48696a123b9a26f500084f29886319745d46a",
-      "status": "文件与候选一致"
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
     },
     "physics_pairing_operation": "配套战斗物理",
     "physics_pairing_detail": "本轮已配套投放：cover(合并)；未覆盖 aim: 分片压缩容量不足，保留默认配置；aim-shooting: 分片压缩容量不足，保留默认配置",
     "physics_pairing_backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
-    "runtime_feedback": null,
+    "runtime_feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线",
     "runtime_evidence": null,
-    "next_step": null,
-    "replacement_active": true,
-    "rollback_recorded": false
+    "next_step": null
   },
   {
     "character": "c225",
@@ -2271,20 +2211,20 @@ window.data = [
     "column": "combat/cover_hd",
     "label": "攻击动画·掩体",
     "target_skin": "Longing Flower",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "无法核验",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-    "runtime": "待实机确认",
+    "runtime": "已回退（大厅加载异常）",
     "replacement_method": "待关联构建报告",
     "classification": {
       "character": "c225",
       "role": "combat/cover_hd",
       "category": "3：共享分片，保留共享内容后重建独立槽位",
       "size_relation": "较小",
-      "default_bundle_bytes": 4384528,
-      "paid_bundle_bytes": 4373152,
-      "private_unique_capacity_bytes": 1735883,
+      "default_bundle_bytes": 4384880,
+      "paid_bundle_bytes": 4373136,
+      "private_unique_capacity_bytes": 1723571,
       "shared_unique_chunks": 1,
       "missing_positions": 0,
       "added_object_types": {},
@@ -2336,29 +2276,20 @@ window.data = [
     },
     "type": "T1 小于默认 / S 共享",
     "expected_sha256": "ece91ead8e5d2fb3b236cca8bcfbf034dfad19275922e14351a250d4de6f7dde",
-    "actual_sha256": "ece91ead8e5d2fb3b236cca8bcfbf034dfad19275922e14351a250d4de6f7dde",
+    "actual_sha256": null,
     "target_record": {
-      "character": "c225",
-      "name": "红莲：暗影",
-      "skin": "01",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c225/00/cover_hd_cb07ef6b17cd33ea320e44e2ac54bfc6.bundle",
-      "sha256": "ece91ead8e5d2fb3b236cca8bcfbf034dfad19275922e14351a250d4de6f7dde",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "ece91ead8e5d2fb3b236cca8bcfbf034dfad19275922e14351a250d4de6f7dde",
-      "status": "文件与候选一致"
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
     },
     "physics_pairing_operation": "配套战斗物理",
     "physics_pairing_detail": "本轮已配套投放：cover(合并)；未覆盖 aim: 分片压缩容量不足，保留默认配置；aim-shooting: 分片压缩容量不足，保留默认配置",
     "physics_pairing_backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
-    "runtime_feedback": null,
+    "runtime_feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线",
     "runtime_evidence": null,
-    "next_step": null,
-    "replacement_active": true,
-    "rollback_recorded": false
+    "next_step": null
   },
   {
     "character": "c225",
@@ -2367,7 +2298,7 @@ window.data = [
     "label": "大招动画",
     "target_skin": "Longing Flower",
     "operation": "按付费包重建自洽层级后投放，纹理外置；整包读回一致",
-    "current_file": "文件与候选一致",
+    "current_file": "内容已变化",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
     "runtime": "待实机确认（重建包）",
@@ -2376,7 +2307,7 @@ window.data = [
     "replacement_recorded": true,
     "next_step": null,
     "expected_sha256": "b5a68f59a74cea5aca76067b2fefb48017c9a385b4e6025b9b57a99bc1cc4d3d",
-    "actual_sha256": "b5a68f59a74cea5aca76067b2fefb48017c9a385b4e6025b9b57a99bc1cc4d3d",
+    "actual_sha256": "1e2abcee4480a4c5ffa4d6f98c7292058ef403efb73b61d5996afcee72b3e80e",
     "target_record": {
       "operation": "按付费包重建自洽层级后投放，纹理外置；整包读回一致",
       "sha256": "b5a68f59a74cea5aca76067b2fefb48017c9a385b4e6025b9b57a99bc1cc4d3d",
@@ -2535,8 +2466,8 @@ window.data = [
       }
     ],
     "type": "T1 小于默认 / S 共享",
-    "expected_sha256": "d4036623700ad73c908e8f066f24957cebe278076df6de8618031c99713c468e",
-    "actual_sha256": "d4036623700ad73c908e8f066f24957cebe278076df6de8618031c99713c468e",
+    "expected_sha256": "8cc4a1032796f05a9fa347e3c2a0f8ed391313d9cc6f7652c7d203aa91a4782a",
+    "actual_sha256": "8cc4a1032796f05a9fa347e3c2a0f8ed391313d9cc6f7652c7d203aa91a4782a",
     "target_record": {
       "operation": "已回退到更新后的官方基线（大厅加载异常）",
       "sha256": "d4036623700ad73c908e8f066f24957cebe278076df6de8618031c99713c468e",
@@ -2588,8 +2519,8 @@ window.data = [
     "replacement_recorded": false,
     "not_replaced_reason": "需构建或补齐来源，不推断无法替换",
     "type": "T1 小于默认 / S 共享",
-    "expected_sha256": "515d8d892a4cc514f8d980289351329fa589f39d3302a56a6a41eb37bca9a5a6",
-    "actual_sha256": "515d8d892a4cc514f8d980289351329fa589f39d3302a56a6a41eb37bca9a5a6",
+    "expected_sha256": "6fdda021604013a16a997f4a64b33bebbb551b2286ff92fe2bb9e689141dfe05",
+    "actual_sha256": "6fdda021604013a16a997f4a64b33bebbb551b2286ff92fe2bb9e689141dfe05",
     "target_record": {
       "operation": "已回退到更新后的官方基线（大厅加载异常）",
       "sha256": "555b2164ae73762e4ad1080396c3131b520a370ce27a5058b7b8b7b8bd6ef3fc",
@@ -2683,9 +2614,9 @@ window.data = [
       {
         "项目": "攻击动画·掩体",
         "Type": "T1 小于默认 / S 共享",
-        "默认字节": 4384528,
-        "付费字节": 4373152,
-        "私有压缩槽容量": 1735883
+        "默认字节": 4384880,
+        "付费字节": 4373136,
+        "私有压缩槽容量": 1723571
       },
       {
         "项目": "SD小人模型",
@@ -2752,7 +2683,7 @@ window.data = [
     "column": "standing",
     "label": "立绘",
     "target_skin": "Dreaming Lake",
-    "standing_state": "partial",
+    "standing_state": "pending",
     "components": [
       {
         "character": "c262",
@@ -2760,8 +2691,8 @@ window.data = [
         "column": "standing/hd",
         "label": "立绘素材",
         "target_skin": "Dreaming Lake",
-        "operation": "已写入并读回校验",
-        "current_file": "文件与候选一致",
+        "operation": "已回退到更新后的官方基线（大厅加载异常）",
+        "current_file": "无法核验",
         "content_check": "待检查",
         "method_validation": "按分类建立代表样本证据，不沿用作废结论",
         "runtime": "待实机确认",
@@ -2771,9 +2702,9 @@ window.data = [
           "role": "standing/hd",
           "category": "4：新增对象，迁移器需扩展（仍需检查容量/共享）",
           "size_relation": "较大",
-          "default_bundle_bytes": 5345424,
+          "default_bundle_bytes": 5345488,
           "paid_bundle_bytes": 5633440,
-          "private_unique_capacity_bytes": 1995769,
+          "private_unique_capacity_bytes": 1995785,
           "shared_unique_chunks": 15,
           "missing_positions": 0,
           "added_object_types": {
@@ -2790,7 +2721,7 @@ window.data = [
           "reference_and_skeleton_check": "待核对引用/骨骼/动画",
           "structure_evidence": "缓存对象计数仅作线索，需核对来源版本"
         },
-        "replacement_recorded": true,
+        "replacement_recorded": false,
         "evidence": [
           {
             "source": "work\\research\\fill_available\\report.json",
@@ -2820,26 +2751,16 @@ window.data = [
         ],
         "type": "T2 大于默认 / S 共享 / O 新增对象（缓存线索）",
         "expected_sha256": "5d7403b86c8b7551ab6eaf36783245f777490382fd0cccde53b8cf328cff47fc",
-        "actual_sha256": "5d7403b86c8b7551ab6eaf36783245f777490382fd0cccde53b8cf328cff47fc",
+        "actual_sha256": null,
         "target_record": {
-          "character": "c262",
-          "name": "莉芙拉利奥",
-          "skin": "01",
-          "role": "standing_hd",
-          "group": "dp",
-          "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c262/00_hd_5a98ac41404d1a062cc0ad7caef77d7e.bundle",
-          "sha256": "5d7403b86c8b7551ab6eaf36783245f777490382fd0cccde53b8cf328cff47fc",
-          "source": "work/research/external_roles/c262/standing_hd/sda_fix/applied.json",
-          "runtime_status": "待实机确认",
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "25c4e36ce524c52c5d5ab45187c25bfaedf2ab2e72cd3ebca2bb8eae046ff3af",
           "runtime_verified": false,
-          "actual_sha256": "5d7403b86c8b7551ab6eaf36783245f777490382fd0cccde53b8cf328cff47fc",
-          "status": "文件与候选一致"
+          "source": "work/research/fill_available/report.json + report_extra.json",
+          "rollback_recorded": true
         },
-        "replacement_active": true,
-        "rollback_recorded": false,
-        "runtime_feedback": null,
-        "runtime_evidence": null,
-        "next_step": null
+        "replacement_active": false,
+        "rollback_recorded": true
       },
       {
         "character": "c262",
@@ -2860,7 +2781,7 @@ window.data = [
           "size_relation": "较大",
           "default_bundle_bytes": 15072,
           "paid_bundle_bytes": 15104,
-          "private_unique_capacity_bytes": 3700,
+          "private_unique_capacity_bytes": 3706,
           "shared_unique_chunks": 0,
           "missing_positions": 0,
           "added_object_types": {},
@@ -2932,15 +2853,16 @@ window.data = [
       }
     ],
     "complete_pairing": false,
-    "replacement_recorded": true,
-    "historical_operation_recorded": true,
-    "operation": "已处理 1/2 项，立绘尚未全部配套",
-    "current_file": "立绘素材：文件与候选一致；立绘预制体：随高清立绘",
-    "runtime": "待配套",
+    "replacement_recorded": false,
+    "historical_operation_recorded": false,
+    "operation": "尚无完整立绘配套记录",
+    "current_file": "立绘素材：无法核验；立绘预制体：随高清立绘",
+    "runtime": "待实机确认",
     "runtime_feedback": "立绘预制体：立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线",
     "content_check": "素材、预制体和相互引用一起核对；两个包不一定都要改，但复用必须有兼容证据",
     "next_step": "按一项立绘任务处理素材与预制体，配套完成后统一验收",
     "pending_components": [
+      "立绘素材",
       "立绘预制体"
     ],
     "component_classifications": [
@@ -2952,9 +2874,9 @@ window.data = [
           "role": "standing/hd",
           "category": "4：新增对象，迁移器需扩展（仍需检查容量/共享）",
           "size_relation": "较大",
-          "default_bundle_bytes": 5345424,
+          "default_bundle_bytes": 5345488,
           "paid_bundle_bytes": 5633440,
-          "private_unique_capacity_bytes": 1995769,
+          "private_unique_capacity_bytes": 1995785,
           "shared_unique_chunks": 15,
           "missing_positions": 0,
           "added_object_types": {
@@ -2982,7 +2904,7 @@ window.data = [
           "size_relation": "较大",
           "default_bundle_bytes": 15072,
           "paid_bundle_bytes": 15104,
-          "private_unique_capacity_bytes": 3700,
+          "private_unique_capacity_bytes": 3706,
           "shared_unique_chunks": 0,
           "missing_positions": 0,
           "added_object_types": {},
@@ -3093,11 +3015,11 @@ window.data = [
     "column": "combat/aim_hd",
     "label": "攻击动画·瞄准",
     "target_skin": "Dreaming Lake",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "内容已变化",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-    "runtime": "待实机确认",
+    "runtime": "已回退（大厅加载异常）",
     "replacement_method": "待关联构建报告",
     "classification": {
       "character": "c262",
@@ -3150,29 +3072,20 @@ window.data = [
     ],
     "type": "T2 大于默认",
     "expected_sha256": "5b37ce661510ae6411e4c2efea9efc287b0cea41e201f5f0025964b13ba548fa",
-    "actual_sha256": "5b37ce661510ae6411e4c2efea9efc287b0cea41e201f5f0025964b13ba548fa",
+    "actual_sha256": "b9c88be300501585c790b158be6bf636bfdedd8fdcaf2a3d8b83226d8fb054b9",
     "target_record": {
-      "character": "c262",
-      "name": "莉芙拉利奥",
-      "skin": "01",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c262/00/aim_hd_6b931e6571bd73bd4fdd98a3d65699f6.bundle",
-      "sha256": "5b37ce661510ae6411e4c2efea9efc287b0cea41e201f5f0025964b13ba548fa",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "5b37ce661510ae6411e4c2efea9efc287b0cea41e201f5f0025964b13ba548fa",
-      "status": "文件与候选一致"
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
     },
     "physics_pairing_operation": "配套战斗物理",
     "physics_pairing_detail": "本轮已配套投放：aim、cover；未覆盖 aim-shooting: 目标配置最长排版仍超出默认长度，不能等长替换",
     "physics_pairing_backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
-    "runtime_feedback": null,
+    "runtime_feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线",
     "runtime_evidence": null,
-    "next_step": null,
-    "replacement_active": true,
-    "rollback_recorded": false
+    "next_step": null
   },
   {
     "character": "c262",
@@ -3180,19 +3093,19 @@ window.data = [
     "column": "combat/cover_hd",
     "label": "攻击动画·掩体",
     "target_skin": "Dreaming Lake",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "无法核验",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-    "runtime": "待实机确认",
+    "runtime": "已回退（大厅加载异常）",
     "replacement_method": "待关联构建报告",
     "classification": {
       "character": "c262",
       "role": "combat/cover_hd",
       "category": "3：共享分片，保留共享内容后重建独立槽位",
       "size_relation": "较大",
-      "default_bundle_bytes": 4492480,
-      "paid_bundle_bytes": 4575632,
+      "default_bundle_bytes": 4492544,
+      "paid_bundle_bytes": 4575712,
       "private_unique_capacity_bytes": 2255547,
       "shared_unique_chunks": 1,
       "missing_positions": 0,
@@ -3239,29 +3152,20 @@ window.data = [
     ],
     "type": "T2 大于默认 / S 共享",
     "expected_sha256": "406c355ac40742fc7bc842fb171b4045c20bd60feb4506c5d6bc18b502b761c8",
-    "actual_sha256": "406c355ac40742fc7bc842fb171b4045c20bd60feb4506c5d6bc18b502b761c8",
+    "actual_sha256": null,
     "target_record": {
-      "character": "c262",
-      "name": "莉芙拉利奥",
-      "skin": "01",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c262/00/cover_hd_552eefd2e486fc608995ae8146ba4f08.bundle",
-      "sha256": "406c355ac40742fc7bc842fb171b4045c20bd60feb4506c5d6bc18b502b761c8",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "406c355ac40742fc7bc842fb171b4045c20bd60feb4506c5d6bc18b502b761c8",
-      "status": "文件与候选一致"
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
     },
     "physics_pairing_operation": "配套战斗物理",
     "physics_pairing_detail": "本轮已配套投放：aim、cover；未覆盖 aim-shooting: 目标配置最长排版仍超出默认长度，不能等长替换",
     "physics_pairing_backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
-    "runtime_feedback": null,
+    "runtime_feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线",
     "runtime_evidence": null,
-    "next_step": null,
-    "replacement_active": true,
-    "rollback_recorded": false
+    "next_step": null
   },
   {
     "character": "c262",
@@ -3462,8 +3366,8 @@ window.data = [
       }
     ],
     "type": "T2 大于默认",
-    "expected_sha256": "07a04bc735bdc352a7dd4df6e95795f3155edf2165469bf03e5ac50856c949c5",
-    "actual_sha256": "07a04bc735bdc352a7dd4df6e95795f3155edf2165469bf03e5ac50856c949c5",
+    "expected_sha256": "6618f37f1417e9fe9a45269c3de7cc7617a71ade9918cc7ff707d5b92562bc1c",
+    "actual_sha256": "6618f37f1417e9fe9a45269c3de7cc7617a71ade9918cc7ff707d5b92562bc1c",
     "target_record": {
       "operation": "已回退到更新后的官方基线（大厅加载异常）",
       "sha256": "07a04bc735bdc352a7dd4df6e95795f3155edf2165469bf03e5ac50856c949c5",
@@ -3560,8 +3464,8 @@ window.data = [
       }
     ],
     "type": "T2 大于默认",
-    "expected_sha256": "0e046eb8285c439362f14f4a80e4c9b870749a3751aa2b8e52dd8bf8d96078ca",
-    "actual_sha256": "0e046eb8285c439362f14f4a80e4c9b870749a3751aa2b8e52dd8bf8d96078ca",
+    "expected_sha256": "f1dd82d8a612490970742f6cbfaa9990b095e7236462e789c028806c2f785206",
+    "actual_sha256": "f1dd82d8a612490970742f6cbfaa9990b095e7236462e789c028806c2f785206",
     "target_record": {
       "operation": "已回退到更新后的官方基线（大厅加载异常）",
       "sha256": "0e046eb8285c439362f14f4a80e4c9b870749a3751aa2b8e52dd8bf8d96078ca",
@@ -3659,8 +3563,8 @@ window.data = [
       {
         "项目": "攻击动画·掩体",
         "Type": "T2 大于默认 / S 共享",
-        "默认字节": 4492480,
-        "付费字节": 4575632,
+        "默认字节": 4492544,
+        "付费字节": 4575712,
         "私有压缩槽容量": 2255547
       },
       {
@@ -3694,16 +3598,16 @@ window.data = [
       {
         "项目": "立绘素材",
         "Type": "立绘单项",
-        "默认字节": 5345424,
+        "默认字节": 5345488,
         "付费字节": 5633440,
-        "私有压缩槽容量": 1995769
+        "私有压缩槽容量": 1995785
       },
       {
         "项目": "立绘预制体",
         "Type": "立绘单项",
         "默认字节": 15072,
         "付费字节": 15104,
-        "私有压缩槽容量": 3700
+        "私有压缩槽容量": 3706
       }
     ]
   },
@@ -3728,7 +3632,7 @@ window.data = [
     "column": "standing",
     "label": "立绘",
     "target_skin": "School Days",
-    "standing_state": "partial",
+    "standing_state": "pending",
     "components": [
       {
         "character": "c321",
@@ -3736,8 +3640,8 @@ window.data = [
         "column": "standing/hd",
         "label": "立绘素材",
         "target_skin": "School Days",
-        "operation": "已写入并读回校验",
-        "current_file": "文件与候选一致",
+        "operation": "已回退到更新后的官方基线（大厅加载异常）",
+        "current_file": "内容已变化",
         "content_check": "待检查",
         "method_validation": "按分类建立代表样本证据，不沿用作废结论",
         "runtime": "待实机确认",
@@ -3762,7 +3666,7 @@ window.data = [
           "reference_and_skeleton_check": "待核对引用/骨骼/动画",
           "structure_evidence": "缓存对象计数仅作线索，需核对来源版本"
         },
-        "replacement_recorded": true,
+        "replacement_recorded": false,
         "evidence": [
           {
             "source": "work\\research\\fill_available\\report.json",
@@ -3783,26 +3687,16 @@ window.data = [
         ],
         "type": "T1 小于默认 / S 共享",
         "expected_sha256": "ce348e4b77bcd08699d1b88121e1c340bc04f0ded0b1e7b78f60429a79b5fae0",
-        "actual_sha256": "ce348e4b77bcd08699d1b88121e1c340bc04f0ded0b1e7b78f60429a79b5fae0",
+        "actual_sha256": "94ae7fe4549175993f1c32f4c7ec8ba82aa683ec4d50466a92726ac42be63add",
         "target_record": {
-          "character": "c321",
-          "name": "玛律恰那",
-          "skin": "01",
-          "role": "standing_hd",
-          "group": "dp",
-          "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c321/00_hd_c9ddc9950a58adc8bb3576e3d3fbb031.bundle",
-          "sha256": "ce348e4b77bcd08699d1b88121e1c340bc04f0ded0b1e7b78f60429a79b5fae0",
-          "source": "work/research/external_roles/c321/standing_hd/sda_fix/applied.json",
-          "runtime_status": "待实机确认",
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "cb162ccdb19e98d36cc3c061e0eba474a8fa11d383a7c1584bcdd0942801bc24",
           "runtime_verified": false,
-          "actual_sha256": "ce348e4b77bcd08699d1b88121e1c340bc04f0ded0b1e7b78f60429a79b5fae0",
-          "status": "文件与候选一致"
+          "source": "work/research/fill_available/report.json + report_extra.json",
+          "rollback_recorded": true
         },
-        "replacement_active": true,
-        "rollback_recorded": false,
-        "runtime_feedback": null,
-        "runtime_evidence": null,
-        "next_step": null
+        "replacement_active": false,
+        "rollback_recorded": true
       },
       {
         "character": "c321",
@@ -3885,15 +3779,16 @@ window.data = [
       }
     ],
     "complete_pairing": false,
-    "replacement_recorded": true,
-    "historical_operation_recorded": true,
-    "operation": "已处理 1/2 项，立绘尚未全部配套",
-    "current_file": "立绘素材：文件与候选一致；立绘预制体：未覆盖当前检查",
-    "runtime": "待配套",
+    "replacement_recorded": false,
+    "historical_operation_recorded": false,
+    "operation": "尚无完整立绘配套记录",
+    "current_file": "立绘素材：内容已变化；立绘预制体：未覆盖当前检查",
+    "runtime": "待实机确认",
     "runtime_feedback": "立绘预制体：立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线",
     "content_check": "素材、预制体和相互引用一起核对；两个包不一定都要改，但复用必须有兼容证据",
     "next_step": "按一项立绘任务处理素材与预制体，配套完成后统一验收",
     "pending_components": [
+      "立绘素材",
       "立绘预制体"
     ],
     "component_classifications": [
@@ -4018,8 +3913,8 @@ window.data = [
     "related_resources": [
       {
         "项目": "立绘",
-        "操作": "已处理 1/2 项，立绘尚未全部配套",
-        "当前检查": "立绘素材：文件与候选一致；立绘预制体：未覆盖当前检查"
+        "操作": "尚无完整立绘配套记录",
+        "当前检查": "立绘素材：内容已变化；立绘预制体：未覆盖当前检查"
       }
     ]
   },
@@ -4029,11 +3924,11 @@ window.data = [
     "column": "combat/aim_hd",
     "label": "攻击动画·瞄准",
     "target_skin": "School Days",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "内容已变化",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-    "runtime": "待实机确认",
+    "runtime": "已回退（大厅加载异常）",
     "replacement_method": "待关联构建报告",
     "classification": {
       "character": "c321",
@@ -4092,29 +3987,20 @@ window.data = [
     },
     "type": "T2 大于默认",
     "expected_sha256": "346f34137a9f7eda95355a4badb437234231db3ab0ebf3979eea8d88dee2b936",
-    "actual_sha256": "346f34137a9f7eda95355a4badb437234231db3ab0ebf3979eea8d88dee2b936",
+    "actual_sha256": "b1aa5c74734633c40afa65873dc7b7a46d8a3274005d9be06a1d8e0b2c6e21d9",
     "target_record": {
-      "character": "c321",
-      "name": "玛律恰那",
-      "skin": "01",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c321/00/aim_hd_f329288ad2081c1427da0917027aee12.bundle",
-      "sha256": "346f34137a9f7eda95355a4badb437234231db3ab0ebf3979eea8d88dee2b936",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "346f34137a9f7eda95355a4badb437234231db3ab0ebf3979eea8d88dee2b936",
-      "status": "文件与候选一致"
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
     },
     "physics_pairing_operation": "配套战斗物理",
     "physics_pairing_detail": "本轮已配套投放：cover(合并)",
     "physics_pairing_backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
-    "runtime_feedback": null,
+    "runtime_feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线",
     "runtime_evidence": null,
-    "next_step": null,
-    "replacement_active": true,
-    "rollback_recorded": false
+    "next_step": null
   },
   {
     "character": "c321",
@@ -4122,11 +4008,11 @@ window.data = [
     "column": "combat/cover_hd",
     "label": "攻击动画·掩体",
     "target_skin": "School Days",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "内容已变化",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-    "runtime": "待实机确认",
+    "runtime": "已回退（大厅加载异常）",
     "replacement_method": "待关联构建报告",
     "classification": {
       "character": "c321",
@@ -4187,29 +4073,20 @@ window.data = [
     },
     "type": "T1 小于默认 / S 共享",
     "expected_sha256": "131d91345d024acb63c0bf264480f683b50b078303e4521589e8957d30d6e15e",
-    "actual_sha256": "131d91345d024acb63c0bf264480f683b50b078303e4521589e8957d30d6e15e",
+    "actual_sha256": "287a7735afc5e6a38389cdf9d6ef76d37685a492fb417f1ae7d7d7d6eade053e",
     "target_record": {
-      "character": "c321",
-      "name": "玛律恰那",
-      "skin": "01",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c321/00/cover_hd_741eed446fab3b282288a7ac4a7fd875.bundle",
-      "sha256": "131d91345d024acb63c0bf264480f683b50b078303e4521589e8957d30d6e15e",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "131d91345d024acb63c0bf264480f683b50b078303e4521589e8957d30d6e15e",
-      "status": "文件与候选一致"
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
     },
     "physics_pairing_operation": "配套战斗物理",
     "physics_pairing_detail": "本轮已配套投放：cover(合并)",
     "physics_pairing_backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
-    "runtime_feedback": null,
+    "runtime_feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线",
     "runtime_evidence": null,
-    "next_step": null,
-    "replacement_active": true,
-    "rollback_recorded": false
+    "next_step": null
   },
   {
     "character": "c321",
@@ -4372,8 +4249,8 @@ window.data = [
       }
     ],
     "type": "T2 大于默认",
-    "expected_sha256": "b4125ee9ee6fee78ef5971a571a6f1dfd6448bb27ffe34862243c4a50c902768",
-    "actual_sha256": "b4125ee9ee6fee78ef5971a571a6f1dfd6448bb27ffe34862243c4a50c902768",
+    "expected_sha256": "82e4d5ba73bab15150069d2009437122056a81c86b33ca6d32810bcbf69d6361",
+    "actual_sha256": "82e4d5ba73bab15150069d2009437122056a81c86b33ca6d32810bcbf69d6361",
     "target_record": {
       "operation": "已回退到更新后的官方基线（大厅加载异常）",
       "sha256": "b4125ee9ee6fee78ef5971a571a6f1dfd6448bb27ffe34862243c4a50c902768",
@@ -4461,8 +4338,8 @@ window.data = [
       }
     ],
     "type": "T2 大于默认",
-    "expected_sha256": "111886d815b4a063047fc1f8ee4353db56f8d80c707b1bb06087cf40c7748757",
-    "actual_sha256": "111886d815b4a063047fc1f8ee4353db56f8d80c707b1bb06087cf40c7748757",
+    "expected_sha256": "d795dcd2819d54400de0c205018a1367782b9a64448353988cf63494e88a5779",
+    "actual_sha256": "d795dcd2819d54400de0c205018a1367782b9a64448353988cf63494e88a5779",
     "target_record": {
       "operation": "已回退到更新后的官方基线（大厅加载异常）",
       "sha256": "d7b3e6f78b1698324b87274656d3045fd89d9877a840c55725008347ceb4d151",
@@ -4632,20 +4509,20 @@ window.data = [
         "column": "standing/hd",
         "label": "立绘素材",
         "target_skin": "Naked King",
-        "operation": "已写入并读回校验",
-        "current_file": "文件与候选一致",
+        "operation": "付费立绘已安装，CAB 身份已按入口修正；用户确认显示正常",
+        "current_file": "无法核验",
         "content_check": "待检查",
         "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-        "runtime": "实机确认通过",
+        "runtime": "待实机确认",
         "replacement_method": "待关联构建报告",
         "classification": {
           "character": "c330",
           "role": "standing/hd",
           "category": "3：共享分片，保留共享内容后重建独立槽位",
           "size_relation": "较大",
-          "default_bundle_bytes": 5208272,
-          "paid_bundle_bytes": 5628448,
-          "private_unique_capacity_bytes": 1720799,
+          "default_bundle_bytes": 5208320,
+          "paid_bundle_bytes": 5628496,
+          "private_unique_capacity_bytes": 1720819,
           "shared_unique_chunks": 7,
           "missing_positions": 0,
           "added_object_types": {},
@@ -4689,26 +4566,15 @@ window.data = [
         ],
         "type": "T2 大于默认 / S 共享",
         "expected_sha256": "62dad5921750a274c8b8c2cd789a2f1bc51285831eb0ca19913266fe30b4b091",
-        "actual_sha256": "62dad5921750a274c8b8c2cd789a2f1bc51285831eb0ca19913266fe30b4b091",
+        "actual_sha256": null,
         "target_record": {
-          "character": "c330",
-          "name": "皇冠",
-          "skin": "01",
-          "role": "standing_hd",
-          "group": "dp",
-          "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c330/00_hd_85c2521c03d35b576ff8d7a46119ff15.bundle",
-          "sha256": "62dad5921750a274c8b8c2cd789a2f1bc51285831eb0ca19913266fe30b4b091",
+          "operation": "付费立绘已安装，CAB 身份已按入口修正；用户确认显示正常",
+          "rollback_recorded": false,
+          "runtime_verified": true,
           "source": "work/research/c330_paid_standing/layout/applied.json",
-          "runtime_status": "待实机确认",
-          "runtime_verified": false,
-          "actual_sha256": "62dad5921750a274c8b8c2cd789a2f1bc51285831eb0ca19913266fe30b4b091",
-          "status": "文件与候选一致"
-        },
-        "replacement_active": true,
-        "rollback_recorded": false,
-        "runtime_feedback": "我看ok了",
-        "runtime_evidence": null,
-        "next_step": null
+          "previous_feedback": "此前默认立绘显示正常，不适用于本次付费候选",
+          "runtime_feedback": "我看ok了"
+        }
       },
       {
         "character": "c330",
@@ -4803,9 +4669,9 @@ window.data = [
     "replacement_recorded": true,
     "historical_operation_recorded": true,
     "operation": "已处理 1/2 项，立绘尚未全部配套",
-    "current_file": "立绘素材：文件与候选一致；立绘预制体：未覆盖当前检查",
+    "current_file": "立绘素材：无法核验；立绘预制体：未覆盖当前检查",
     "runtime": "待配套",
-    "runtime_feedback": "立绘素材：我看ok了；立绘预制体：立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线",
+    "runtime_feedback": "立绘预制体：立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线",
     "content_check": "素材、预制体和相互引用一起核对；两个包不一定都要改，但复用必须有兼容证据",
     "next_step": "按一项立绘任务处理素材与预制体，配套完成后统一验收",
     "pending_components": [
@@ -4820,9 +4686,9 @@ window.data = [
           "role": "standing/hd",
           "category": "3：共享分片，保留共享内容后重建独立槽位",
           "size_relation": "较大",
-          "default_bundle_bytes": 5208272,
-          "paid_bundle_bytes": 5628448,
-          "private_unique_capacity_bytes": 1720799,
+          "default_bundle_bytes": 5208320,
+          "paid_bundle_bytes": 5628496,
+          "private_unique_capacity_bytes": 1720819,
           "shared_unique_chunks": 7,
           "missing_positions": 0,
           "added_object_types": {},
@@ -4953,7 +4819,7 @@ window.data = [
       {
         "项目": "立绘",
         "操作": "已处理 1/2 项，立绘尚未全部配套",
-        "当前检查": "立绘素材：文件与候选一致；立绘预制体：未覆盖当前检查"
+        "当前检查": "立绘素材：无法核验；立绘预制体：未覆盖当前检查"
       }
     ]
   },
@@ -4963,8 +4829,8 @@ window.data = [
     "column": "combat/aim_hd",
     "label": "攻击动画·瞄准",
     "target_skin": "Naked King",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "内容已变化",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
     "runtime": "待实机确认",
@@ -5000,29 +4866,17 @@ window.data = [
     ],
     "type": "T1 小于默认",
     "expected_sha256": "8204c26f9d066e02b50b0c6aaefa7d10297f07397117d168419f15dffb9077d5",
-    "actual_sha256": "8204c26f9d066e02b50b0c6aaefa7d10297f07397117d168419f15dffb9077d5",
+    "actual_sha256": "ec8d5eca8c400022613e10c2f83595dc79847fb92125f41fd89d8f704100da0c",
     "target_record": {
-      "character": "c330",
-      "name": "皇冠",
-      "skin": "01",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c330/00/aim_hd_f510af5794be6721a1b28cd8b614e12a.bundle",
-      "sha256": "8204c26f9d066e02b50b0c6aaefa7d10297f07397117d168419f15dffb9077d5",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "8204c26f9d066e02b50b0c6aaefa7d10297f07397117d168419f15dffb9077d5",
-      "status": "文件与候选一致"
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
     },
     "physics_pairing_operation": "配套战斗物理",
     "physics_pairing_detail": "本轮已配套投放：aim、aim-shooting、cover",
-    "physics_pairing_backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
-    "replacement_active": true,
-    "rollback_recorded": false,
-    "runtime_feedback": null,
-    "runtime_evidence": null,
-    "next_step": null
+    "physics_pairing_backup": "work/backups/physics_pairing_all_20261112_213457_229108.json"
   },
   {
     "character": "c330",
@@ -5030,11 +4884,11 @@ window.data = [
     "column": "combat/cover_hd",
     "label": "攻击动画·掩体",
     "target_skin": "Naked King",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "内容已变化",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-    "runtime": "待实机确认",
+    "runtime": "已回退（大厅加载异常）",
     "replacement_method": "待关联构建报告",
     "classification": {
       "character": "c330",
@@ -5069,29 +4923,20 @@ window.data = [
     ],
     "type": "T2 大于默认 / S 共享",
     "expected_sha256": "f476b97fc14c319cb22e66ee74f615e971d162b92b635f7f0028756e0f3ec382",
-    "actual_sha256": "f476b97fc14c319cb22e66ee74f615e971d162b92b635f7f0028756e0f3ec382",
+    "actual_sha256": "6f754db705f335d2b25a122cd01df2c735d51244d87154bf1d6f8fa4320529b8",
     "target_record": {
-      "character": "c330",
-      "name": "皇冠",
-      "skin": "01",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c330/00/cover_hd_a69c5b2dcc629ffe4a38e2dc3c1d515e.bundle",
-      "sha256": "f476b97fc14c319cb22e66ee74f615e971d162b92b635f7f0028756e0f3ec382",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "f476b97fc14c319cb22e66ee74f615e971d162b92b635f7f0028756e0f3ec382",
-      "status": "文件与候选一致"
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
     },
     "physics_pairing_operation": "配套战斗物理",
     "physics_pairing_detail": "本轮已配套投放：aim、aim-shooting、cover",
     "physics_pairing_backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
-    "runtime_feedback": null,
+    "runtime_feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线",
     "runtime_evidence": null,
-    "next_step": null,
-    "replacement_active": true,
-    "rollback_recorded": false
+    "next_step": null
   },
   {
     "character": "c330",
@@ -5263,8 +5108,8 @@ window.data = [
       }
     ],
     "type": "T2 大于默认",
-    "expected_sha256": "9cf367c703be44b2baf79abc6788c836bbcbee8cc128e9a7374b3dadb9d21952",
-    "actual_sha256": "9cf367c703be44b2baf79abc6788c836bbcbee8cc128e9a7374b3dadb9d21952",
+    "expected_sha256": "86c706004c026b7a1dbf065fcdc5239c7a7cf3e6c45e9033b7ecd5cce1f5e9ff",
+    "actual_sha256": "86c706004c026b7a1dbf065fcdc5239c7a7cf3e6c45e9033b7ecd5cce1f5e9ff",
     "target_record": {
       "operation": "已回退到更新后的官方基线（大厅加载异常）",
       "sha256": "9cf367c703be44b2baf79abc6788c836bbcbee8cc128e9a7374b3dadb9d21952",
@@ -5361,8 +5206,8 @@ window.data = [
       }
     ],
     "type": "T2 大于默认",
-    "expected_sha256": "5b8f738fe4fdb2fd20fdf03484be2fce7f086c77db421f2f8312af138befa19a",
-    "actual_sha256": "5b8f738fe4fdb2fd20fdf03484be2fce7f086c77db421f2f8312af138befa19a",
+    "expected_sha256": "a1661715a503da57cb1fc5e0b3dcb446e31d93fcb60d450faa0eb0370661e871",
+    "actual_sha256": "a1661715a503da57cb1fc5e0b3dcb446e31d93fcb60d450faa0eb0370661e871",
     "target_record": {
       "operation": "已回退到更新后的官方基线（大厅加载异常）",
       "sha256": "85b1b3b570a6906eb09670fe611dca1db6f63066c3e9b4cd108adb40d4fd55df",
@@ -5490,9 +5335,9 @@ window.data = [
       {
         "项目": "立绘素材",
         "Type": "立绘单项",
-        "默认字节": 5208272,
-        "付费字节": 5628448,
-        "私有压缩槽容量": 1720799
+        "默认字节": 5208320,
+        "付费字节": 5628496,
+        "私有压缩槽容量": 1720819
       },
       {
         "项目": "立绘预制体",
@@ -5524,7 +5369,7 @@ window.data = [
     "column": "standing",
     "label": "立绘",
     "target_skin": "Tea Service",
-    "standing_state": "partial",
+    "standing_state": "pending",
     "components": [
       {
         "character": "c354",
@@ -5532,8 +5377,8 @@ window.data = [
         "column": "standing/hd",
         "label": "立绘素材",
         "target_skin": "Tea Service",
-        "operation": "已写入并读回校验",
-        "current_file": "文件与候选一致",
+        "operation": "已回退到更新后的官方基线（大厅加载异常）",
+        "current_file": "内容已变化",
         "content_check": "待检查",
         "method_validation": "按分类建立代表样本证据，不沿用作废结论",
         "runtime": "待实机确认",
@@ -5559,7 +5404,7 @@ window.data = [
           "reference_and_skeleton_check": "待核对引用/骨骼/动画",
           "structure_evidence": "缓存对象计数仅作线索，需核对来源版本"
         },
-        "replacement_recorded": true,
+        "replacement_recorded": false,
         "evidence": [
           {
             "source": "work\\research\\fill_available\\report.json",
@@ -5580,26 +5425,16 @@ window.data = [
         ],
         "type": "T2 大于默认 / S 共享",
         "expected_sha256": "bfb3752cdf5151eaf275ea4838a725b05dc747beef747f224d3ad98288bcc718",
-        "actual_sha256": "bfb3752cdf5151eaf275ea4838a725b05dc747beef747f224d3ad98288bcc718",
+        "actual_sha256": "4a46b95474367c11e593d8483a887704897c3a9962a6a3caaecf766efdd7e671",
         "target_record": {
-          "character": "c354",
-          "name": "马斯特：浪漫女仆",
-          "skin": "01",
-          "role": "standing_hd",
-          "group": "dp",
-          "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c354/00_hd_c6fdf1746bfbaa8bb26a696da229b148.bundle",
-          "sha256": "bfb3752cdf5151eaf275ea4838a725b05dc747beef747f224d3ad98288bcc718",
-          "source": "work/research/external_roles/c354/standing_hd/sda_fix/applied.json",
-          "runtime_status": "待实机确认",
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "2ddc14b417635b059705a9b75ec472877969b499e3f7b966c2f7e37cddf70095",
           "runtime_verified": false,
-          "actual_sha256": "bfb3752cdf5151eaf275ea4838a725b05dc747beef747f224d3ad98288bcc718",
-          "status": "文件与候选一致"
+          "source": "work/research/fill_available/report.json + report_extra.json",
+          "rollback_recorded": true
         },
-        "replacement_active": true,
-        "rollback_recorded": false,
-        "runtime_feedback": null,
-        "runtime_evidence": null,
-        "next_step": null
+        "replacement_active": false,
+        "rollback_recorded": true
       },
       {
         "character": "c354",
@@ -5682,15 +5517,16 @@ window.data = [
       }
     ],
     "complete_pairing": false,
-    "replacement_recorded": true,
-    "historical_operation_recorded": true,
-    "operation": "已处理 1/2 项，立绘尚未全部配套",
-    "current_file": "立绘素材：文件与候选一致；立绘预制体：未覆盖当前检查",
-    "runtime": "待配套",
+    "replacement_recorded": false,
+    "historical_operation_recorded": false,
+    "operation": "尚无完整立绘配套记录",
+    "current_file": "立绘素材：内容已变化；立绘预制体：未覆盖当前检查",
+    "runtime": "待实机确认",
     "runtime_feedback": "立绘预制体：立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线",
     "content_check": "素材、预制体和相互引用一起核对；两个包不一定都要改，但复用必须有兼容证据",
     "next_step": "按一项立绘任务处理素材与预制体，配套完成后统一验收",
     "pending_components": [
+      "立绘素材",
       "立绘预制体"
     ],
     "component_classifications": [
@@ -5816,8 +5652,8 @@ window.data = [
     "related_resources": [
       {
         "项目": "立绘",
-        "操作": "已处理 1/2 项，立绘尚未全部配套",
-        "当前检查": "立绘素材：文件与候选一致；立绘预制体：未覆盖当前检查"
+        "操作": "尚无完整立绘配套记录",
+        "当前检查": "立绘素材：内容已变化；立绘预制体：未覆盖当前检查"
       }
     ]
   },
@@ -5827,11 +5663,11 @@ window.data = [
     "column": "combat/aim_hd",
     "label": "攻击动画·瞄准",
     "target_skin": "Tea Service",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "内容已变化",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-    "runtime": "待实机确认",
+    "runtime": "已回退（大厅加载异常）",
     "replacement_method": "待关联构建报告",
     "classification": {
       "character": "c354",
@@ -5890,29 +5726,20 @@ window.data = [
     },
     "type": "T1 小于默认",
     "expected_sha256": "ad57db869410494c3a1a5ea788e76f2981c82fe8fa9c49712d7e34214f0f227f",
-    "actual_sha256": "ad57db869410494c3a1a5ea788e76f2981c82fe8fa9c49712d7e34214f0f227f",
+    "actual_sha256": "8f09a4648e49e8a178203ec6a30b30133284421827bc467bffdd1b2bd52d6854",
     "target_record": {
-      "character": "c354",
-      "name": "马斯特：浪漫女仆",
-      "skin": "01",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c354/00/aim_hd_b65b04188185672108e077be33d1940d.bundle",
-      "sha256": "ad57db869410494c3a1a5ea788e76f2981c82fe8fa9c49712d7e34214f0f227f",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "ad57db869410494c3a1a5ea788e76f2981c82fe8fa9c49712d7e34214f0f227f",
-      "status": "文件与候选一致"
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
     },
     "physics_pairing_operation": "配套战斗物理",
     "physics_pairing_detail": "本轮已配套投放：aim、aim-shooting、cover",
     "physics_pairing_backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
-    "runtime_feedback": null,
+    "runtime_feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线",
     "runtime_evidence": null,
-    "next_step": null,
-    "replacement_active": true,
-    "rollback_recorded": false
+    "next_step": null
   },
   {
     "character": "c354",
@@ -5920,11 +5747,11 @@ window.data = [
     "column": "combat/cover_hd",
     "label": "攻击动画·掩体",
     "target_skin": "Tea Service",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "内容已变化",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-    "runtime": "待实机确认",
+    "runtime": "已回退（大厅加载异常）",
     "replacement_method": "待关联构建报告",
     "classification": {
       "character": "c354",
@@ -5983,29 +5810,20 @@ window.data = [
     },
     "type": "T1 小于默认",
     "expected_sha256": "a5c100939afa78476fbd465ce703c58743c07fa43cadd4b1ec1275e4bf9fe035",
-    "actual_sha256": "a5c100939afa78476fbd465ce703c58743c07fa43cadd4b1ec1275e4bf9fe035",
+    "actual_sha256": "e04430062e3c80c11bd42ee21e05ba084a1b2a9e2495fc88f58830a52376c43b",
     "target_record": {
-      "character": "c354",
-      "name": "马斯特：浪漫女仆",
-      "skin": "01",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c354/00/cover_hd_d7e74b6495dbfdf75d236c6e5bdaddb8.bundle",
-      "sha256": "a5c100939afa78476fbd465ce703c58743c07fa43cadd4b1ec1275e4bf9fe035",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "a5c100939afa78476fbd465ce703c58743c07fa43cadd4b1ec1275e4bf9fe035",
-      "status": "文件与候选一致"
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
     },
     "physics_pairing_operation": "配套战斗物理",
     "physics_pairing_detail": "本轮已配套投放：aim、aim-shooting、cover",
     "physics_pairing_backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
-    "runtime_feedback": null,
+    "runtime_feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线",
     "runtime_evidence": null,
-    "next_step": null,
-    "replacement_active": true,
-    "rollback_recorded": false
+    "next_step": null
   },
   {
     "character": "c354",
@@ -6184,8 +6002,8 @@ window.data = [
       }
     ],
     "type": "T2 大于默认",
-    "expected_sha256": "d6dcc1c10a3cbd7dd4a6a450dddb475b24b0e3a0f577456a68e60e786e9c4b28",
-    "actual_sha256": "d6dcc1c10a3cbd7dd4a6a450dddb475b24b0e3a0f577456a68e60e786e9c4b28",
+    "expected_sha256": "b02f2345894731d6ff18e50d3f7e5841e2758d123a5dc4b1fe08417a718747d7",
+    "actual_sha256": "b02f2345894731d6ff18e50d3f7e5841e2758d123a5dc4b1fe08417a718747d7",
     "target_record": {
       "operation": "已回退到更新后的官方基线（大厅加载异常）",
       "sha256": "d6dcc1c10a3cbd7dd4a6a450dddb475b24b0e3a0f577456a68e60e786e9c4b28",
@@ -6273,8 +6091,8 @@ window.data = [
       }
     ],
     "type": "T1 小于默认",
-    "expected_sha256": "b7e6d8121360db23635d18f1b596e9ce90138c4bc923ac07e2e7b2c8e1c1c52b",
-    "actual_sha256": "b7e6d8121360db23635d18f1b596e9ce90138c4bc923ac07e2e7b2c8e1c1c52b",
+    "expected_sha256": "9e25869f3b8637fb407b9cdd5e5e7d5beee9910323fe73d1979f9f5a79b634c0",
+    "actual_sha256": "9e25869f3b8637fb407b9cdd5e5e7d5beee9910323fe73d1979f9f5a79b634c0",
     "target_record": {
       "operation": "已回退到更新后的官方基线（大厅加载异常）",
       "sha256": "b7e6d8121360db23635d18f1b596e9ce90138c4bc923ac07e2e7b2c8e1c1c52b",
@@ -6436,7 +6254,7 @@ window.data = [
     "column": "standing",
     "label": "立绘",
     "target_skin": "Glass Princess",
-    "standing_state": "partial",
+    "standing_state": "pending",
     "components": [
       {
         "character": "c511",
@@ -6444,8 +6262,8 @@ window.data = [
         "column": "standing/hd",
         "label": "立绘素材",
         "target_skin": "Glass Princess",
-        "operation": "已写入并读回校验",
-        "current_file": "文件与候选一致",
+        "operation": "已回退到更新后的官方基线（大厅加载异常）",
+        "current_file": "内容已变化",
         "content_check": "待检查",
         "method_validation": "按分类建立代表样本证据，不沿用作废结论",
         "runtime": "待实机确认",
@@ -6470,29 +6288,19 @@ window.data = [
           "reference_and_skeleton_check": "待核对引用/骨骼/动画",
           "structure_evidence": "缓存对象计数仅作线索，需核对来源版本"
         },
-        "replacement_recorded": true,
+        "replacement_recorded": false,
         "type": "T1 小于默认 / S 共享",
         "expected_sha256": "8918814443fbbe33752990d46b26109519e942ae2adab4a82ae24d4af5798999",
-        "actual_sha256": "8918814443fbbe33752990d46b26109519e942ae2adab4a82ae24d4af5798999",
+        "actual_sha256": "9b3368467215f3ac9d95e3352ad43346cc6af5e1796017b148c09155400a2c08",
         "target_record": {
-          "character": "c511",
-          "name": "灰姑娘",
-          "skin": "01",
-          "role": "standing_hd",
-          "group": "dp",
-          "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c511/00_hd_431741c2cc88d5abb3fc6bec05a302ca.bundle",
-          "sha256": "8918814443fbbe33752990d46b26109519e942ae2adab4a82ae24d4af5798999",
-          "source": "work/research/external_roles/c511/standing_hd/sda_fix/applied.json",
-          "runtime_status": "待实机确认",
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "a9963cead3b35cfec68aeaab6ace18be509c0ee21e64ec5c3ebd16dd04941325",
           "runtime_verified": false,
-          "actual_sha256": "8918814443fbbe33752990d46b26109519e942ae2adab4a82ae24d4af5798999",
-          "status": "文件与候选一致"
+          "source": "work/research/fill_available/report.json + report_extra.json",
+          "rollback_recorded": true
         },
-        "replacement_active": true,
-        "rollback_recorded": false,
-        "runtime_feedback": null,
-        "runtime_evidence": null,
-        "next_step": null
+        "replacement_active": false,
+        "rollback_recorded": true
       },
       {
         "character": "c511",
@@ -6576,15 +6384,16 @@ window.data = [
       }
     ],
     "complete_pairing": false,
-    "replacement_recorded": true,
-    "historical_operation_recorded": true,
-    "operation": "已处理 1/2 项，立绘尚未全部配套",
-    "current_file": "立绘素材：文件与候选一致；立绘预制体：随高清立绘",
-    "runtime": "待配套",
+    "replacement_recorded": false,
+    "historical_operation_recorded": false,
+    "operation": "尚无完整立绘配套记录",
+    "current_file": "立绘素材：内容已变化；立绘预制体：随高清立绘",
+    "runtime": "待实机确认",
     "runtime_feedback": "立绘预制体：立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线",
     "content_check": "素材、预制体和相互引用一起核对；两个包不一定都要改，但复用必须有兼容证据",
     "next_step": "按一项立绘任务处理素材与预制体，配套完成后统一验收",
     "pending_components": [
+      "立绘素材",
       "立绘预制体"
     ],
     "component_classifications": [
@@ -6693,8 +6502,8 @@ window.data = [
     "related_resources": [
       {
         "项目": "立绘",
-        "操作": "已处理 1/2 项，立绘尚未全部配套",
-        "当前检查": "立绘素材：文件与候选一致；立绘预制体：随高清立绘"
+        "操作": "尚无完整立绘配套记录",
+        "当前检查": "立绘素材：内容已变化；立绘预制体：随高清立绘"
       }
     ]
   },
@@ -6704,11 +6513,11 @@ window.data = [
     "column": "combat/aim_hd",
     "label": "攻击动画·瞄准",
     "target_skin": "Glass Princess",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "内容已变化",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-    "runtime": "待实机确认",
+    "runtime": "已回退（大厅加载异常）",
     "replacement_method": "待关联构建报告",
     "classification": {
       "character": "c511",
@@ -6767,29 +6576,20 @@ window.data = [
     },
     "type": "T2 大于默认",
     "expected_sha256": "e94244c5ed97f53ec488674002af7948abaca008c0305e0cc129579d92eaa9cb",
-    "actual_sha256": "e94244c5ed97f53ec488674002af7948abaca008c0305e0cc129579d92eaa9cb",
+    "actual_sha256": "96554a40752326304be13691b8190383665dd65fa88dcb954665b2d4156b7427",
     "target_record": {
-      "character": "c511",
-      "name": "灰姑娘",
-      "skin": "01",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c511/00/aim_hd_8a665b6e82352329fea2c0a3842f6974.bundle",
-      "sha256": "e94244c5ed97f53ec488674002af7948abaca008c0305e0cc129579d92eaa9cb",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "e94244c5ed97f53ec488674002af7948abaca008c0305e0cc129579d92eaa9cb",
-      "status": "文件与候选一致"
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
     },
     "physics_pairing_operation": "配套战斗物理",
     "physics_pairing_detail": "本轮已配套投放：aim、aim-shooting(合并)、cover(合并)",
     "physics_pairing_backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
-    "runtime_feedback": null,
+    "runtime_feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线",
     "runtime_evidence": null,
-    "next_step": null,
-    "replacement_active": true,
-    "rollback_recorded": false
+    "next_step": null
   },
   {
     "character": "c511",
@@ -6797,11 +6597,11 @@ window.data = [
     "column": "combat/cover_hd",
     "label": "攻击动画·掩体",
     "target_skin": "Glass Princess",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "内容已变化",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-    "runtime": "待实机确认",
+    "runtime": "已回退（大厅加载异常）",
     "replacement_method": "待关联构建报告",
     "classification": {
       "character": "c511",
@@ -6862,29 +6662,20 @@ window.data = [
     },
     "type": "T2 大于默认 / S 共享",
     "expected_sha256": "082f66cea12d1332a836d429ddaf53a855e5d3c91c2c18d7b813b41116ea3805",
-    "actual_sha256": "082f66cea12d1332a836d429ddaf53a855e5d3c91c2c18d7b813b41116ea3805",
+    "actual_sha256": "347ed6fc0210afdd3ff86effcb08cea27e7247d74de76570ce8b48607f5640e5",
     "target_record": {
-      "character": "c511",
-      "name": "灰姑娘",
-      "skin": "01",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c511/00/cover_hd_c44d30ad7bd2b54b0edb31317047e84a.bundle",
-      "sha256": "082f66cea12d1332a836d429ddaf53a855e5d3c91c2c18d7b813b41116ea3805",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "082f66cea12d1332a836d429ddaf53a855e5d3c91c2c18d7b813b41116ea3805",
-      "status": "文件与候选一致"
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
     },
     "physics_pairing_operation": "配套战斗物理",
     "physics_pairing_detail": "本轮已配套投放：aim、aim-shooting(合并)、cover(合并)",
     "physics_pairing_backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
-    "runtime_feedback": null,
+    "runtime_feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线",
     "runtime_evidence": null,
-    "next_step": null,
-    "replacement_active": true,
-    "rollback_recorded": false
+    "next_step": null
   },
   {
     "character": "c511",
@@ -6893,7 +6684,7 @@ window.data = [
     "label": "大招动画",
     "target_skin": "Glass Princess",
     "operation": "修复父子层级后按原固定槽重新安装，整包读回一致",
-    "current_file": "文件与候选一致",
+    "current_file": "内容已变化",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
     "runtime": "实机确认通过",
@@ -6902,7 +6693,7 @@ window.data = [
     "replacement_recorded": true,
     "next_step": null,
     "expected_sha256": "23e35e65fceb8bac6c1eebb7bc9e6449432fea47d9a2bb1a538ba7b4d4f75aba",
-    "actual_sha256": "23e35e65fceb8bac6c1eebb7bc9e6449432fea47d9a2bb1a538ba7b4d4f75aba",
+    "actual_sha256": "af9e37e27d54784d27b98895d4667f833caed9306c6295e4b6a91a586fb520e3",
     "target_record": {
       "operation": "修复父子层级后按原固定槽重新安装，整包读回一致",
       "sha256": "23e35e65fceb8bac6c1eebb7bc9e6449432fea47d9a2bb1a538ba7b4d4f75aba",
@@ -7087,8 +6878,8 @@ window.data = [
       }
     ],
     "type": "T2 大于默认",
-    "expected_sha256": "6884288a0fdda56190d4a98ca6de0418f47e4ce8e1cbb9145917e7d1dabc249c",
-    "actual_sha256": "6884288a0fdda56190d4a98ca6de0418f47e4ce8e1cbb9145917e7d1dabc249c",
+    "expected_sha256": "7e73d0d8026f2c8f16714bd5582e2c9b1b66443e321969e397d5522db201d2b0",
+    "actual_sha256": "7e73d0d8026f2c8f16714bd5582e2c9b1b66443e321969e397d5522db201d2b0",
     "target_record": {
       "operation": "已回退到更新后的官方基线（大厅加载异常）",
       "sha256": "6884288a0fdda56190d4a98ca6de0418f47e4ce8e1cbb9145917e7d1dabc249c",
@@ -7176,8 +6967,8 @@ window.data = [
       }
     ],
     "type": "T2 大于默认",
-    "expected_sha256": "96d3b07e6168db359fdf64b2032862aed0241bf634710a01641c91e0c69dc170",
-    "actual_sha256": "96d3b07e6168db359fdf64b2032862aed0241bf634710a01641c91e0c69dc170",
+    "expected_sha256": "bc56da8d6f164cbecedb92e4ed975c0bb58ad5de9eb86688bb0f1009b45b06b8",
+    "actual_sha256": "bc56da8d6f164cbecedb92e4ed975c0bb58ad5de9eb86688bb0f1009b45b06b8",
     "target_record": {
       "operation": "已回退到更新后的官方基线（大厅加载异常）",
       "sha256": "a1d5b5e0210aea49d078acf6598cab2ed0388c4ae4097f141dd26630e81b5f7c",
@@ -7339,7 +7130,7 @@ window.data = [
     "column": "standing",
     "label": "立绘",
     "target_skin": "Abyss Flower（目标）／Shell Princess（当前候选）",
-    "standing_state": "partial",
+    "standing_state": "pending",
     "components": [
       {
         "character": "c513",
@@ -7347,8 +7138,8 @@ window.data = [
         "column": "standing/hd",
         "label": "立绘素材",
         "target_skin": "Abyss Flower（目标）／Shell Princess（当前候选）",
-        "operation": "已写入并读回校验",
-        "current_file": "文件与候选一致",
+        "operation": "已回退到更新后的官方基线（大厅加载异常）",
+        "current_file": "内容已变化",
         "content_check": "待检查",
         "method_validation": "按分类建立代表样本证据，不沿用作废结论",
         "runtime": "待实机确认",
@@ -7373,7 +7164,7 @@ window.data = [
           "reference_and_skeleton_check": "待核对引用/骨骼/动画",
           "structure_evidence": "缓存对象计数仅作线索，需核对来源版本"
         },
-        "replacement_recorded": true,
+        "replacement_recorded": false,
         "evidence": [
           {
             "source": "work\\research\\fill_available\\report.json",
@@ -7403,26 +7194,16 @@ window.data = [
         ],
         "type": "T2 大于默认 / S 共享",
         "expected_sha256": "032bb505e9bd31f2d484554f33f99a086d799b95b16b2432b9f05282d6de02d0",
-        "actual_sha256": "032bb505e9bd31f2d484554f33f99a086d799b95b16b2432b9f05282d6de02d0",
+        "actual_sha256": "e5380a6a78b95bdf011dd7f9b273d34f404f5b8b1d177ca459678e23e1c5a30e",
         "target_record": {
-          "character": "c513",
-          "name": "小美人鱼",
-          "skin": "03",
-          "role": "standing_hd",
-          "group": "dp",
-          "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c513/00_hd_8eb12d0f5fddcd84174c190dcbe2d7f8.bundle",
-          "sha256": "032bb505e9bd31f2d484554f33f99a086d799b95b16b2432b9f05282d6de02d0",
-          "source": "work/research/external_roles/c513/standing_hd/sda_fix/applied.json",
-          "runtime_status": "待实机确认",
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "2c85c51b5962925d37e8898477b9bf3648a1c7d329488793ae63348c070c8f4c",
           "runtime_verified": false,
-          "actual_sha256": "032bb505e9bd31f2d484554f33f99a086d799b95b16b2432b9f05282d6de02d0",
-          "status": "文件与候选一致"
+          "source": "work/research/fill_available/report.json + report_extra.json",
+          "rollback_recorded": true
         },
-        "replacement_active": true,
-        "rollback_recorded": false,
-        "runtime_feedback": null,
-        "runtime_evidence": null,
-        "next_step": null
+        "replacement_active": false,
+        "rollback_recorded": true
       },
       {
         "character": "c513",
@@ -7476,15 +7257,16 @@ window.data = [
       }
     ],
     "complete_pairing": false,
-    "replacement_recorded": true,
-    "historical_operation_recorded": true,
-    "operation": "已处理 1/2 项，立绘尚未全部配套",
-    "current_file": "立绘素材：文件与候选一致；立绘预制体：未覆盖当前检查",
-    "runtime": "待配套",
+    "replacement_recorded": false,
+    "historical_operation_recorded": false,
+    "operation": "尚无完整立绘配套记录",
+    "current_file": "立绘素材：内容已变化；立绘预制体：未覆盖当前检查",
+    "runtime": "待实机确认",
     "runtime_feedback": "立绘预制体：容量差49倍，未尝试写入",
     "content_check": "素材、预制体和相互引用一起核对；两个包不一定都要改，但复用必须有兼容证据",
     "next_step": "按一项立绘任务处理素材与预制体，配套完成后统一验收",
     "pending_components": [
+      "立绘素材",
       "立绘预制体"
     ],
     "component_classifications": [
@@ -7590,9 +7372,7 @@ window.data = [
     "replacement_recorded": false,
     "action_inventory": {
       "默认独立动作包": [],
-      "目标独立动作包": [
-        "spinestandingprefabgroup(hd)_assets_spine/standing/c513/03_action_fcb38bf890800ae7f54ed0e4f0d0b3be.bundle"
-      ],
+      "目标独立动作包": [],
       "目标独立演出包": [
         "spinestandingprefabgroup(hd)_assets_spine/standing/c513/03_decadent_9abf8169ce670e90b1a7963e2a73f48b.bundle"
       ]
@@ -7608,11 +7388,11 @@ window.data = [
     "column": "combat/aim_hd",
     "label": "攻击动画·瞄准",
     "target_skin": "Abyss Flower（目标）／Shell Princess（当前候选）",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "内容已变化",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-    "runtime": "待实机确认",
+    "runtime": "已回退（大厅加载异常）",
     "replacement_method": "待关联构建报告",
     "classification": {
       "character": "c513",
@@ -7669,29 +7449,20 @@ window.data = [
     ],
     "type": "T2 大于默认",
     "expected_sha256": "4777d5b05413eef9cef8cf7d3594e954d1394e2538d636479d5d8065f338ba29",
-    "actual_sha256": "4777d5b05413eef9cef8cf7d3594e954d1394e2538d636479d5d8065f338ba29",
+    "actual_sha256": "12aaa8663764269399c3cff224ed16d354b43531eb87928eda2df5ce16642552",
     "target_record": {
-      "character": "c513",
-      "name": "小美人鱼",
-      "skin": "03",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c513/00/aim_hd_d54a7fd95fb2a7e8397ce63f50ed8186.bundle",
-      "sha256": "4777d5b05413eef9cef8cf7d3594e954d1394e2538d636479d5d8065f338ba29",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "4777d5b05413eef9cef8cf7d3594e954d1394e2538d636479d5d8065f338ba29",
-      "status": "文件与候选一致"
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
     },
     "physics_pairing_operation": "配套战斗物理",
     "physics_pairing_detail": "本轮已配套投放：aim、cover；未覆盖 aim-shooting: 目标配置最长排版仍超出默认长度，不能等长替换",
     "physics_pairing_backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
-    "runtime_feedback": null,
+    "runtime_feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线",
     "runtime_evidence": null,
-    "next_step": null,
-    "replacement_active": true,
-    "rollback_recorded": false
+    "next_step": null
   },
   {
     "character": "c513",
@@ -7699,8 +7470,8 @@ window.data = [
     "column": "combat/cover_hd",
     "label": "攻击动画·掩体",
     "target_skin": "Abyss Flower（目标）／Shell Princess（当前候选）",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "无法核验",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
     "runtime": "待实机确认",
@@ -7710,9 +7481,9 @@ window.data = [
       "role": "combat/cover_hd",
       "category": "3：共享分片，保留共享内容后重建独立槽位",
       "size_relation": "较小",
-      "default_bundle_bytes": 4688608,
-      "paid_bundle_bytes": 4646480,
-      "private_unique_capacity_bytes": 2047988,
+      "default_bundle_bytes": 4688720,
+      "paid_bundle_bytes": 4646592,
+      "private_unique_capacity_bytes": 2071356,
       "shared_unique_chunks": 6,
       "missing_positions": 0,
       "added_object_types": {},
@@ -7758,29 +7529,17 @@ window.data = [
     ],
     "type": "T1 小于默认 / S 共享",
     "expected_sha256": "0f0b21486e6d78c390534ad808dc5c463a47a3a83f5df546088a4d1861cc2a1f",
-    "actual_sha256": "0f0b21486e6d78c390534ad808dc5c463a47a3a83f5df546088a4d1861cc2a1f",
+    "actual_sha256": null,
     "target_record": {
-      "character": "c513",
-      "name": "小美人鱼",
-      "skin": "03",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c513/00/cover_hd_20eafbb1a8362243fffa8ced0a09f4cb.bundle",
-      "sha256": "0f0b21486e6d78c390534ad808dc5c463a47a3a83f5df546088a4d1861cc2a1f",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "0f0b21486e6d78c390534ad808dc5c463a47a3a83f5df546088a4d1861cc2a1f",
-      "status": "文件与候选一致"
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
     },
     "physics_pairing_operation": "配套战斗物理",
     "physics_pairing_detail": "本轮已配套投放：aim、cover；未覆盖 aim-shooting: 目标配置最长排版仍超出默认长度，不能等长替换",
-    "physics_pairing_backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
-    "replacement_active": true,
-    "rollback_recorded": false,
-    "runtime_feedback": null,
-    "runtime_evidence": null,
-    "next_step": null
+    "physics_pairing_backup": "work/backups/physics_pairing_all_20261112_213457_229108.json"
   },
   {
     "character": "c513",
@@ -7968,8 +7727,8 @@ window.data = [
       }
     ],
     "type": "T1 小于默认",
-    "expected_sha256": "7b55bb7cb8b230b42cfa7c11797bafb3db338799223dac07e01ff7d14384abdf",
-    "actual_sha256": "7b55bb7cb8b230b42cfa7c11797bafb3db338799223dac07e01ff7d14384abdf",
+    "expected_sha256": "ccb69f4c96836d720b76f3e1884ebf40fcc169393ee49d710c09b876718e95f8",
+    "actual_sha256": "ccb69f4c96836d720b76f3e1884ebf40fcc169393ee49d710c09b876718e95f8",
     "target_record": {
       "operation": "已回退到更新后的官方基线（大厅加载异常）",
       "sha256": "7b55bb7cb8b230b42cfa7c11797bafb3db338799223dac07e01ff7d14384abdf",
@@ -8066,8 +7825,8 @@ window.data = [
       }
     ],
     "type": "T2 大于默认",
-    "expected_sha256": "720170c1f4d64ee4ff6ba56798dfc78fa737f997e403144d4cb7ee96933b6921",
-    "actual_sha256": "720170c1f4d64ee4ff6ba56798dfc78fa737f997e403144d4cb7ee96933b6921",
+    "expected_sha256": "e86b488382c8cc19900c198919e8ddd5cc59adb4b5610ebaf11bf4be0dbc98c3",
+    "actual_sha256": "e86b488382c8cc19900c198919e8ddd5cc59adb4b5610ebaf11bf4be0dbc98c3",
     "target_record": {
       "operation": "已回退到更新后的官方基线（大厅加载异常）",
       "sha256": "b120e0a7ca0fde05f9d27af66e741dcaf43d2bb0abd47c2bf35a0082ad129eff",
@@ -8166,9 +7925,9 @@ window.data = [
       {
         "项目": "攻击动画·掩体",
         "Type": "T1 小于默认 / S 共享",
-        "默认字节": 4688608,
-        "付费字节": 4646480,
-        "私有压缩槽容量": 2047988
+        "默认字节": 4688720,
+        "付费字节": 4646592,
+        "私有压缩槽容量": 2071356
       },
       {
         "项目": "SD小人模型",
@@ -8243,11 +8002,11 @@ window.data = [
         "column": "standing/hd",
         "label": "立绘素材",
         "target_skin": "无为",
-        "operation": "已写入并读回校验",
-        "current_file": "文件与候选一致",
+        "operation": "有投放记录",
+        "current_file": "内容已变化",
         "content_check": "待检查",
         "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-        "runtime": "实机确认通过",
+        "runtime": "待实机确认",
         "replacement_method": "待关联构建报告",
         "classification": {
           "character": "c223",
@@ -8298,26 +8057,7 @@ window.data = [
         ],
         "type": "T2 大于默认 / S 共享",
         "expected_sha256": "12d73fc8459ffbb8f04da3468f9eccb0d740336012f1fc006eb062a2f5fb9ccd",
-        "actual_sha256": "12d73fc8459ffbb8f04da3468f9eccb0d740336012f1fc006eb062a2f5fb9ccd",
-        "replacement_active": true,
-        "rollback_recorded": false,
-        "runtime_feedback": "用户确认新版联合立绘与动作观感正常、触摸反应无卡死",
-        "runtime_evidence": null,
-        "next_step": null,
-        "target_record": {
-          "character": "c223",
-          "name": "娜由塔",
-          "skin": "01",
-          "role": "standing_hd",
-          "group": "dp",
-          "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c223/00_hd_713490ddd2c786329dcdd9fc2b081298.bundle",
-          "sha256": "12d73fc8459ffbb8f04da3468f9eccb0d740336012f1fc006eb062a2f5fb9ccd",
-          "source": "work/post-update-standing-sources/c223/joint_layout/layout/applied.json",
-          "runtime_status": "待实机确认",
-          "runtime_verified": false,
-          "actual_sha256": "12d73fc8459ffbb8f04da3468f9eccb0d740336012f1fc006eb062a2f5fb9ccd",
-          "status": "文件与候选一致"
-        }
+        "actual_sha256": "7af362165b7adb54f665136ed89d3ce98e25b456b6ff1963aa1aa2c9bbb1d9c9"
       },
       {
         "character": "c223",
@@ -8403,9 +8143,9 @@ window.data = [
     "replacement_recorded": true,
     "historical_operation_recorded": true,
     "operation": "已处理 1/2 项，立绘尚未全部配套",
-    "current_file": "立绘素材：文件与候选一致；立绘预制体：未覆盖当前检查",
+    "current_file": "立绘素材：内容已变化；立绘预制体：未覆盖当前检查",
     "runtime": "待配套",
-    "runtime_feedback": "立绘素材：用户确认新版联合立绘与动作观感正常、触摸反应无卡死；立绘预制体：立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线",
+    "runtime_feedback": "立绘预制体：立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线",
     "content_check": "素材、预制体和相互引用一起核对；两个包不一定都要改，但复用必须有兼容证据",
     "next_step": "按一项立绘任务处理素材与预制体，配套完成后统一验收",
     "pending_components": [
@@ -8521,11 +8261,11 @@ window.data = [
     "column": "standing/action",
     "label": "立绘动作",
     "target_skin": "无为",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "有投放记录",
+    "current_file": "内容已变化",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-    "runtime": "实机确认通过",
+    "runtime": "待实机确认",
     "replacement_method": "待关联构建报告",
     "classification": {
       "character": "c223",
@@ -8576,26 +8316,7 @@ window.data = [
     ],
     "type": "T1 小于默认 / S 共享",
     "expected_sha256": "8ea5ae1cefeff2287c9da3ff29a42c10bee10db05a6e755332c95a2521ed7818",
-    "actual_sha256": "8ea5ae1cefeff2287c9da3ff29a42c10bee10db05a6e755332c95a2521ed7818",
-    "replacement_active": true,
-    "rollback_recorded": false,
-    "runtime_feedback": "用户确认新版联合立绘与动作观感正常、触摸反应无卡死",
-    "runtime_evidence": null,
-    "next_step": null,
-    "target_record": {
-      "character": "c223",
-      "name": "娜由塔",
-      "skin": "01",
-      "role": "standing_action",
-      "group": "dp",
-      "bundle_key": "spinestandingprefabgroup(hd)_assets_spine/standing/c223/00_action_1a15ae6da8f8718cfd557abe21082b2d.bundle",
-      "sha256": "8ea5ae1cefeff2287c9da3ff29a42c10bee10db05a6e755332c95a2521ed7818",
-      "source": "work/post-update-standing-sources/c223/joint_layout/layout/applied.json",
-      "runtime_status": "待实机确认",
-      "runtime_verified": false,
-      "actual_sha256": "8ea5ae1cefeff2287c9da3ff29a42c10bee10db05a6e755332c95a2521ed7818",
-      "status": "文件与候选一致"
-    },
+    "actual_sha256": "e1d222309b17f63c1bf6be4d0e7c88619d9bb6ea79a3a8a6f29677deadb43647",
     "action_inventory": {
       "默认独立动作包": [
         "spinestandingprefabgroup(hd)_assets_spine/standing/c223/00_action_1a15ae6da8f8718cfd557abe21082b2d.bundle"
@@ -8613,11 +8334,11 @@ window.data = [
     "column": "combat/aim_hd",
     "label": "攻击动画·瞄准",
     "target_skin": "无为",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "内容已变化",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-    "runtime": "待实机确认",
+    "runtime": "已回退（大厅加载异常）",
     "replacement_method": "待关联构建报告",
     "classification": {
       "character": "c223",
@@ -8670,29 +8391,20 @@ window.data = [
     ],
     "type": "T2 大于默认",
     "expected_sha256": "7e6931eb25d6d6b1e4cf3f8259c0970c919b3ebd7a026f56165e0905b3d0d598",
-    "actual_sha256": "7e6931eb25d6d6b1e4cf3f8259c0970c919b3ebd7a026f56165e0905b3d0d598",
+    "actual_sha256": "26b14387af2183ebe29a1f3e491d51db06ab71780209b52b5128a6ef4a4cf6d6",
     "target_record": {
-      "character": "c223",
-      "name": "娜由塔",
-      "skin": "01",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c223/00/aim_hd_b4f5e7392fc5167a8adf8551b93ee2af.bundle",
-      "sha256": "7e6931eb25d6d6b1e4cf3f8259c0970c919b3ebd7a026f56165e0905b3d0d598",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "7e6931eb25d6d6b1e4cf3f8259c0970c919b3ebd7a026f56165e0905b3d0d598",
-      "status": "文件与候选一致"
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
     },
     "physics_pairing_operation": "配套战斗物理",
     "physics_pairing_detail": "本轮已配套投放：aim(合并)、cover(合并)；未覆盖 aim-shooting: 分片压缩容量不足，保留默认配置",
     "physics_pairing_backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
-    "runtime_feedback": null,
+    "runtime_feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线",
     "runtime_evidence": null,
-    "next_step": null,
-    "replacement_active": true,
-    "rollback_recorded": false
+    "next_step": null
   },
   {
     "character": "c223",
@@ -8700,21 +8412,21 @@ window.data = [
     "column": "combat/cover_hd",
     "label": "攻击动画·掩体",
     "target_skin": "无为",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "无法核验",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-    "runtime": "待实机确认",
+    "runtime": "已回退（大厅加载异常）",
     "replacement_method": "待关联构建报告",
     "classification": {
       "character": "c223",
       "role": "combat/cover_hd",
       "category": "3：共享分片，保留共享内容后重建独立槽位",
       "size_relation": "较大",
-      "default_bundle_bytes": 4644976,
-      "paid_bundle_bytes": 4704448,
-      "private_unique_capacity_bytes": 2297284,
-      "shared_unique_chunks": 2,
+      "default_bundle_bytes": 4645088,
+      "paid_bundle_bytes": 4704560,
+      "private_unique_capacity_bytes": 2297367,
+      "shared_unique_chunks": 3,
       "missing_positions": 0,
       "added_object_types": {},
       "constraints": [
@@ -8759,29 +8471,20 @@ window.data = [
     ],
     "type": "T2 大于默认 / S 共享",
     "expected_sha256": "548f1d69c4c6716d7056899cac35ffc4fd856b278a94901023c62c0127c369f8",
-    "actual_sha256": "548f1d69c4c6716d7056899cac35ffc4fd856b278a94901023c62c0127c369f8",
+    "actual_sha256": null,
     "target_record": {
-      "character": "c223",
-      "name": "娜由塔",
-      "skin": "01",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c223/00/cover_hd_7d8944e0d592e68066b167a4117fec4c.bundle",
-      "sha256": "548f1d69c4c6716d7056899cac35ffc4fd856b278a94901023c62c0127c369f8",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "548f1d69c4c6716d7056899cac35ffc4fd856b278a94901023c62c0127c369f8",
-      "status": "文件与候选一致"
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
     },
     "physics_pairing_operation": "配套战斗物理",
     "physics_pairing_detail": "本轮已配套投放：aim(合并)、cover(合并)；未覆盖 aim-shooting: 分片压缩容量不足，保留默认配置",
     "physics_pairing_backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
-    "runtime_feedback": null,
+    "runtime_feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线",
     "runtime_evidence": null,
-    "next_step": null,
-    "replacement_active": true,
-    "rollback_recorded": false
+    "next_step": null
   },
   {
     "character": "c223",
@@ -9059,8 +8762,8 @@ window.data = [
       }
     ],
     "type": "T2 大于默认",
-    "expected_sha256": "3bebaf9176c280ae44e377a9d53b8b2e619854579b7e8169e1801a503a8e0292",
-    "actual_sha256": "3bebaf9176c280ae44e377a9d53b8b2e619854579b7e8169e1801a503a8e0292",
+    "expected_sha256": "7349df25a7f029c5ff448555dc9d829631163fb44baa6e4e9bdb957bf8a1997d",
+    "actual_sha256": "7349df25a7f029c5ff448555dc9d829631163fb44baa6e4e9bdb957bf8a1997d",
     "target_record": {
       "operation": "已回退到更新后的官方基线（大厅加载异常）",
       "sha256": "3bebaf9176c280ae44e377a9d53b8b2e619854579b7e8169e1801a503a8e0292",
@@ -9148,8 +8851,8 @@ window.data = [
       }
     ],
     "type": "T2 大于默认",
-    "expected_sha256": "c141aae2f3dea27e1660c1a590d504bc42b8a30fdb0b9bb0116cb4f3c0d71985",
-    "actual_sha256": "c141aae2f3dea27e1660c1a590d504bc42b8a30fdb0b9bb0116cb4f3c0d71985",
+    "expected_sha256": "414fbc8783fab62cbe9b4d8041588f7b8f5b353383732dd38a9268889464088d",
+    "actual_sha256": "414fbc8783fab62cbe9b4d8041588f7b8f5b353383732dd38a9268889464088d",
     "target_record": {
       "operation": "已回退到更新后的官方基线（大厅加载异常）",
       "sha256": "2e6c757f1aa90f64dee313d13e82e60568aae3a987593044079adb5dfea0ead8",
@@ -9249,9 +8952,9 @@ window.data = [
       {
         "项目": "攻击动画·掩体",
         "Type": "T2 大于默认 / S 共享",
-        "默认字节": 4644976,
-        "付费字节": 4704448,
-        "私有压缩槽容量": 2297284
+        "默认字节": 4645088,
+        "付费字节": 4704560,
+        "私有压缩槽容量": 2297367
       },
       {
         "项目": "SD小人模型",
@@ -9318,7 +9021,7 @@ window.data = [
     "column": "standing",
     "label": "立绘",
     "target_skin": "Fortune Express",
-    "standing_state": "partial",
+    "standing_state": "observed",
     "components": [
       {
         "character": "c270",
@@ -9326,11 +9029,11 @@ window.data = [
         "column": "standing/hd",
         "label": "立绘素材",
         "target_skin": "Fortune Express",
-        "operation": "已写入并读回校验",
-        "current_file": "文件与候选一致",
+        "operation": "已回退到更新后的官方基线（大厅加载异常）",
+        "current_file": "内容已变化",
         "content_check": "待检查",
         "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-        "runtime": "待实机确认",
+        "runtime": "实机失败（大厅卡住），已回退",
         "replacement_method": "待关联构建报告",
         "classification": {
           "character": "c270",
@@ -9356,27 +9059,24 @@ window.data = [
           "reference_and_skeleton_check": "待核对引用/骨骼/动画",
           "structure_evidence": "缓存对象计数仅作线索，需核对来源版本"
         },
-        "replacement_recorded": true,
+        "replacement_recorded": false,
+        "blocked_reason": "原包固定槽装不下付费双2048²贴图；当前显示正常由原生皮肤提供，避免覆盖",
         "type": "T2 大于默认 / S 共享 / O 新增对象（缓存线索）",
         "expected_sha256": "3e49a5a0e43cf53a295b6954cf079004716b05ea0d4a7519669bb12f38a9f765",
-        "actual_sha256": "3e49a5a0e43cf53a295b6954cf079004716b05ea0d4a7519669bb12f38a9f765",
+        "actual_sha256": "24d92fac802173df529fcc8151f9f8b33fcc3605c89ebd6374ad71862af8b21e",
         "target_record": {
-          "character": "c270",
-          "name": "白兔（Blanc）",
-          "skin": "03",
-          "role": "standing_hd",
-          "group": "dp",
-          "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c270/00_hd_65bd449fa97f434ac9c49d7d2b502b1f.bundle",
-          "sha256": "3e49a5a0e43cf53a295b6954cf079004716b05ea0d4a7519669bb12f38a9f765",
-          "source": "work/research/external_roles/c270/standing_hd/sda_fix/applied.json",
-          "runtime_status": "待实机确认",
+          "operation": "已回退到更新后的官方基线（大厅加载异常）",
+          "sha256": "506998657e782f55cfcd136a347925d14ca997a5da745163ccaca1097c84ffe4",
+          "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c270/00_hd_b2e22bbea54d0aa503d0dced703c71b8.bundle",
+          "backup": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\c270_standing_hd_ext_20261125_234115_023705.json",
           "runtime_verified": false,
-          "actual_sha256": "3e49a5a0e43cf53a295b6954cf079004716b05ea0d4a7519669bb12f38a9f765",
-          "status": "文件与候选一致"
+          "note": "贴图保持原 BC7 编码与分辨率，仅改存放位置",
+          "external_stream": "E:\\apps\\nikke-helper\\skin-swap\\work\\research\\external_roles\\c270\\standing_hd\\nikke_helper_c270_03_standing_hd_0fbf617ff9d84a1797a3.resS",
+          "rollback_recorded": true
         },
-        "replacement_active": true,
-        "rollback_recorded": false,
-        "runtime_feedback": null,
+        "replacement_active": false,
+        "rollback_recorded": true,
+        "runtime_feedback": "立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线",
         "runtime_evidence": null,
         "next_step": null
       },
@@ -9431,15 +9131,16 @@ window.data = [
       }
     ],
     "complete_pairing": false,
-    "replacement_recorded": true,
-    "historical_operation_recorded": true,
-    "operation": "已处理 1/2 项，立绘尚未全部配套",
-    "current_file": "立绘素材：文件与候选一致；立绘预制体：随高清立绘",
-    "runtime": "待配套",
+    "replacement_recorded": false,
+    "historical_operation_recorded": false,
+    "operation": "用户确认当前显示正常，素材与预制体的配套记录待核实",
+    "current_file": "立绘素材：内容已变化；立绘预制体：随高清立绘",
+    "runtime": "待实机确认",
     "runtime_feedback": "用户反馈：但是我看白兔是正确替换了啊，而且攻击什么的都是正常的",
     "content_check": "素材、预制体和相互引用一起核对；两个包不一定都要改，但复用必须有兼容证据",
     "next_step": "按一项立绘任务处理素材与预制体，配套完成后统一验收",
     "pending_components": [
+      "立绘素材",
       "立绘预制体"
     ],
     "component_classifications": [
@@ -9522,8 +9223,8 @@ window.data = [
     "related_resources": [
       {
         "项目": "立绘",
-        "操作": "已处理 1/2 项，立绘尚未全部配套",
-        "当前检查": "立绘素材：文件与候选一致；立绘预制体：随高清立绘"
+        "操作": "用户确认当前显示正常，素材与预制体的配套记录待核实",
+        "当前检查": "立绘素材：内容已变化；立绘预制体：随高清立绘"
       }
     ]
   },
@@ -9533,11 +9234,11 @@ window.data = [
     "column": "combat/aim_hd",
     "label": "攻击动画·瞄准",
     "target_skin": "Fortune Express",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "内容已变化",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-    "runtime": "待实机确认",
+    "runtime": "已回退（大厅加载异常）",
     "replacement_method": "待关联构建报告",
     "classification": {
       "character": "c270",
@@ -9586,29 +9287,20 @@ window.data = [
     "historical_record": "written",
     "type": "T1 小于默认",
     "expected_sha256": "b37a6c38d43a82e0f0086e669ece38017b88ed27a44ac90ddc5b916d57ba9fc5",
-    "actual_sha256": "b37a6c38d43a82e0f0086e669ece38017b88ed27a44ac90ddc5b916d57ba9fc5",
+    "actual_sha256": "acfe7995398adbb551ec8a8f7956c8688cd2050431a4d8a6525616be545fc59f",
     "target_record": {
-      "character": "c270",
-      "name": "白兔（Blanc）",
-      "skin": "03",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c270/00/aim_hd_5a1cdec22fa9490fb2ecadb2960cb642.bundle",
-      "sha256": "b37a6c38d43a82e0f0086e669ece38017b88ed27a44ac90ddc5b916d57ba9fc5",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "b37a6c38d43a82e0f0086e669ece38017b88ed27a44ac90ddc5b916d57ba9fc5",
-      "status": "文件与候选一致"
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
     },
     "physics_pairing_operation": "配套战斗物理",
     "physics_pairing_detail": "本轮已配套投放：cover(合并)；未覆盖 aim-shooting: 目标配置最长排版仍超出默认长度，不能等长替换；aim: 分片压缩容量不足，保留默认配置",
     "physics_pairing_backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
-    "runtime_feedback": null,
+    "runtime_feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线",
     "runtime_evidence": null,
-    "next_step": null,
-    "replacement_active": true,
-    "rollback_recorded": false
+    "next_step": null
   },
   {
     "character": "c270",
@@ -9616,11 +9308,11 @@ window.data = [
     "column": "combat/cover_hd",
     "label": "攻击动画·掩体",
     "target_skin": "Fortune Express",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "付费掩体改用单个未压缩 UnityFS 块，用户确认正常",
+    "current_file": "内容已变化",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-    "runtime": "实机确认通过",
+    "runtime": "已回退（大厅加载异常）",
     "replacement_method": "待关联构建报告",
     "classification": {
       "character": "c270",
@@ -9669,29 +9361,21 @@ window.data = [
     "historical_record": "written",
     "type": "T1 小于默认",
     "expected_sha256": "9d4dda2d8ca7f3a19ce5d5796d06205f8907981c1333e23cccd4ff415a266503",
-    "actual_sha256": "9d4dda2d8ca7f3a19ce5d5796d06205f8907981c1333e23cccd4ff415a266503",
+    "actual_sha256": "5c1f9beadb549ed379ff545ecf42b10b0fe13d77b9c9d7c93194572849c50136",
     "target_record": {
-      "character": "c270",
-      "name": "白兔（Blanc）",
-      "skin": "03",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c270/00/cover_hd_8b984a5971cb8215842d32441fdb4829.bundle",
-      "sha256": "9d4dda2d8ca7f3a19ce5d5796d06205f8907981c1333e23cccd4ff415a266503",
+      "operation": "付费掩体改用单个未压缩 UnityFS 块，用户确认正常",
       "source": "work/research/c270_cover_recovery/single_block/applied.json",
-      "runtime_status": "待实机确认",
-      "runtime_verified": false,
-      "actual_sha256": "9d4dda2d8ca7f3a19ce5d5796d06205f8907981c1333e23cccd4ff415a266503",
-      "status": "文件与候选一致"
+      "runtime_verified": true,
+      "rollback_recorded": false,
+      "runtime_feedback": "我看ok了。",
+      "runtime_scope": "用户观察白兔新版掩体正常，反馈仅归本次替换"
     },
     "physics_pairing_operation": "配套战斗物理",
     "physics_pairing_detail": "本轮已配套投放：cover(合并)；未覆盖 aim-shooting: 目标配置最长排版仍超出默认长度，不能等长替换；aim: 分片压缩容量不足，保留默认配置",
     "physics_pairing_backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
-    "runtime_feedback": "我看ok了。",
+    "runtime_feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线",
     "runtime_evidence": null,
-    "next_step": null,
-    "replacement_active": true,
-    "rollback_recorded": false
+    "next_step": null
   },
   {
     "character": "c270",
@@ -9855,8 +9539,8 @@ window.data = [
     ],
     "historical_record": "written",
     "type": "T2 大于默认",
-    "expected_sha256": "b303dabde61333c0cb6208d6b759300ae309e17ecb574d2d97d7ce0ca4d3aa17",
-    "actual_sha256": "b303dabde61333c0cb6208d6b759300ae309e17ecb574d2d97d7ce0ca4d3aa17",
+    "expected_sha256": "ba403201620713148d6f7351e16367b69b8f2e3eb258806f216dad0f26e98a4f",
+    "actual_sha256": "ba403201620713148d6f7351e16367b69b8f2e3eb258806f216dad0f26e98a4f",
     "target_record": {
       "operation": "已回退到更新后的官方基线（大厅加载异常）",
       "sha256": "b303dabde61333c0cb6208d6b759300ae309e17ecb574d2d97d7ce0ca4d3aa17",
@@ -9927,8 +9611,8 @@ window.data = [
     ],
     "historical_record": "written",
     "type": "T2 大于默认",
-    "expected_sha256": "8e6e500dab208fca2cba5d9389700ed0c7869158c08776c6cfde03c5f247d174",
-    "actual_sha256": "8e6e500dab208fca2cba5d9389700ed0c7869158c08776c6cfde03c5f247d174",
+    "expected_sha256": "054051aa601c9084be893fb37d2da22548d019e9dea49a45329c32840fac156e",
+    "actual_sha256": "054051aa601c9084be893fb37d2da22548d019e9dea49a45329c32840fac156e",
     "target_record": {
       "operation": "已回退到更新后的官方基线（大厅加载异常）",
       "sha256": "8e6e500dab208fca2cba5d9389700ed0c7869158c08776c6cfde03c5f247d174",
@@ -10099,10 +9783,10 @@ window.data = [
         "label": "立绘素材",
         "target_skin": "Last Affection",
         "operation": "本轮已写入并整包读回",
-        "current_file": "文件与候选一致",
+        "current_file": "无法核验",
         "content_check": "14个对象，默认ID和源纹理编码字节保留；字段检查通过",
         "method_validation": "两种解析器通过；普通立绘以原schema辅助解析，类型树精简和跨包流仍待实机确认",
-        "runtime": "待实机确认",
+        "runtime": "实机确认通过",
         "replacement_method": "完整对象图、统一编码纹理流、共享槽EOS保护",
         "classification": {
           "character": "c019",
@@ -10111,8 +9795,8 @@ window.data = [
           "size_relation": "较小",
           "default_bundle_bytes": 9424832,
           "paid_bundle_bytes": 7179264,
-          "private_unique_capacity_bytes": 138669,
-          "shared_unique_chunks": 103,
+          "private_unique_capacity_bytes": 5139004,
+          "shared_unique_chunks": 15,
           "missing_positions": 0,
           "added_object_types": {
             "Material": 1
@@ -10130,26 +9814,16 @@ window.data = [
         "replacement_recorded": true,
         "type": "完整图 / S 共享",
         "expected_sha256": "096719e7d30b5880dd81b0fe9dbccc35c77bd433956da9f6ce18531d0c316877",
-        "actual_sha256": "096719e7d30b5880dd81b0fe9dbccc35c77bd433956da9f6ce18531d0c316877",
+        "actual_sha256": null,
         "target_record": {
-          "character": "c019",
-          "name": "玛丽安女王（Marian: Queen）",
-          "skin": "01",
-          "role": "standing_hd",
-          "group": "dp",
-          "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c019/00_hd_16332f0bfd38e10e49e017f51bbf3ea0.bundle",
-          "sha256": "096719e7d30b5880dd81b0fe9dbccc35c77bd433956da9f6ce18531d0c316877",
+          "operation": "清理残留层级后成对安装，21 个 Transform 通过双向检查",
           "source": "work/research/c019_crash_rebuild/hierarchy/layout/applied.json",
-          "runtime_status": "待实机确认",
-          "runtime_verified": false,
-          "actual_sha256": "096719e7d30b5880dd81b0fe9dbccc35c77bd433956da9f6ce18531d0c316877",
-          "status": "文件与候选一致"
+          "rollback_recorded": false,
+          "runtime_verified": false
         },
-        "runtime_feedback": null,
-        "runtime_evidence": null,
+        "runtime_feedback": "用户实机确认：付费皮肤正常显示，动画完整播放，不再卡死",
+        "runtime_evidence": "work/research/c019_lobby_hd_joint/family_install/applied.json",
         "next_step": null,
-        "replacement_active": true,
-        "rollback_recorded": false,
         "evidence_file": "work/research/c019_lobby_hd_joint/family_install/applied.json",
         "scope": "高清立绘+动作槽普通控制器；普通立绘保持原版；不含decadent特殊演出",
         "evidence": [
@@ -10225,9 +9899,9 @@ window.data = [
     "replacement_recorded": true,
     "historical_operation_recorded": true,
     "operation": "已处理 1/2 项，立绘尚未全部配套",
-    "current_file": "立绘素材：文件与候选一致；立绘预制体：未覆盖当前检查",
+    "current_file": "立绘素材：无法核验；立绘预制体：未覆盖当前检查",
     "runtime": "待配套",
-    "runtime_feedback": "立绘预制体：立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线",
+    "runtime_feedback": "立绘素材：用户实机确认：付费皮肤正常显示，动画完整播放，不再卡死；立绘预制体：立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线",
     "content_check": "素材、预制体和相互引用一起核对；两个包不一定都要改，但复用必须有兼容证据",
     "next_step": "按一项立绘任务处理素材与预制体，配套完成后统一验收",
     "pending_components": [
@@ -10244,8 +9918,8 @@ window.data = [
           "size_relation": "较小",
           "default_bundle_bytes": 9424832,
           "paid_bundle_bytes": 7179264,
-          "private_unique_capacity_bytes": 138669,
-          "shared_unique_chunks": 103,
+          "private_unique_capacity_bytes": 5139004,
+          "shared_unique_chunks": 15,
           "missing_positions": 0,
           "added_object_types": {
             "Material": 1
@@ -10308,10 +9982,10 @@ window.data = [
     "label": "立绘动作",
     "target_skin": "Last Affection",
     "operation": "本轮已写入并整包读回",
-    "current_file": "文件与候选一致",
+    "current_file": "无法核验",
     "content_check": "121个对象，默认ID和源纹理编码字节保留；字段检查通过；采用付费normal的普通控制器，不含decadent特殊演出",
     "method_validation": "两种解析器通过；普通立绘以原schema辅助解析，类型树精简和跨包流仍待实机确认",
-    "runtime": "待实机确认",
+    "runtime": "实机确认通过",
     "replacement_method": "完整对象图、统一编码纹理流、共享槽EOS保护",
     "classification": {
       "texture_format_check": "原生纹理编码字节不变，无额外缩图或重编码",
@@ -10321,30 +9995,18 @@ window.data = [
     },
     "replacement_recorded": true,
     "expected_sha256": "f9162fb9a3eeb544b9e7002a09fb11f922151ee263fa1c32cd013aa9ff0b4447",
-    "actual_sha256": "f9162fb9a3eeb544b9e7002a09fb11f922151ee263fa1c32cd013aa9ff0b4447",
+    "actual_sha256": null,
     "target_record": {
-      "character": "c019",
-      "name": "玛丽安女王（Marian: Queen）",
-      "skin": "01",
-      "role": "standing_action",
-      "group": "dp",
-      "bundle_key": "spinestandingprefabgroup(hd)_assets_spine/standing/c019/00_action_d29ad21e6827cd48e9065890f884a842.bundle",
-      "sha256": "f9162fb9a3eeb544b9e7002a09fb11f922151ee263fa1c32cd013aa9ff0b4447",
+      "operation": "清理残留层级后成对安装，21 个 Transform 通过双向检查",
       "source": "work/research/c019_crash_rebuild/hierarchy/layout/applied.json",
-      "runtime_status": "待实机确认",
-      "runtime_verified": false,
-      "actual_sha256": "f9162fb9a3eeb544b9e7002a09fb11f922151ee263fa1c32cd013aa9ff0b4447",
-      "status": "文件与候选一致"
+      "rollback_recorded": false,
+      "runtime_verified": false
     },
-    "runtime_feedback": null,
-    "runtime_evidence": null,
+    "runtime_feedback": "用户实机确认：付费皮肤正常显示，动画完整播放，不再卡死",
+    "runtime_evidence": "work/research/c019_lobby_hd_joint/family_install/applied.json",
     "next_step": "对独立动作、背景、Timeline和粒子配置分别分类，核对共享关系后再迁移",
-    "replacement_active": true,
-    "rollback_recorded": false,
     "action_inventory": {
-      "默认独立动作包": [
-        "spinestandingprefabgroup(hd)_assets_spine/standing/c019/00_action_d29ad21e6827cd48e9065890f884a842.bundle"
-      ],
+      "默认独立动作包": [],
       "目标独立动作包": [],
       "目标独立演出包": [
         "spinestandingprefabgroup(hd)_assets_spine/standing/c019/01_decadent_a575dd61b670211513bc0fb4b523f38c.bundle"
@@ -10375,11 +10037,11 @@ window.data = [
     "column": "combat/aim_hd",
     "label": "攻击动画·瞄准",
     "target_skin": "Last Affection",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "内容已变化",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-    "runtime": "待实机确认",
+    "runtime": "已回退（大厅加载异常）",
     "replacement_method": "待关联构建报告",
     "classification": {
       "character": "c019",
@@ -10430,28 +10092,19 @@ window.data = [
     "historical_record": "written",
     "type": "T2 大于默认 / S 共享",
     "expected_sha256": "9f3505d23f14db5e6235972af8f6b88a42140cfb05116f7b38e86fc02e2b1a33",
-    "actual_sha256": "9f3505d23f14db5e6235972af8f6b88a42140cfb05116f7b38e86fc02e2b1a33",
+    "actual_sha256": "73b3488b18a7bb90af9a16efdd6780c44ce97cfb01fb3c1ffe4ac0442563a6a7",
     "target_record": {
-      "character": "c019",
-      "name": "玛丽安女王（Marian: Queen）",
-      "skin": "01",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c019/00/aim_hd_38d91d04e444fdc79c4bb8c6de4a1d5c.bundle",
-      "sha256": "9f3505d23f14db5e6235972af8f6b88a42140cfb05116f7b38e86fc02e2b1a33",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "9f3505d23f14db5e6235972af8f6b88a42140cfb05116f7b38e86fc02e2b1a33",
-      "status": "文件与候选一致"
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
     },
     "physics_pairing_operation": "配套战斗物理",
     "physics_pairing_detail": "未配套：aim: 历史映射缺少默认或目标皮肤条目；aim-shooting: 历史映射缺少默认或目标皮肤条目；cover: 历史映射缺少默认或目标皮肤条目",
-    "runtime_feedback": null,
+    "runtime_feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线",
     "runtime_evidence": null,
-    "next_step": null,
-    "replacement_active": true,
-    "rollback_recorded": false
+    "next_step": null
   },
   {
     "character": "c019",
@@ -10459,11 +10112,11 @@ window.data = [
     "column": "combat/cover_hd",
     "label": "攻击动画·掩体",
     "target_skin": "Last Affection",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "内容已变化",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-    "runtime": "待实机确认",
+    "runtime": "已回退（大厅加载异常）",
     "replacement_method": "待关联构建报告",
     "classification": {
       "character": "c019",
@@ -10514,28 +10167,19 @@ window.data = [
     "historical_record": "written",
     "type": "T2 大于默认 / S 共享",
     "expected_sha256": "8b1e0865a0b5471daa417191b218c4fca7d614cf0f64789e8165de63c788c659",
-    "actual_sha256": "8b1e0865a0b5471daa417191b218c4fca7d614cf0f64789e8165de63c788c659",
+    "actual_sha256": "3a6659b4af52ac5ea3f66c4bbb9ae2b77b107a7b7fb60697bfe5da720c472028",
     "target_record": {
-      "character": "c019",
-      "name": "玛丽安女王（Marian: Queen）",
-      "skin": "01",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c019/00/cover_hd_b2f628986667bf0f580ad6725b167204.bundle",
-      "sha256": "8b1e0865a0b5471daa417191b218c4fca7d614cf0f64789e8165de63c788c659",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "8b1e0865a0b5471daa417191b218c4fca7d614cf0f64789e8165de63c788c659",
-      "status": "文件与候选一致"
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
     },
     "physics_pairing_operation": "配套战斗物理",
     "physics_pairing_detail": "未配套：aim: 历史映射缺少默认或目标皮肤条目；aim-shooting: 历史映射缺少默认或目标皮肤条目；cover: 历史映射缺少默认或目标皮肤条目",
-    "runtime_feedback": null,
+    "runtime_feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线",
     "runtime_evidence": null,
-    "next_step": null,
-    "replacement_active": true,
-    "rollback_recorded": false
+    "next_step": null
   },
   {
     "character": "c019",
@@ -10697,8 +10341,8 @@ window.data = [
     ],
     "historical_record": "written",
     "type": "T1 小于默认",
-    "expected_sha256": "8dcea2f420d7356152fa9b4d1a8bf19ac853f305a17c2655a7fe64dfd02fe6da",
-    "actual_sha256": "8dcea2f420d7356152fa9b4d1a8bf19ac853f305a17c2655a7fe64dfd02fe6da",
+    "expected_sha256": "466f8c1dc398b7c023cc48b1d9623680353434ba8b0cf4e78d9fe1f6991571b9",
+    "actual_sha256": "466f8c1dc398b7c023cc48b1d9623680353434ba8b0cf4e78d9fe1f6991571b9",
     "target_record": {
       "operation": "已回退到更新后的官方基线（大厅加载异常）",
       "sha256": "8dcea2f420d7356152fa9b4d1a8bf19ac853f305a17c2655a7fe64dfd02fe6da",
@@ -10769,8 +10413,8 @@ window.data = [
     ],
     "historical_record": "written",
     "type": "T2 大于默认",
-    "expected_sha256": "bd0053d64cc2dbb979a5b030452891eab2c798044fdc848701a92b907d65743a",
-    "actual_sha256": "bd0053d64cc2dbb979a5b030452891eab2c798044fdc848701a92b907d65743a",
+    "expected_sha256": "123bb953a26c51f971f34163202a3c7fc5726d0c53b74831add5bdc15976427e",
+    "actual_sha256": "123bb953a26c51f971f34163202a3c7fc5726d0c53b74831add5bdc15976427e",
     "target_record": {
       "operation": "已回退到更新后的官方基线（大厅加载异常）",
       "sha256": "d0070cd7a7a99b8613a4a84a9443754c662145c11387e81874870fc7f3ebfdf1",
@@ -10912,7 +10556,7 @@ window.data = [
         "Type": "立绘单项",
         "默认字节": 9424832,
         "付费字节": 7179264,
-        "私有压缩槽容量": 138669
+        "私有压缩槽容量": 5139004
       },
       {
         "项目": "立绘预制体",
@@ -10952,11 +10596,11 @@ window.data = [
         "column": "standing/hd",
         "label": "立绘素材",
         "target_skin": "Black Rabbit",
-        "operation": "已写入并读回校验",
-        "current_file": "文件与候选一致",
+        "operation": "付费立绘已安装，CAB 与入口一致；整包读回通过，实机待验",
+        "current_file": "内容已变化",
         "content_check": "待检查",
         "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-        "runtime": "待实机确认",
+        "runtime": "实机失败（大厅卡住），已回退",
         "replacement_method": "待关联构建报告",
         "classification": {
           "character": "c271",
@@ -11011,26 +10655,16 @@ window.data = [
         "historical_record": "written",
         "type": "T1 小于默认 / S 共享",
         "expected_sha256": "9a343b1f8e5c8ed7298d2bb71a38ce6a1c0cfbe113a1abd7a446da744c3c837a",
-        "actual_sha256": "9a343b1f8e5c8ed7298d2bb71a38ce6a1c0cfbe113a1abd7a446da744c3c837a",
+        "actual_sha256": "540d2b1caa81aa3226e4a0ed01c6b511bf5d2696ec4e2a98709ef02c3d371d70",
         "target_record": {
-          "character": "c271",
-          "name": "黑兔（Noir）",
-          "skin": "01",
-          "role": "standing_hd",
-          "group": "dp",
-          "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c271/00_hd_0ef08b86853e2cef6a72c486a6fb16dd.bundle",
-          "sha256": "9a343b1f8e5c8ed7298d2bb71a38ce6a1c0cfbe113a1abd7a446da744c3c837a",
-          "source": "work/research/c271_paid_final/layout/applied.json",
-          "runtime_status": "待实机确认",
+          "operation": "付费立绘已安装，CAB 与入口一致；整包读回通过，实机待验",
+          "rollback_recorded": false,
           "runtime_verified": false,
-          "actual_sha256": "9a343b1f8e5c8ed7298d2bb71a38ce6a1c0cfbe113a1abd7a446da744c3c837a",
-          "status": "文件与候选一致"
+          "source": "work/research/c271_paid_final/layout/applied.json"
         },
-        "runtime_feedback": null,
+        "runtime_feedback": "立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线",
         "runtime_evidence": null,
-        "next_step": null,
-        "replacement_active": true,
-        "rollback_recorded": false
+        "next_step": null
       },
       {
         "character": "c271",
@@ -11086,9 +10720,9 @@ window.data = [
     "replacement_recorded": true,
     "historical_operation_recorded": true,
     "operation": "已处理 1/2 项，立绘尚未全部配套",
-    "current_file": "立绘素材：文件与候选一致；立绘预制体：随高清立绘",
+    "current_file": "立绘素材：内容已变化；立绘预制体：随高清立绘",
     "runtime": "待配套",
-    "runtime_feedback": "立绘预制体：立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线",
+    "runtime_feedback": "立绘素材：立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线；立绘预制体：立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线",
     "content_check": "素材、预制体和相互引用一起核对；两个包不一定都要改，但复用必须有兼容证据",
     "next_step": "按一项立绘任务处理素材与预制体，配套完成后统一验收",
     "pending_components": [
@@ -11199,7 +10833,7 @@ window.data = [
       {
         "项目": "立绘",
         "操作": "已处理 1/2 项，立绘尚未全部配套",
-        "当前检查": "立绘素材：文件与候选一致；立绘预制体：随高清立绘"
+        "当前检查": "立绘素材：内容已变化；立绘预制体：随高清立绘"
       }
     ]
   },
@@ -11209,11 +10843,11 @@ window.data = [
     "column": "combat/aim_hd",
     "label": "攻击动画·瞄准",
     "target_skin": "Black Rabbit",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "内容已变化",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-    "runtime": "待实机确认",
+    "runtime": "已回退（大厅加载异常）",
     "replacement_method": "待关联构建报告",
     "classification": {
       "character": "c271",
@@ -11278,29 +10912,20 @@ window.data = [
     "historical_record": "written",
     "type": "T2 大于默认",
     "expected_sha256": "01de284f003bbc72b17f43d308da5a9b721e501705336e72d32f8cc2e13b3509",
-    "actual_sha256": "01de284f003bbc72b17f43d308da5a9b721e501705336e72d32f8cc2e13b3509",
+    "actual_sha256": "528cdab5c6fbb7d827d54225f6ca4cfdba4881de49e569014c030d7e2798b476",
     "target_record": {
-      "character": "c271",
-      "name": "黑兔（Noir）",
-      "skin": "01",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c271/00/aim_hd_c06f96f78043608eb40f4512b72480ce.bundle",
-      "sha256": "01de284f003bbc72b17f43d308da5a9b721e501705336e72d32f8cc2e13b3509",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "01de284f003bbc72b17f43d308da5a9b721e501705336e72d32f8cc2e13b3509",
-      "status": "文件与候选一致"
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
     },
     "physics_pairing_operation": "配套战斗物理",
     "physics_pairing_detail": "本轮已配套投放：aim、aim-shooting、cover",
     "physics_pairing_backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
-    "runtime_feedback": null,
+    "runtime_feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线",
     "runtime_evidence": null,
-    "next_step": null,
-    "replacement_active": true,
-    "rollback_recorded": false
+    "next_step": null
   },
   {
     "character": "c271",
@@ -11308,11 +10933,11 @@ window.data = [
     "column": "combat/cover_hd",
     "label": "攻击动画·掩体",
     "target_skin": "Black Rabbit",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "内容已变化",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-    "runtime": "待实机确认",
+    "runtime": "已回退（大厅加载异常）",
     "replacement_method": "待关联构建报告",
     "classification": {
       "character": "c271",
@@ -11379,29 +11004,20 @@ window.data = [
     "historical_record": "written",
     "type": "T2 大于默认 / S 共享",
     "expected_sha256": "065db513307c37ee2cd45ba31c4f79976654bd84433136ad9af392ed4290400b",
-    "actual_sha256": "065db513307c37ee2cd45ba31c4f79976654bd84433136ad9af392ed4290400b",
+    "actual_sha256": "3f17fadeeab2d92ad7bc0bbe347f5555a010448c64865234e6bf29abbc5a597a",
     "target_record": {
-      "character": "c271",
-      "name": "黑兔（Noir）",
-      "skin": "01",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c271/00/cover_hd_adb457c240ec9dfeef25bc708db4f87b.bundle",
-      "sha256": "065db513307c37ee2cd45ba31c4f79976654bd84433136ad9af392ed4290400b",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "065db513307c37ee2cd45ba31c4f79976654bd84433136ad9af392ed4290400b",
-      "status": "文件与候选一致"
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
     },
     "physics_pairing_operation": "配套战斗物理",
     "physics_pairing_detail": "本轮已配套投放：aim、aim-shooting、cover",
     "physics_pairing_backup": "work/backups/physics_pairing_all_20261112_213457_229108.json",
-    "runtime_feedback": null,
+    "runtime_feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线",
     "runtime_evidence": null,
-    "next_step": null,
-    "replacement_active": true,
-    "rollback_recorded": false
+    "next_step": null
   },
   {
     "character": "c271",
@@ -11649,8 +11265,8 @@ window.data = [
     ],
     "historical_record": "written",
     "type": "T2 大于默认",
-    "expected_sha256": "4382132d938fb885f7ff71d7c1df5072151ac6dcbf1f786c64df0f550296be63",
-    "actual_sha256": "4382132d938fb885f7ff71d7c1df5072151ac6dcbf1f786c64df0f550296be63",
+    "expected_sha256": "f6163ec52ac503f180fff22a7ce581dd4c92139e0b408f5b3a567e57a2db0dbd",
+    "actual_sha256": "f6163ec52ac503f180fff22a7ce581dd4c92139e0b408f5b3a567e57a2db0dbd",
     "target_record": {
       "operation": "已回退到更新后的官方基线（大厅加载异常）",
       "sha256": "4382132d938fb885f7ff71d7c1df5072151ac6dcbf1f786c64df0f550296be63",
@@ -11700,8 +11316,8 @@ window.data = [
     "replacement_recorded": false,
     "not_replaced_reason": "付费 4,218,864B vs 默认 1,062,752B",
     "type": "T2 大于默认",
-    "expected_sha256": "1042e749687f658ae74307266d8d24fd7aefacc6372826ea57483c4836f3afaa",
-    "actual_sha256": "1042e749687f658ae74307266d8d24fd7aefacc6372826ea57483c4836f3afaa",
+    "expected_sha256": "fcba51fc3bdadde59285d825a8c4c2c15b15cb9a497cdbb8dfad2a66096b6d0c",
+    "actual_sha256": "fcba51fc3bdadde59285d825a8c4c2c15b15cb9a497cdbb8dfad2a66096b6d0c",
     "target_record": {
       "operation": "已回退到更新后的官方基线（大厅加载异常）",
       "sha256": "1042e749687f658ae74307266d8d24fd7aefacc6372826ea57483c4836f3afaa",
@@ -11878,8 +11494,8 @@ window.data = [
         "column": "standing/hd",
         "label": "立绘素材",
         "target_skin": "Post-Shower Moment",
-        "operation": "已写入并读回校验",
-        "current_file": "文件与候选一致",
+        "operation": "本轮已写入并读回（DXT5 重编码）",
+        "current_file": "内容已变化",
         "content_check": "待检查",
         "method_validation": "按分类建立代表样本证据，不沿用作废结论",
         "runtime": "待实机确认",
@@ -11925,26 +11541,8 @@ window.data = [
         ],
         "type": "T2 大于默认 / S 共享",
         "expected_sha256": "419c7e94b0dc61848c534504815df22a69345e4978b06d02fb81f6a676e1c1d7",
-        "actual_sha256": "419c7e94b0dc61848c534504815df22a69345e4978b06d02fb81f6a676e1c1d7",
-        "target_record": {
-          "character": "c352",
-          "name": "海伦（Helm）",
-          "skin": "02",
-          "role": "standing_hd",
-          "group": "dp",
-          "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c352/00_hd_feabdd4d99ce76e08dc2454b8a318200.bundle",
-          "sha256": "419c7e94b0dc61848c534504815df22a69345e4978b06d02fb81f6a676e1c1d7",
-          "source": "work/research/external_roles/c352/standing_hd/sda_fix/applied.json",
-          "runtime_status": "待实机确认",
-          "runtime_verified": false,
-          "actual_sha256": "419c7e94b0dc61848c534504815df22a69345e4978b06d02fb81f6a676e1c1d7",
-          "status": "文件与候选一致"
-        },
-        "replacement_active": true,
-        "rollback_recorded": false,
-        "runtime_feedback": null,
-        "runtime_evidence": null,
-        "next_step": null
+        "actual_sha256": "137c2e0e8f3cb74f997a2c3a6052f072e88212e4ad51a25be07df2aa34d9b9e7",
+        "target_record": "本轮已写入并读回（DXT5 重编码）"
       },
       {
         "character": "c352",
@@ -12000,7 +11598,7 @@ window.data = [
     "replacement_recorded": true,
     "historical_operation_recorded": true,
     "operation": "已处理 1/2 项，立绘尚未全部配套",
-    "current_file": "立绘素材：文件与候选一致；立绘预制体：随高清立绘",
+    "current_file": "立绘素材：内容已变化；立绘预制体：随高清立绘",
     "runtime": "待配套",
     "runtime_feedback": "立绘预制体：立绘投放后大厅加载 coverflow 抛 NullReferenceException，已回退到官方基线",
     "content_check": "素材、预制体和相互引用一起核对；两个包不一定都要改，但复用必须有兼容证据",
@@ -12102,7 +11700,7 @@ window.data = [
       {
         "项目": "立绘",
         "操作": "已处理 1/2 项，立绘尚未全部配套",
-        "当前检查": "立绘素材：文件与候选一致；立绘预制体：随高清立绘"
+        "当前检查": "立绘素材：内容已变化；立绘预制体：随高清立绘"
       }
     ]
   },
@@ -12112,11 +11710,11 @@ window.data = [
     "column": "combat/aim_hd",
     "label": "攻击动画·瞄准",
     "target_skin": "Post-Shower Moment",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "内容已变化",
     "content_check": "官方对象图已核对；瞄准2048×2048 BC7，掩体官方原纹理；动作是否正确以最新实机反馈为准",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-    "runtime": "待实机确认",
+    "runtime": "已回退（大厅加载异常）",
     "replacement_method": "官方对象图；瞄准同分辨率BC7重编码，掩体保留官方原纹理",
     "classification": {
       "character": "c352",
@@ -12183,26 +11781,17 @@ window.data = [
     ],
     "type": "T1 小于默认",
     "expected_sha256": "3aed7eeb11202fe4fc6c0a5c4116637528eec2a78f75d38501e21d7f93a1454f",
-    "actual_sha256": "3aed7eeb11202fe4fc6c0a5c4116637528eec2a78f75d38501e21d7f93a1454f",
-    "runtime_feedback": null,
+    "actual_sha256": "28065b942feae51bfa5a3a0b4b42d4014dc9728737561407748cebf5743e5865",
+    "runtime_feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线",
     "target_record": {
-      "character": "c352",
-      "name": "海伦（Helm）",
-      "skin": "02",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c352/00/aim_hd_6eaac167275e132bb1eb29435201b520.bundle",
-      "sha256": "3aed7eeb11202fe4fc6c0a5c4116637528eec2a78f75d38501e21d7f93a1454f",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "3aed7eeb11202fe4fc6c0a5c4116637528eec2a78f75d38501e21d7f93a1454f",
-      "status": "文件与候选一致"
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
     },
     "runtime_evidence": null,
-    "next_step": null,
-    "replacement_active": true,
-    "rollback_recorded": false
+    "next_step": null
   },
   {
     "character": "c352",
@@ -12210,21 +11799,21 @@ window.data = [
     "column": "combat/cover_hd",
     "label": "攻击动画·掩体",
     "target_skin": "Post-Shower Moment",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "无法核验",
     "content_check": "官方对象图已核对；瞄准2048×2048 BC7，掩体官方原纹理；动作是否正确以最新实机反馈为准",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-    "runtime": "待实机确认",
+    "runtime": "已回退（大厅加载异常）",
     "replacement_method": "官方对象图；瞄准同分辨率BC7重编码，掩体保留官方原纹理",
     "classification": {
       "character": "c352",
       "role": "combat/cover_hd",
       "category": "3：共享分片，保留共享内容后重建独立槽位",
       "size_relation": "较小",
-      "default_bundle_bytes": 4324848,
-      "paid_bundle_bytes": 4314992,
-      "private_unique_capacity_bytes": 1845161,
-      "shared_unique_chunks": 1,
+      "default_bundle_bytes": 4325024,
+      "paid_bundle_bytes": 4314960,
+      "private_unique_capacity_bytes": 1842715,
+      "shared_unique_chunks": 2,
       "missing_positions": 0,
       "added_object_types": {},
       "constraints": [
@@ -12283,26 +11872,17 @@ window.data = [
     ],
     "type": "T1 小于默认 / S 共享",
     "expected_sha256": "a66e94fda093810bbc28420e12427003d3c04bc6c37c4c40d92570a739f31f5a",
-    "actual_sha256": "a66e94fda093810bbc28420e12427003d3c04bc6c37c4c40d92570a739f31f5a",
-    "runtime_feedback": null,
+    "actual_sha256": null,
+    "runtime_feedback": "投放后大厅 coverflow 抛 NullReferenceException，全部回退到官方基线",
     "target_record": {
-      "character": "c352",
-      "name": "海伦（Helm）",
-      "skin": "02",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c352/00/cover_hd_76e781d089e209e977259eaeeb116096.bundle",
-      "sha256": "a66e94fda093810bbc28420e12427003d3c04bc6c37c4c40d92570a739f31f5a",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "a66e94fda093810bbc28420e12427003d3c04bc6c37c4c40d92570a739f31f5a",
-      "status": "文件与候选一致"
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
     },
     "runtime_evidence": null,
-    "next_step": null,
-    "replacement_active": true,
-    "rollback_recorded": false
+    "next_step": null
   },
   {
     "character": "c352",
@@ -12466,8 +12046,8 @@ window.data = [
       }
     ],
     "type": "T2 大于默认",
-    "expected_sha256": "ce2204a3a3c8c051f364058c98326b79a0c88e281f2be64a12f10c97d3f984a8",
-    "actual_sha256": "ce2204a3a3c8c051f364058c98326b79a0c88e281f2be64a12f10c97d3f984a8",
+    "expected_sha256": "b9255ea57e4ecefaf55d3366c67954013fa361f2a82d4c4f1ce1f5567bf0ef19",
+    "actual_sha256": "b9255ea57e4ecefaf55d3366c67954013fa361f2a82d4c4f1ce1f5567bf0ef19",
     "target_record": {
       "operation": "已回退到更新后的官方基线（大厅加载异常）",
       "sha256": "ce2204a3a3c8c051f364058c98326b79a0c88e281f2be64a12f10c97d3f984a8",
@@ -12538,8 +12118,8 @@ window.data = [
       }
     ],
     "type": "T2 大于默认",
-    "expected_sha256": "28d1c5452c02c58c3843de23ebab5666b180fffb07f37797bb6603b0eec2c90e",
-    "actual_sha256": "28d1c5452c02c58c3843de23ebab5666b180fffb07f37797bb6603b0eec2c90e",
+    "expected_sha256": "68641921d1db9f4d6a4e2d1a42ec4f5fb115f615fa29949c22acc2ad4c7170b3",
+    "actual_sha256": "68641921d1db9f4d6a4e2d1a42ec4f5fb115f615fa29949c22acc2ad4c7170b3",
     "target_record": {
       "operation": "已回退到更新后的官方基线（大厅加载异常）",
       "sha256": "28d1c5452c02c58c3843de23ebab5666b180fffb07f37797bb6603b0eec2c90e",
@@ -12632,9 +12212,9 @@ window.data = [
       {
         "项目": "攻击动画·掩体",
         "Type": "T1 小于默认 / S 共享",
-        "默认字节": 4324848,
-        "付费字节": 4314992,
-        "私有压缩槽容量": 1845161
+        "默认字节": 4325024,
+        "付费字节": 4314960,
+        "私有压缩槽容量": 1842715
       },
       {
         "项目": "SD小人模型",
@@ -12914,8 +12494,8 @@ window.data = [
     "column": "combat/aim_hd",
     "label": "攻击动画·瞄准",
     "target_skin": "01",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "内容已变化",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
     "runtime": "待实机确认",
@@ -12947,26 +12527,14 @@ window.data = [
     ],
     "type": "T2 大于默认",
     "expected_sha256": "3cf30ada11f02bf66c40396cabbc5431b0cba3a8c3625215dc558bf80b4bd197",
-    "actual_sha256": "3cf30ada11f02bf66c40396cabbc5431b0cba3a8c3625215dc558bf80b4bd197",
+    "actual_sha256": "c694157f78653d9a84dfe2884f8bb637018ccaad5c8ecc32246b0e5868806cf1",
     "target_record": {
-      "character": "c017",
-      "name": "阿尼斯：星光",
-      "skin": "01",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c017/00/aim_hd_6a0563be2bc85675cba9951e7a0019d9.bundle",
-      "sha256": "3cf30ada11f02bf66c40396cabbc5431b0cba3a8c3625215dc558bf80b4bd197",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "3cf30ada11f02bf66c40396cabbc5431b0cba3a8c3625215dc558bf80b4bd197",
-      "status": "文件与候选一致"
-    },
-    "replacement_active": true,
-    "rollback_recorded": false,
-    "runtime_feedback": null,
-    "runtime_evidence": null,
-    "next_step": null
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
+    }
   },
   {
     "character": "c017",
@@ -12974,8 +12542,8 @@ window.data = [
     "column": "combat/cover_hd",
     "label": "攻击动画·掩体",
     "target_skin": "01",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "内容已变化",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
     "runtime": "待实机确认",
@@ -13009,26 +12577,14 @@ window.data = [
     ],
     "type": "T1 小于默认 / S 共享",
     "expected_sha256": "9e6c1ee17e795eac25ddc1410856b019aa95b1f81927837c500ca30cb3edc11a",
-    "actual_sha256": "9e6c1ee17e795eac25ddc1410856b019aa95b1f81927837c500ca30cb3edc11a",
+    "actual_sha256": "128709a7cb825f919264f110fbae3380171f5dfe2608028734ba38813feac8be",
     "target_record": {
-      "character": "c017",
-      "name": "阿尼斯：星光",
-      "skin": "01",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c017/00/cover_hd_4874e1ceaa49f9e1009412d93f436f39.bundle",
-      "sha256": "9e6c1ee17e795eac25ddc1410856b019aa95b1f81927837c500ca30cb3edc11a",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "9e6c1ee17e795eac25ddc1410856b019aa95b1f81927837c500ca30cb3edc11a",
-      "status": "文件与候选一致"
-    },
-    "replacement_active": true,
-    "rollback_recorded": false,
-    "runtime_feedback": null,
-    "runtime_evidence": null,
-    "next_step": null
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
+    }
   },
   {
     "character": "c017",
@@ -13154,8 +12710,8 @@ window.data = [
     },
     "replacement_recorded": true,
     "type": "T2 大于默认",
-    "expected_sha256": "c9964737da896403611ee687088ef6ca1b0867842bd5474cd0ac731ec0d9cd4b",
-    "actual_sha256": "c9964737da896403611ee687088ef6ca1b0867842bd5474cd0ac731ec0d9cd4b",
+    "expected_sha256": "357e660e5699f8ecca227f3a8820737d14617d5fe949c56433ec18d6f25e5bcf",
+    "actual_sha256": "357e660e5699f8ecca227f3a8820737d14617d5fe949c56433ec18d6f25e5bcf",
     "target_record": {
       "operation": "付费头像已安装，原编码纹理外置；完整读回通过，实机待验",
       "rollback_recorded": false,
@@ -13195,8 +12751,8 @@ window.data = [
     },
     "replacement_recorded": true,
     "type": "T2 大于默认",
-    "expected_sha256": "b455da508d031e9799a7ef5e4cfd30aff1fb0dc6cef507ada0caa9cac6731af6",
-    "actual_sha256": "b455da508d031e9799a7ef5e4cfd30aff1fb0dc6cef507ada0caa9cac6731af6",
+    "expected_sha256": "15f4c6b419269245b83f84cb6c9e6ab2c7ba1df53eb97508df62e67ea90bef67",
+    "actual_sha256": "15f4c6b419269245b83f84cb6c9e6ab2c7ba1df53eb97508df62e67ea90bef67",
     "target_record": {
       "operation": "付费头像已安装，原编码纹理外置；完整读回通过，实机待验",
       "rollback_recorded": false,
@@ -13368,11 +12924,11 @@ window.data = [
         "column": "standing/hd",
         "label": "立绘素材",
         "target_skin": "02",
-        "operation": "已写入并读回校验",
-        "current_file": "文件与候选一致",
+        "operation": "付费立绘已安装，CAB 身份已按入口修正；用户确认显示正常",
+        "current_file": "内容已变化",
         "content_check": "待检查",
         "method_validation": "按分类建立代表样本证据，不沿用作废结论",
-        "runtime": "实机确认通过",
+        "runtime": "待实机确认",
         "replacement_method": "待关联构建报告",
         "classification": {
           "character": "c281",
@@ -13397,26 +12953,15 @@ window.data = [
         "replacement_recorded": true,
         "type": "T2 大于默认 / S 共享",
         "expected_sha256": "d77a0a3d8b97f7fd34f4e69b35f93c363f1984728a0c26fa13d927ca2355508a",
-        "actual_sha256": "d77a0a3d8b97f7fd34f4e69b35f93c363f1984728a0c26fa13d927ca2355508a",
+        "actual_sha256": "a9d10079b48eca61465b33e94e56e6b8629289e24bb939bc19a1836b741c6afe",
         "target_record": {
-          "character": "c281",
-          "name": "牡丹：百花之王",
-          "skin": "02",
-          "role": "standing_hd",
-          "group": "dp",
-          "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c281/00_hd_8cc867373d7e66906974e5c245aa8fdd.bundle",
-          "sha256": "d77a0a3d8b97f7fd34f4e69b35f93c363f1984728a0c26fa13d927ca2355508a",
+          "operation": "付费立绘已安装，CAB 身份已按入口修正；用户确认显示正常",
+          "rollback_recorded": false,
+          "runtime_verified": true,
           "source": "work/research/c281_paid_standing/layout/applied.json",
-          "runtime_status": "待实机确认",
-          "runtime_verified": false,
-          "actual_sha256": "d77a0a3d8b97f7fd34f4e69b35f93c363f1984728a0c26fa13d927ca2355508a",
-          "status": "文件与候选一致"
-        },
-        "replacement_active": true,
-        "rollback_recorded": false,
-        "runtime_feedback": "我看ok了",
-        "runtime_evidence": null,
-        "next_step": null
+          "previous_feedback": "此前默认立绘显示正常，不适用于本次付费候选",
+          "runtime_feedback": "我看ok了"
+        }
       },
       {
         "character": "c281",
@@ -13456,9 +13001,9 @@ window.data = [
     "replacement_recorded": true,
     "historical_operation_recorded": true,
     "operation": "已处理 1/2 项，立绘尚未全部配套",
-    "current_file": "立绘素材：文件与候选一致；立绘预制体：未覆盖当前检查",
+    "current_file": "立绘素材：内容已变化；立绘预制体：未覆盖当前检查",
     "runtime": "待配套",
-    "runtime_feedback": "立绘素材：我看ok了",
+    "runtime_feedback": "",
     "content_check": "素材、预制体和相互引用一起核对；两个包不一定都要改，但复用必须有兼容证据",
     "next_step": "按一项立绘任务处理素材与预制体，配套完成后统一验收",
     "pending_components": [
@@ -13543,7 +13088,7 @@ window.data = [
       {
         "项目": "立绘",
         "操作": "已处理 1/2 项，立绘尚未全部配套",
-        "当前检查": "立绘素材：文件与候选一致；立绘预制体：未覆盖当前检查"
+        "当前检查": "立绘素材：内容已变化；立绘预制体：未覆盖当前检查"
       }
     ]
   },
@@ -13553,8 +13098,8 @@ window.data = [
     "column": "combat/aim_hd",
     "label": "攻击动画·瞄准",
     "target_skin": "02",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "内容已变化",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
     "runtime": "待实机确认",
@@ -13586,26 +13131,14 @@ window.data = [
     ],
     "type": "T1 小于默认",
     "expected_sha256": "de4f29b00bbb495c2a12a50f9097be5bc822bc30a37e8683d40251c7078c0eab",
-    "actual_sha256": "de4f29b00bbb495c2a12a50f9097be5bc822bc30a37e8683d40251c7078c0eab",
+    "actual_sha256": "16ca74e4b7ce65ad187255d82c65b8d008011a6772fa1d6fd6218070eecef833",
     "target_record": {
-      "character": "c281",
-      "name": "牡丹：百花之王",
-      "skin": "02",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c281/00/aim_hd_86c58528f04ecc48e7458fe77a9ac7aa.bundle",
-      "sha256": "de4f29b00bbb495c2a12a50f9097be5bc822bc30a37e8683d40251c7078c0eab",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "de4f29b00bbb495c2a12a50f9097be5bc822bc30a37e8683d40251c7078c0eab",
-      "status": "文件与候选一致"
-    },
-    "replacement_active": true,
-    "rollback_recorded": false,
-    "runtime_feedback": null,
-    "runtime_evidence": null,
-    "next_step": null
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
+    }
   },
   {
     "character": "c281",
@@ -13613,8 +13146,8 @@ window.data = [
     "column": "combat/cover_hd",
     "label": "攻击动画·掩体",
     "target_skin": "02",
-    "operation": "已写入并读回校验",
-    "current_file": "文件与候选一致",
+    "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
+    "current_file": "内容已变化",
     "content_check": "待检查",
     "method_validation": "按分类建立代表样本证据，不沿用作废结论",
     "runtime": "待实机确认",
@@ -13648,26 +13181,14 @@ window.data = [
     ],
     "type": "T1 小于默认 / S 共享",
     "expected_sha256": "b1eccef8c0f6c45c53e8e9418e5cfc8f65b0bfca714afe7bca0f8afe4a516015",
-    "actual_sha256": "b1eccef8c0f6c45c53e8e9418e5cfc8f65b0bfca714afe7bca0f8afe4a516015",
+    "actual_sha256": "1d4029676a38773fed11162f7896e8482f40f08fa36fabcc7c33f6c54c171123",
     "target_record": {
-      "character": "c281",
-      "name": "牡丹：百花之王",
-      "skin": "02",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c281/00/cover_hd_5a39e08cea18dce20006087a8e02b576.bundle",
-      "sha256": "b1eccef8c0f6c45c53e8e9418e5cfc8f65b0bfca714afe7bca0f8afe4a516015",
+      "operation": "单块 UnityFS 容器已安装，整包及外置流复核通过",
       "source": "work/research/combat_single_block_trial/install/applied.json",
-      "runtime_status": "待实机确认",
       "runtime_verified": false,
-      "actual_sha256": "b1eccef8c0f6c45c53e8e9418e5cfc8f65b0bfca714afe7bca0f8afe4a516015",
-      "status": "文件与候选一致"
-    },
-    "replacement_active": true,
-    "rollback_recorded": false,
-    "runtime_feedback": null,
-    "runtime_evidence": null,
-    "next_step": null
+      "runtime_scope": "白兔掩体为代表实机样本，本包已完成文件校验",
+      "rollback_recorded": false
+    }
   },
   {
     "character": "c281",
@@ -13793,8 +13314,8 @@ window.data = [
     },
     "replacement_recorded": true,
     "type": "T2 大于默认",
-    "expected_sha256": "11b52e36c31d899082e6d63d4db2d1c35657e3e0dc16cbc57f8349f9fcb2e159",
-    "actual_sha256": "11b52e36c31d899082e6d63d4db2d1c35657e3e0dc16cbc57f8349f9fcb2e159",
+    "expected_sha256": "a1c39bde894724878f318aab4b8a6d4f42973383fb976d20cfd984ebf1787846",
+    "actual_sha256": "a1c39bde894724878f318aab4b8a6d4f42973383fb976d20cfd984ebf1787846",
     "target_record": {
       "operation": "付费头像已安装，原编码纹理外置；完整读回通过，实机待验",
       "rollback_recorded": false,
@@ -13834,8 +13355,8 @@ window.data = [
     },
     "replacement_recorded": true,
     "type": "T2 大于默认",
-    "expected_sha256": "4d0bf2de1e1ab9dec30739347749c6bdd08e68e5e2ceb94f5da69024b22f28bd",
-    "actual_sha256": "4d0bf2de1e1ab9dec30739347749c6bdd08e68e5e2ceb94f5da69024b22f28bd",
+    "expected_sha256": "212cad5f85bd67c3e93d6502dd318e0a232fbd4393f27c0e87ea7a91f68af505",
+    "actual_sha256": "212cad5f85bd67c3e93d6502dd318e0a232fbd4393f27c0e87ea7a91f68af505",
     "target_record": {
       "operation": "付费头像已安装，原编码纹理外置；完整读回通过，实机待验",
       "rollback_recorded": false,
@@ -13969,6 +13490,6 @@ window.data = [
 ];
 
 window.matrixInfo = {
-  "generated_at": "2026-12-19T18:07:36.389805+08:00",
+  "generated_at": "2027-01-01T22:25:48.506431+08:00",
   "policy": "操作、当前内容与实机确认独立；相同分类和路径复用方法验证"
 };

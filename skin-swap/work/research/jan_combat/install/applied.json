@@ -1,0 +1,138 @@
+{
+  "written": true,
+  "changed_chunks": 1376,
+  "backup_manifest": "E:\\apps\\nikke-helper\\skin-swap\\work\\backups\\jan_combat_batch_20270101_222416_433109.json",
+  "complete_bundle_readback": true,
+  "outside_allowed_references_preserved": true,
+  "runtime_verified": false,
+  "bundles": [
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c162/00/aim_hd_f4d6de1ce6b1458b82c9d83a19d5cdb5.bundle",
+      "sha256": "51663c884136d7bc11508ddc33b43736ae47bde252814f96fad5f0f38e97e291"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c162/00/cover_hd_8ffd46c0831fac0480f9f04b4a60d86c.bundle",
+      "sha256": "9dbaa13cbbf0165471dcfc14ed0f04139944ab69c34d499fd44309e72a8ddded"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c222/00/aim_hd_39338238d766e4abf7d1e24cfd85d67e.bundle",
+      "sha256": "ac2cbf6ef54c34c95178e34754da3b93eb7e12d9d3b2971cb169144fafa3ab24"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c222/00/cover_hd_e0654f92704fc6692d026334a7e23029.bundle",
+      "sha256": "b01b3d1563b887d112046574ebcf79c083f1875bf13e2d6514129a3696278799"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c225/00/aim_hd_390351353c6588f98c8a6dd0af426003.bundle",
+      "sha256": "e6fed65146c241399f8d995948982f298baf9516a02d52a477190f87a0d20945"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c225/00/cover_hd_b761106fe99ca807f2878d988b65fac3.bundle",
+      "sha256": "ef2d8cdf918bd7680584ee7b2ba9b5e5334cbcbf8cd3b58e258e43f119371751"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c262/00/aim_hd_6b931e6571bd73bd4fdd98a3d65699f6.bundle",
+      "sha256": "12945b143a73b3a9164189016763483a138de1f7e96e8376a73fc5c255838093"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c262/00/cover_hd_eca0e1d5634f58dc5cf3bd5100c20218.bundle",
+      "sha256": "b81572eb4be6d6e604ff19a7415d7097bb3ec46375df71691898caa565cf29c9"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c321/00/aim_hd_f329288ad2081c1427da0917027aee12.bundle",
+      "sha256": "99e1d13d1b5278739bac08f7716ff4625bf1bac5e0458c30cfd8900b95f2e902"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c321/00/cover_hd_741eed446fab3b282288a7ac4a7fd875.bundle",
+      "sha256": "32731210d90cd89d1f60bc3c2a01065c0f5a6600d4f647c38860715fc91c9f05"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c330/00/aim_hd_f510af5794be6721a1b28cd8b614e12a.bundle",
+      "sha256": "380096a1a5820ed5b6ffa04ceaf37e3a9a00cc1d2993ecccedcbc5ab1dbfca43"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c330/00/cover_hd_a69c5b2dcc629ffe4a38e2dc3c1d515e.bundle",
+      "sha256": "9f96ca0c3baaea74b2c9a802ac2dc8cfd23f918dc3800090fe9378a43e8e5ac3"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c354/00/aim_hd_b65b04188185672108e077be33d1940d.bundle",
+      "sha256": "7f0649b9bdfbf0b2057b4bf3d7ad38b5b5e25e9df031175bc05b0d5d54401ed0"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c354/00/cover_hd_d7e74b6495dbfdf75d236c6e5bdaddb8.bundle",
+      "sha256": "6ec0ed88ef63910144f4e731a116f00b9a5cbb48aaf46b8e3e5bc3826d4dd474"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c511/00/aim_hd_8a665b6e82352329fea2c0a3842f6974.bundle",
+      "sha256": "cd171deb33db60d23adcaaf299230885740c60647a34fd6ad69b355d4876b29a"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c511/00/cover_hd_c44d30ad7bd2b54b0edb31317047e84a.bundle",
+      "sha256": "cabac535e70f50e5d56701ee9b37efec0ac7f8a8f50d91fc86943c20a9f07ce8"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c513/00/aim_hd_d54a7fd95fb2a7e8397ce63f50ed8186.bundle",
+      "sha256": "268f9963d18381c7973c0de5f73968df6a165d572c32d47d52218d7b736615ba"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c513/00/cover_hd_8c72e093426ed75fe49ddaad75b40db4.bundle",
+      "sha256": "21fa2b7b3885b8b7d68b328ce84ccd7dd8b59c6e168d64e5c7ec8c5022e067b0"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c223/00/aim_hd_b4f5e7392fc5167a8adf8551b93ee2af.bundle",
+      "sha256": "3fffc3733267b26f968456f4b61b9b700f4d1bb4372ddc77c3f1f2b7aeee8e1d"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c223/00/cover_hd_13c9462890a6b916c3a70f31c92a1e52.bundle",
+      "sha256": "92c7ee31c11a9d71048a0dc084a07e4570e9000752d7939904bda4323239228a"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c270/00/aim_hd_5a1cdec22fa9490fb2ecadb2960cb642.bundle",
+      "sha256": "e027a92b56411c6b706ae0f62f45c72dd7e5d31315d42060fcc357ca7006ddd6"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c270/00/cover_hd_8b984a5971cb8215842d32441fdb4829.bundle",
+      "sha256": "a6594bf5a7849f4eb8ace30b00ca57efda79f30cf02dd5eef29386dcf985b087"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c019/00/aim_hd_38d91d04e444fdc79c4bb8c6de4a1d5c.bundle",
+      "sha256": "f737b90afcbb1557f6640a1593975008764025a2a06655fa294367b4cff353ec"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c019/00/cover_hd_b2f628986667bf0f580ad6725b167204.bundle",
+      "sha256": "98b76759fe08ffc2ecdaa36f168206a2b368fee3020c5f6970ddc981f3eeb205"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c271/00/aim_hd_c06f96f78043608eb40f4512b72480ce.bundle",
+      "sha256": "7217efb4cdc63a9b551e1bac8d90365863340f0d8b8ebbb39b7d6a68d195ac4c"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c271/00/cover_hd_adb457c240ec9dfeef25bc708db4f87b.bundle",
+      "sha256": "2478d4291692600b7c6d8a534e4c9f6cd453947f36bb542c4ce6e6a423d7653a"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c352/00/aim_hd_6eaac167275e132bb1eb29435201b520.bundle",
+      "sha256": "29e5737249ac196de890d87d285cc18eb20e22c6ccb08e7cbc69e8c98289caf2"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c352/00/cover_hd_7d7e3020af3bf2e2c633158c8a8be43d.bundle",
+      "sha256": "b9d2990c8da79a01001f082badf9fd4e0502397cc52b2f6da94e7240db7519fd"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c017/00/aim_hd_6a0563be2bc85675cba9951e7a0019d9.bundle",
+      "sha256": "726b49214beda72993aac0c0a56e8c79696d3ca946ab2f44fa32c5768d06f074"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c017/00/cover_hd_4874e1ceaa49f9e1009412d93f436f39.bundle",
+      "sha256": "48cbd74ea1d7943a4560b1b7d0d67870ceb974893c66e8a608f876049d278747"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c281/00/aim_hd_86c58528f04ecc48e7458fe77a9ac7aa.bundle",
+      "sha256": "70988a1b945bcc4979b5700fefeef1449635930c68c2c0e9e810e7ce3888aeff"
+    },
+    {
+      "key": "spinecombatcharactergroup(hd)_assets_spine/combat/c281/00/cover_hd_5a39e08cea18dce20006087a8e02b576.bundle",
+      "sha256": "6b32ff77442bc24cd1213f2e629f9e16949448403dbca289a99602f636230572"
+    }
+  ]
+}
