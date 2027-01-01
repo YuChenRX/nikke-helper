@@ -14,8 +14,8 @@
                 "RedDotClearSubMenu",
                 "RedDotClearProfilePage",
                 "RedDotClearArchives",
-                "RedDotClearCostumeGacha",
                 "RedDotClearRhythmGame",
+                "RedDotClearRaidRush",
                 "RedDotClearBlaBla",
                 "RedDotClearArcade",
                 "RedDotClearCommandCenter"
@@ -96,6 +96,9 @@
             "cases": [
                 {
                     "name": "Yes",
+                    "option": [
+                        "RedDotClearProfilePageClaimTitle"
+                    ],
                     "pipeline_override": {
                         "RedDotClearProfilePage": {
                             "enabled": true
@@ -111,6 +114,29 @@
                     }
                 }
             ]
+        },
+        "RedDotClearProfilePageClaimTitle": {
+            "type": "switch",
+            "label": "$option.RedDotClearProfilePageClaimTitle.label",
+            "cases": [
+                {
+                    "name": "Yes",
+                    "pipeline_override": {
+                        "RedDotClearClickProfileTitle": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "No",
+                    "pipeline_override": {
+                        "RedDotClearClickProfileTitle": {
+                            "enabled": false
+                        }
+                    }
+                }
+            ],
+            "default_case": "Yes"
         },
         "RedDotClearArchives": {
             "type": "switch",
@@ -134,29 +160,6 @@
                 }
             ]
         },
-        "RedDotClearCostumeGacha": {
-            "type": "switch",
-            "label": "$option.RedDotClearCostumeGacha.label",
-            "description": "$option.RedDotClearCostumeGacha.description",
-            "cases": [
-                {
-                    "name": "Yes",
-                    "pipeline_override": {
-                        "RedDotClearCostumeGacha": {
-                            "enabled": true
-                        }
-                    }
-                },
-                {
-                    "name": "No",
-                    "pipeline_override": {
-                        "RedDotClearCostumeGacha": {
-                            "enabled": false
-                        }
-                    }
-                }
-            ]
-        },
         "RedDotClearRhythmGame": {
             "type": "switch",
             "label": "$option.RedDotClearRhythmGame.label",
@@ -173,6 +176,28 @@
                     "name": "No",
                     "pipeline_override": {
                         "RedDotClearRhythmGame": {
+                            "enabled": false
+                        }
+                    }
+                }
+            ]
+        },
+        "RedDotClearRaidRush": {
+            "type": "switch",
+            "label": "$option.RedDotClearRaidRush.label",
+            "cases": [
+                {
+                    "name": "Yes",
+                    "pipeline_override": {
+                        "RedDotClearRaidRush": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "No",
+                    "pipeline_override": {
+                        "RedDotClearRaidRush": {
                             "enabled": false
                         }
                     }

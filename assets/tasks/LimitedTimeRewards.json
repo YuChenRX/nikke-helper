@@ -10,7 +10,10 @@
             ],
             "option": [
                 "LimitedTimeRewardsFreeRecruit",
-                "LimitedTimeRewardsVoltTrip"
+                "LimitedTimeRewardsCostumeGacha",
+                "LimitedTimeRewardsVoltTrip",
+                "LimitedTimeRewardsNewYearBonus",
+                "LimitedTimeRewardsRaidRush"
             ]
         }
     ],
@@ -37,6 +40,29 @@
                 }
             ]
         },
+        "LimitedTimeRewardsCostumeGacha": {
+            "type": "switch",
+            "label": "$option.LimitedTimeRewardsCostumeGacha.label",
+            "description": "$option.LimitedTimeRewardsCostumeGacha.description",
+            "cases": [
+                {
+                    "name": "Yes",
+                    "pipeline_override": {
+                        "LimitedTimeRewardsCostumeGachaMain": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "No",
+                    "pipeline_override": {
+                        "LimitedTimeRewardsCostumeGachaMain": {
+                            "enabled": false
+                        }
+                    }
+                }
+            ]
+        },
         "LimitedTimeRewardsVoltTrip": {
             "type": "switch",
             "label": "$option.LimitedTimeRewardsVoltTrip.label",
@@ -53,6 +79,52 @@
                     "name": "No",
                     "pipeline_override": {
                         "LimitedTimeRewardsVoltTripMain": {
+                            "enabled": false
+                        }
+                    }
+                }
+            ],
+            "default_case": "No"
+        },
+        "LimitedTimeRewardsNewYearBonus": {
+            "type": "switch",
+            "label": "$option.LimitedTimeRewardsNewYearBonus.label",
+            "cases": [
+                {
+                    "name": "Yes",
+                    "pipeline_override": {
+                        "LimitedTimeRewardsNewYearBonusMain": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "No",
+                    "pipeline_override": {
+                        "LimitedTimeRewardsNewYearBonusMain": {
+                            "enabled": false
+                        }
+                    }
+                }
+            ],
+            "default_case": "No"
+        },
+        "LimitedTimeRewardsRaidRush": {
+            "type": "switch",
+            "label": "$option.LimitedTimeRewardsRaidRush.label",
+            "cases": [
+                {
+                    "name": "Yes",
+                    "pipeline_override": {
+                        "LimitedTimeRewardsRaidRushMain": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "No",
+                    "pipeline_override": {
+                        "LimitedTimeRewardsRaidRushMain": {
                             "enabled": false
                         }
                     }
