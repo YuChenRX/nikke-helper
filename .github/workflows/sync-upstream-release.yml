@@ -2,8 +2,14 @@ name: sync upstream release
 
 on:
   schedule:
-    - cron: "17 * * * *"
+    # GitHub 托管计划任务会被排队丢弃：单点每小时的触发曾连续 4 次未执行。
+    # 每 15 分钟尝试一次，无上游变更时合并立即返回 Already up to date，成本很低。
+    - cron: "*/15 * * * *"
   workflow_dispatch:
+
+concurrency:
+  group: sync-upstream
+  cancel-in-progress: false
 
 permissions:
   contents: write
