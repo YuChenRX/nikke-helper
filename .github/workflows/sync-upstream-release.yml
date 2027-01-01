@@ -103,6 +103,8 @@ jobs:
               echo "  已采用上游版本并追加 fork 段落：AGENTS.md"
             fi
 
+            # 先把删除/修改冲突收敛为普通索引项，否则 restore 会拒绝恢复本仓库已删除的文件。
+            git add -A -- .github/workflows/
             git restore --source="$before" --staged --worktree -- .github/workflows/
             if [ -f tools/apply_fork_overrides.py ]; then
               python tools/apply_fork_overrides.py
