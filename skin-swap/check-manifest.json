@@ -97,9 +97,9 @@
       "skin": "01",
       "role": "standing_hd",
       "group": "dp",
-      "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c019/00_hd_16332f0bfd38e10e49e017f51bbf3ea0.bundle",
-      "sha256": "096719e7d30b5880dd81b0fe9dbccc35c77bd433956da9f6ce18531d0c316877",
-      "source": "work/research/c019_crash_rebuild/hierarchy/layout/applied.json"
+      "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c019/00_hd_fcdf2a48d86db76a0f26fa775f8812bd.bundle",
+      "sha256": "e17383ad4df3acd9a5a42aca07ddfa8a496053990f76e273414a9251413c1bc1",
+      "source": "work/research/jan_standing/install/applied.json"
     },
     {
       "character": "c162",
@@ -148,8 +148,8 @@
       "role": "standing_hd",
       "group": "dp",
       "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c162/00_hd_6cde93bb1cbfed1db6b31ae3fff8378a.bundle",
-      "sha256": "78ce587d2433ec9bd2c6c3a1315d8e80d4b35b53cd75b85720875eab44646b58",
-      "source": "work/research/c162_paid_rebuild/layout/applied.json"
+      "sha256": "826245d20bc2436113c3c3060f94956323ee43fdba71c5b54a3dcb17eb84a45b",
+      "source": "work/research/jan_standing/install/applied.json"
     },
     {
       "character": "c222",
@@ -198,8 +198,8 @@
       "role": "standing_hd",
       "group": "dp",
       "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c222/00_hd_c3a77d851ed01d12fd2f11cc2123bc33.bundle",
-      "sha256": "58f7283a7692ca48de130b89c01955a6e25798fbeaa62f4f1153c1899a579d0e",
-      "source": "work/research/external_roles/c222/standing_hd/sda_fix/applied.json"
+      "sha256": "f01443339707c110f1a9b3d80ecdc5dfbf2dcd65d66e32f250afc5ff720cae24",
+      "source": "work/research/jan_standing/install/applied.json"
     },
     {
       "character": "c223",
@@ -318,8 +318,8 @@
       "role": "standing_hd",
       "group": "dp",
       "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c225/00_hd_b859cc94f1f261fe9aa79f5196ab690a.bundle",
-      "sha256": "f371eb2707bd199d58e7050cf79a536e70ae81938e18e2702ed3dc4b5e20c486",
-      "source": "work/research/external_roles/c225/standing_hd/sda_fix/applied.json"
+      "sha256": "d0135bdf669070fb38507e147ee5846b798dac0cdd0b243c65599385668b4fc9",
+      "source": "work/research/jan_standing/install/applied.json"
     },
     {
       "character": "c262",
@@ -367,9 +367,9 @@
       "skin": "01",
       "role": "standing_hd",
       "group": "dp",
-      "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c262/00_hd_5a98ac41404d1a062cc0ad7caef77d7e.bundle",
-      "sha256": "5d7403b86c8b7551ab6eaf36783245f777490382fd0cccde53b8cf328cff47fc",
-      "source": "work/research/external_roles/c262/standing_hd/sda_fix/applied.json"
+      "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c262/00_hd_4fdc27f162bc0a4e451ca1fa6be15150.bundle",
+      "sha256": "ee2c8b33802503fee32586e5cdccaebba70ef56c6297a4baefe8cfa91b2c9700",
+      "source": "work/research/jan_standing/install/applied.json"
     },
     {
       "character": "c270",
@@ -418,8 +418,8 @@
       "role": "standing_hd",
       "group": "dp",
       "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c270/00_hd_65bd449fa97f434ac9c49d7d2b502b1f.bundle",
-      "sha256": "3e49a5a0e43cf53a295b6954cf079004716b05ea0d4a7519669bb12f38a9f765",
-      "source": "work/research/external_roles/c270/standing_hd/sda_fix/applied.json"
+      "sha256": "84751a9a3b3ea7736c35d38ba7d7578e396b6bc00bdf46f5a4a31cc3f54996de",
+      "source": "work/research/jan_standing/install/applied.json"
     },
     {
       "character": "c271",
@@ -468,8 +468,8 @@
       "role": "standing_hd",
       "group": "dp",
       "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c271/00_hd_0ef08b86853e2cef6a72c486a6fb16dd.bundle",
-      "sha256": "9a343b1f8e5c8ed7298d2bb71a38ce6a1c0cfbe113a1abd7a446da744c3c837a",
-      "source": "work/research/c271_paid_final/layout/applied.json"
+      "sha256": "bfdeae847c0c6a72f339742d35df161b21eb646634b0b918d48617c264cc19d7",
+      "source": "work/research/jan_standing/install/applied.json"
     },
     {
       "character": "c281",
@@ -518,8 +518,8 @@
       "role": "standing_hd",
       "group": "dp",
       "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c281/00_hd_8cc867373d7e66906974e5c245aa8fdd.bundle",
-      "sha256": "d77a0a3d8b97f7fd34f4e69b35f93c363f1984728a0c26fa13d927ca2355508a",
-      "source": "work/research/c281_paid_standing/layout/applied.json"
+      "sha256": "fdb75112173e392c52b719fe00e574bd3f4c1e8a731662b852b3a9688d36931c",
+      "source": "work/research/jan_standing/install/applied.json"
     },
     {
       "character": "c321",
@@ -568,8 +568,8 @@
       "role": "standing_hd",
       "group": "dp",
       "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c321/00_hd_c9ddc9950a58adc8bb3576e3d3fbb031.bundle",
-      "sha256": "ce348e4b77bcd08699d1b88121e1c340bc04f0ded0b1e7b78f60429a79b5fae0",
-      "source": "work/research/external_roles/c321/standing_hd/sda_fix/applied.json"
+      "sha256": "b5fc0a191305e17b4eca78dac7c46c23cf316b87f1c46f3d90cb77aa08e2780b",
+      "source": "work/research/jan_standing/install/applied.json"
     },
     {
       "character": "c330",
@@ -617,9 +617,9 @@
       "skin": "01",
       "role": "standing_hd",
       "group": "dp",
-      "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c330/00_hd_85c2521c03d35b576ff8d7a46119ff15.bundle",
-      "sha256": "62dad5921750a274c8b8c2cd789a2f1bc51285831eb0ca19913266fe30b4b091",
-      "source": "work/research/c330_paid_standing/layout/applied.json"
+      "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c330/00_hd_f07a3a3bea6e5514f922f39fafc790fa.bundle",
+      "sha256": "c66696117839e837483a22b1bb5be61358b5085fe363f1d4af54cc4e8743b142",
+      "source": "work/research/jan_standing/install/applied.json"
     },
     {
       "character": "c352",
@@ -668,8 +668,8 @@
       "role": "standing_hd",
       "group": "dp",
       "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c352/00_hd_feabdd4d99ce76e08dc2454b8a318200.bundle",
-      "sha256": "419c7e94b0dc61848c534504815df22a69345e4978b06d02fb81f6a676e1c1d7",
-      "source": "work/research/external_roles/c352/standing_hd/sda_fix/applied.json"
+      "sha256": "4e5f98c72e0bd436d0005cf82352d9dd2276b7818ec61b64e390f82ca2f82972",
+      "source": "work/research/jan_standing/install/applied.json"
     },
     {
       "character": "c354",
@@ -718,8 +718,8 @@
       "role": "standing_hd",
       "group": "dp",
       "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c354/00_hd_c6fdf1746bfbaa8bb26a696da229b148.bundle",
-      "sha256": "bfb3752cdf5151eaf275ea4838a725b05dc747beef747f224d3ad98288bcc718",
-      "source": "work/research/external_roles/c354/standing_hd/sda_fix/applied.json"
+      "sha256": "c796fac28c2e8ca7f4502fdb0170ab8448d75185922ec6270e40e5184a8ec4b2",
+      "source": "work/research/jan_standing/install/applied.json"
     },
     {
       "character": "c511",
@@ -778,8 +778,8 @@
       "role": "standing_hd",
       "group": "dp",
       "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c511/00_hd_431741c2cc88d5abb3fc6bec05a302ca.bundle",
-      "sha256": "8918814443fbbe33752990d46b26109519e942ae2adab4a82ae24d4af5798999",
-      "source": "work/research/external_roles/c511/standing_hd/sda_fix/applied.json"
+      "sha256": "4458f071b3393ba27dc528e2619a464e67c55a1fcd60cbb6184828a996135dc4",
+      "source": "work/research/jan_standing/install/applied.json"
     },
     {
       "character": "c513",
@@ -828,8 +828,8 @@
       "role": "standing_hd",
       "group": "dp",
       "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c513/00_hd_8eb12d0f5fddcd84174c190dcbe2d7f8.bundle",
-      "sha256": "032bb505e9bd31f2d484554f33f99a086d799b95b16b2432b9f05282d6de02d0",
-      "source": "work/research/external_roles/c513/standing_hd/sda_fix/applied.json"
+      "sha256": "20f466961578e73cd88ac8fa64a6019b69ec506981040948f284ce3ecd17a537",
+      "source": "work/research/jan_standing/install/applied.json"
     }
   ]
 }

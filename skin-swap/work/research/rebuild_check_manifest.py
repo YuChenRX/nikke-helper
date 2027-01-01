@@ -39,13 +39,15 @@ for path in sorted(evidence_paths):
         char, role = 'c271', 'combat_' + parts[1] + '_hd'
     elif parts[:2] == ('c270_cover_recovery', 'single_block'):
         char, role = 'c270', 'combat_cover_hd'
-    elif parts[:2] in (('combat_single_block_trial', 'install'), ('jan_combat', 'layout'), ('jan_combat', 'install')):
+    elif parts[:2] in (('combat_single_block_trial', 'install'), ('jan_combat', 'layout'), ('jan_combat', 'install'), ('jan_standing', 'install')):
         for bundle in data['bundles']:
             key = bundle['key']
-            char = key.split('/combat/', 1)[1].split('/', 1)[0]
+            char = (key.split('/combat/', 1)[1] if '/combat/' in key else key.split('/standing/', 1)[1]).split('/', 1)[0]
             if char not in names:
                 continue
             role = 'combat_aim_hd' if '/aim_hd_' in key else 'combat_cover_hd'
+            if '/standing/' in key:
+                role = 'standing_action' if '/00_action_' in key else 'standing_hd'
             entry = dict(character=char, name=names[char], skin=SKIN[char], role=role,
                          group='dp', bundle_key=key, sha256=bundle['sha256'], source=relative.as_posix())
             recorded_at = path.stat().st_mtime
