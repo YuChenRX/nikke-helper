@@ -58,25 +58,21 @@ def patch_workflow(path: Path) -> bool:
 PACKAGING = """      - name: Prepare release assets
         shell: bash
         run: |
-          # fork: 统一产出单个桌面包，兼容下载产物的平铺/子目录两种布局
+          # fork: 只去除产物外层目录，保留安装目录结构
           set -euo pipefail
           tag="${{ needs.meta.outputs.tag }}"
-          work="$(mktemp -d)"
-          shopt -s nullglob
-          for entry in assets/*; do
-            if [ -d "$entry" ]; then cp -a "$entry/." "$work/"; else cp -a "$entry" "$work/"; fi
+          root=assets
+          if [[ ! -f "$root/interface.json" ]]; then root="assets/MDA-win-x86_64-$tag"; fi
+          for file in interface.json MDA.exe agent/go-service.exe maafw/MaaFramework.dll tasks/EnterHall.json resource/model/ocr/README.md locales/interface/zh_cn.json; do
+            test -s "$root/$file" || { echo "::error::缺少 $file"; exit 1; }
           done
-          rm -rf assets
-          mkdir -p assets
-          (cd "$work" && zip -qr "$GITHUB_WORKSPACE/assets/MDA-win-x86_64-$tag.zip" .)
-          rm -rf "$work"
-          ls -la assets
+          (cd "$root" && zip -qr "$GITHUB_WORKSPACE/MDA-win-x86_64-$tag.zip" .)
 """
 
 
 def patch_packaging(path: Path) -> bool:
     text = path.read_text(encoding="utf-8")
-    if "# fork: 统一产出单个桌面包" in text:
+    if "# fork: 只去除产物外层目录" in text:
         return False
     lines = text.splitlines(keepends=True)
     start = next((i for i, line in enumerate(lines) if line.startswith("      - name: Prepare release assets")), None)
@@ -84,7 +80,7 @@ def patch_packaging(path: Path) -> bool:
         return False
     end = next((i for i in range(start + 1, len(lines)) if lines[i].startswith("      - ")), len(lines))
     lines[start:end] = [PACKAGING]
-    path.write_text("".join(lines), encoding="utf-8")
+    path.write_text("".join(lines).replace('files: assets/*', 'files: MDA-win-x86_64-*.zip'), encoding="utf-8")
     return True
 
 

@@ -308,22 +308,18 @@ jobs:
       - name: Prepare release assets
         shell: bash
         run: |
-          # fork: 统一产出单个桌面包，兼容下载产物的平铺/子目录两种布局
+          # fork: 只去除产物外层目录，保留安装目录结构
           set -euo pipefail
           tag="${{ needs.meta.outputs.tag }}"
-          work="$(mktemp -d)"
-          shopt -s nullglob
-          for entry in assets/*; do
-            if [ -d "$entry" ]; then cp -a "$entry/." "$work/"; else cp -a "$entry" "$work/"; fi
+          root=assets
+          if [[ ! -f "$root/interface.json" ]]; then root="assets/MDA-win-x86_64-$tag"; fi
+          for file in interface.json MDA.exe agent/go-service.exe maafw/MaaFramework.dll tasks/EnterHall.json resource/model/ocr/README.md locales/interface/zh_cn.json; do
+            test -s "$root/$file" || { echo "::error::缺少 $file"; exit 1; }
           done
-          rm -rf assets
-          mkdir -p assets
-          (cd "$work" && zip -qr "$GITHUB_WORKSPACE/assets/MDA-win-x86_64-$tag.zip" .)
-          rm -rf "$work"
-          ls -la assets
+          (cd "$root" && zip -qr "$GITHUB_WORKSPACE/MDA-win-x86_64-$tag.zip" .)
       - uses: softprops/action-gh-release@v2
         with:
-          files: assets/*
+          files: MDA-win-x86_64-*.zip
           tag_name: ${{ needs.meta.outputs.tag }}
           body: ${{ needs.changelog.outputs.release_body }}
           draft: false
