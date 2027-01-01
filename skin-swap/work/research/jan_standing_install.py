@@ -22,6 +22,11 @@ with (PATCH/'dp/chunk/store.cdb').open('rb') as f:
   assert b''.join(decoded)==cand,(r['character'],part)
   report['streams'][str(w/r['stream'])]=sha((w/r['stream']).read_bytes())
   report['bundles'].append(dict(key=r['key'],candidate=str(sp/f'standing_{part}_fixed_layout.bundle'),candidate_sha256=sha(cand),plan=slots,source_sha256=sha(b''.join(current))))
+data=Path('E:/game/nikke/NIKKE/game/NIKKE_Data')
+for src,digest in report['streams'].items():
+ dest=data/Path(src).name
+ if dest.exists():assert sha(dest.read_bytes())==digest
+ else:__import__('shutil').copy2(src,dest);assert sha(dest.read_bytes())==digest
 out=root/'install';out.mkdir(exist_ok=True);assert not (out/'applied.json').exists();(out/'report.json').write_text(json.dumps(report,indent=2));print(len(report['bundles']),len(report['streams']),len(report['before']))
 cmd=[sys.executable,'-X','utf8','-m','work.research.apply_c223_hd_joint','--folder',str(out),'--operation','jan_standing_fixed']+sys.argv[1:]
 subprocess.run(cmd,check=True)
