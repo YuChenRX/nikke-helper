@@ -1,9 +1,9 @@
 {
-  "group": "core",
-  "planned": 26,
-  "restorable": 26,
-  "bytes": 537927,
-  "missing_in_idx": [],
-  "drifted": [],
-  "skipped": []
+    "group": "core",
+    "planned": 26,
+    "restorable": 26,
+    "bytes": 537927,
+    "missing_in_idx": [],
+    "drifted": [],
+    "skipped": []
 }
