@@ -1,835 +1,835 @@
 {
-  "scope": "当前已投放项（按最新一次写入的 applied.json 重建）",
-  "targets": [
-    {
-      "character": "c017",
-      "name": "阿尼斯：星光",
-      "skin": "01",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c017/00/aim_hd_6a0563be2bc85675cba9951e7a0019d9.bundle",
-      "sha256": "726b49214beda72993aac0c0a56e8c79696d3ca946ab2f44fa32c5768d06f074",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c017",
-      "name": "阿尼斯：星光",
-      "skin": "01",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c017/00/cover_hd_4874e1ceaa49f9e1009412d93f436f39.bundle",
-      "sha256": "48cbd74ea1d7943a4560b1b7d0d67870ceb974893c66e8a608f876049d278747",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c017",
-      "name": "阿尼斯：星光",
-      "skin": "01",
-      "role": "icon-full_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-full(hd)_assets_c017_00_3bfb928f817bdfbb783d4872533e1a7c.bundle",
-      "sha256": "15f4c6b419269245b83f84cb6c9e6ab2c7ba1df53eb97508df62e67ea90bef67",
-      "source": "work/research/lobby_jan_icons/c017/icon-full_hd/applied.json"
-    },
-    {
-      "character": "c017",
-      "name": "阿尼斯：星光",
-      "skin": "01",
-      "role": "icon-mini_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-mi(hd)_assets_mi_c017_00_s_fb118856072006d1785a5d211f310c32.bundle",
-      "sha256": "357e660e5699f8ecca227f3a8820737d14617d5fe949c56433ec18d6f25e5bcf",
-      "source": "work/research/lobby_jan_icons/c017/icon-mini_hd/applied.json"
-    },
-    {
-      "character": "c019",
-      "name": "玛丽安女王（Marian: Queen）",
-      "skin": "01",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c019/00/aim_hd_38d91d04e444fdc79c4bb8c6de4a1d5c.bundle",
-      "sha256": "f737b90afcbb1557f6640a1593975008764025a2a06655fa294367b4cff353ec",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c019",
-      "name": "玛丽安女王（Marian: Queen）",
-      "skin": "01",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c019/00/cover_hd_b2f628986667bf0f580ad6725b167204.bundle",
-      "sha256": "98b76759fe08ffc2ecdaa36f168206a2b368fee3020c5f6970ddc981f3eeb205",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c019",
-      "name": "玛丽安女王（Marian: Queen）",
-      "skin": "01",
-      "role": "icon-full_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-full(hd)_assets_c019_00_69df64fab9d58b372cff8a79b211eff6.bundle",
-      "sha256": "123bb953a26c51f971f34163202a3c7fc5726d0c53b74831add5bdc15976427e",
-      "source": "work/research/lobby_jan_icons/c019/icon-full_hd/applied.json"
-    },
-    {
-      "character": "c019",
-      "name": "玛丽安女王（Marian: Queen）",
-      "skin": "01",
-      "role": "icon-mini_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-mi(hd)_assets_mi_c019_00_s_e4a28598bcbbefe6388340d0ff8d443b.bundle",
-      "sha256": "466f8c1dc398b7c023cc48b1d9623680353434ba8b0cf4e78d9fe1f6991571b9",
-      "source": "work/research/lobby_jan_icons/c019/icon-mini_hd/applied.json"
-    },
-    {
-      "character": "c019",
-      "name": "玛丽安女王（Marian: Queen）",
-      "skin": "01",
-      "role": "standing_action",
-      "group": "dp",
-      "bundle_key": "spinestandingprefabgroup(hd)_assets_spine/standing/c019/00_action_d29ad21e6827cd48e9065890f884a842.bundle",
-      "sha256": "f9162fb9a3eeb544b9e7002a09fb11f922151ee263fa1c32cd013aa9ff0b4447",
-      "source": "work/research/c019_crash_rebuild/hierarchy/layout/applied.json"
-    },
-    {
-      "character": "c019",
-      "name": "玛丽安女王（Marian: Queen）",
-      "skin": "01",
-      "role": "standing_hd",
-      "group": "dp",
-      "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c019/00_hd_fcdf2a48d86db76a0f26fa775f8812bd.bundle",
-      "sha256": "e17383ad4df3acd9a5a42aca07ddfa8a496053990f76e273414a9251413c1bc1",
-      "source": "work/research/jan_standing/install/applied.json"
-    },
-    {
-      "character": "c162",
-      "name": "米哈拉：羁绊锁链",
-      "skin": "01",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c162/00/aim_hd_f4d6de1ce6b1458b82c9d83a19d5cdb5.bundle",
-      "sha256": "51663c884136d7bc11508ddc33b43736ae47bde252814f96fad5f0f38e97e291",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c162",
-      "name": "米哈拉：羁绊锁链",
-      "skin": "01",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c162/00/cover_hd_8ffd46c0831fac0480f9f04b4a60d86c.bundle",
-      "sha256": "9dbaa13cbbf0165471dcfc14ed0f04139944ab69c34d499fd44309e72a8ddded",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c162",
-      "name": "米哈拉：羁绊锁链",
-      "skin": "01",
-      "role": "icon-full_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-full(hd)_assets_c162_00_d989420e9d07bc92351262b133da8488.bundle",
-      "sha256": "f41afe47329a1798aed3ac088bff33a911b89a7a99cb4a61032f645d54b1adca",
-      "source": "work/research/lobby_jan_icons/c162/icon-full_hd/applied.json"
-    },
-    {
-      "character": "c162",
-      "name": "米哈拉：羁绊锁链",
-      "skin": "01",
-      "role": "icon-mini_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-mi(hd)_assets_mi_c162_00_s_634fee113b19ef7c81c6b530221e6aa2.bundle",
-      "sha256": "5b7527489fe30e445feed11e6acc2591009b547c89b945c70232859e24522e80",
-      "source": "work/research/lobby_jan_icons/c162/icon-mini_hd/applied.json"
-    },
-    {
-      "character": "c162",
-      "name": "米哈拉：羁绊锁链",
-      "skin": "01",
-      "role": "standing_hd",
-      "group": "dp",
-      "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c162/00_hd_6cde93bb1cbfed1db6b31ae3fff8378a.bundle",
-      "sha256": "826245d20bc2436113c3c3060f94956323ee43fdba71c5b54a3dcb17eb84a45b",
-      "source": "work/research/jan_standing/install/applied.json"
-    },
-    {
-      "character": "c222",
-      "name": "红莲",
-      "skin": "01",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c222/00/aim_hd_39338238d766e4abf7d1e24cfd85d67e.bundle",
-      "sha256": "ac2cbf6ef54c34c95178e34754da3b93eb7e12d9d3b2971cb169144fafa3ab24",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c222",
-      "name": "红莲",
-      "skin": "01",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c222/00/cover_hd_e0654f92704fc6692d026334a7e23029.bundle",
-      "sha256": "b01b3d1563b887d112046574ebcf79c083f1875bf13e2d6514129a3696278799",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c222",
-      "name": "红莲",
-      "skin": "01",
-      "role": "icon-full_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-full(hd)_assets_c222_00_da6286d2c794e30fd56299e331e846e6.bundle",
-      "sha256": "31a01f84abe05aa186ecdf4a0e0a38734fd1b297b4213b321cd2c2e77c5aa5d8",
-      "source": "work/research/lobby_jan_icons/c222/icon-full_hd/applied.json"
-    },
-    {
-      "character": "c222",
-      "name": "红莲",
-      "skin": "01",
-      "role": "icon-mini_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-mi(hd)_assets_mi_c222_00_s_229d2eb6fdf2d726ca11a37e7cb9fcaf.bundle",
-      "sha256": "9cff7ec1008f19627de4e16368e500e83069ae70dba8548d18ece8c801dbe682",
-      "source": "work/research/lobby_jan_icons/c222/icon-mini_hd/applied.json"
-    },
-    {
-      "character": "c222",
-      "name": "红莲",
-      "skin": "01",
-      "role": "standing_hd",
-      "group": "dp",
-      "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c222/00_hd_c3a77d851ed01d12fd2f11cc2123bc33.bundle",
-      "sha256": "f01443339707c110f1a9b3d80ecdc5dfbf2dcd65d66e32f250afc5ff720cae24",
-      "source": "work/research/jan_standing/install/applied.json"
-    },
-    {
-      "character": "c223",
-      "name": "娜由塔",
-      "skin": "01",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c223/00/aim_hd_b4f5e7392fc5167a8adf8551b93ee2af.bundle",
-      "sha256": "3fffc3733267b26f968456f4b61b9b700f4d1bb4372ddc77c3f1f2b7aeee8e1d",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c223",
-      "name": "娜由塔",
-      "skin": "01",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c223/00/cover_hd_13c9462890a6b916c3a70f31c92a1e52.bundle",
-      "sha256": "92c7ee31c11a9d71048a0dc084a07e4570e9000752d7939904bda4323239228a",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c223",
-      "name": "娜由塔",
-      "skin": "01",
-      "role": "icon-full_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-full(hd)_assets_c223_00_dae3961b06d8c148a56b1f69448f7bfc.bundle",
-      "sha256": "414fbc8783fab62cbe9b4d8041588f7b8f5b353383732dd38a9268889464088d",
-      "source": "work/research/lobby_jan_icons/c223/icon-full_hd/applied.json"
-    },
-    {
-      "character": "c223",
-      "name": "娜由塔",
-      "skin": "01",
-      "role": "icon-mini_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-mi(hd)_assets_mi_c223_00_s_3f100a4857e2c3f84b4ee02c95e1b98a.bundle",
-      "sha256": "7349df25a7f029c5ff448555dc9d829631163fb44baa6e4e9bdb957bf8a1997d",
-      "source": "work/research/lobby_jan_icons/c223/icon-mini_hd/applied.json"
-    },
-    {
-      "character": "c223",
-      "name": "娜由塔",
-      "skin": "01",
-      "role": "standing_action",
-      "group": "dp",
-      "bundle_key": "spinestandingprefabgroup(hd)_assets_spine/standing/c223/00_action_1a15ae6da8f8718cfd557abe21082b2d.bundle",
-      "sha256": "8ea5ae1cefeff2287c9da3ff29a42c10bee10db05a6e755332c95a2521ed7818",
-      "source": "work/post-update-standing-sources/c223/joint_layout/layout/applied.json"
-    },
-    {
-      "character": "c223",
-      "name": "娜由塔",
-      "skin": "01",
-      "role": "standing_hd",
-      "group": "dp",
-      "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c223/00_hd_713490ddd2c786329dcdd9fc2b081298.bundle",
-      "sha256": "12d73fc8459ffbb8f04da3468f9eccb0d740336012f1fc006eb062a2f5fb9ccd",
-      "source": "work/post-update-standing-sources/c223/joint_layout/layout/applied.json"
-    },
-    {
-      "character": "c225",
-      "name": "红莲：暗影",
-      "skin": "01",
-      "role": "burst",
-      "group": "core",
-      "bundle_key": "spotskillcutscene_assets_c225_00_cut_scene_fa9bbf5afb6a74cfadcc268a537715b2.bundle",
-      "sha256": "b5a68f59a74cea5aca76067b2fefb48017c9a385b4e6025b9b57a99bc1cc4d3d",
-      "source": "work/research/burst_c225/rebuild/applied.json"
-    },
-    {
-      "character": "c225",
-      "name": "红莲：暗影",
-      "skin": "01",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c225/00/aim_hd_390351353c6588f98c8a6dd0af426003.bundle",
-      "sha256": "e6fed65146c241399f8d995948982f298baf9516a02d52a477190f87a0d20945",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c225",
-      "name": "红莲：暗影",
-      "skin": "01",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c225/00/cover_hd_b761106fe99ca807f2878d988b65fac3.bundle",
-      "sha256": "ef2d8cdf918bd7680584ee7b2ba9b5e5334cbcbf8cd3b58e258e43f119371751",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c225",
-      "name": "红莲：暗影",
-      "skin": "01",
-      "role": "icon-full_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-full(hd)_assets_c225_00_135096d10b2ea0de41c1e82630ea5356.bundle",
-      "sha256": "6fdda021604013a16a997f4a64b33bebbb551b2286ff92fe2bb9e689141dfe05",
-      "source": "work/research/lobby_jan_icons/c225/icon-full_hd/applied.json"
-    },
-    {
-      "character": "c225",
-      "name": "红莲：暗影",
-      "skin": "01",
-      "role": "icon-mini_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-mi(hd)_assets_mi_c225_00_s_e58500bed54680d6546a1361eab95e6b.bundle",
-      "sha256": "8cc4a1032796f05a9fa347e3c2a0f8ed391313d9cc6f7652c7d203aa91a4782a",
-      "source": "work/research/lobby_jan_icons/c225/icon-mini_hd/applied.json"
-    },
-    {
-      "character": "c225",
-      "name": "红莲：暗影",
-      "skin": "01",
-      "role": "standing_hd",
-      "group": "dp",
-      "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c225/00_hd_b859cc94f1f261fe9aa79f5196ab690a.bundle",
-      "sha256": "d0135bdf669070fb38507e147ee5846b798dac0cdd0b243c65599385668b4fc9",
-      "source": "work/research/jan_standing/install/applied.json"
-    },
-    {
-      "character": "c262",
-      "name": "莉芙拉利奥",
-      "skin": "01",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c262/00/aim_hd_6b931e6571bd73bd4fdd98a3d65699f6.bundle",
-      "sha256": "12945b143a73b3a9164189016763483a138de1f7e96e8376a73fc5c255838093",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c262",
-      "name": "莉芙拉利奥",
-      "skin": "01",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c262/00/cover_hd_eca0e1d5634f58dc5cf3bd5100c20218.bundle",
-      "sha256": "b81572eb4be6d6e604ff19a7415d7097bb3ec46375df71691898caa565cf29c9",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c262",
-      "name": "莉芙拉利奥",
-      "skin": "01",
-      "role": "icon-full_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-full(hd)_assets_c262_00_f28c204fb9f96ae90cff12416b93609e.bundle",
-      "sha256": "f1dd82d8a612490970742f6cbfaa9990b095e7236462e789c028806c2f785206",
-      "source": "work/research/lobby_jan_icons/c262/icon-full_hd/applied.json"
-    },
-    {
-      "character": "c262",
-      "name": "莉芙拉利奥",
-      "skin": "01",
-      "role": "icon-mini_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-mi(hd)_assets_mi_c262_00_s_9c5959a9d9bceb71f18aad8b31c699ed.bundle",
-      "sha256": "6618f37f1417e9fe9a45269c3de7cc7617a71ade9918cc7ff707d5b92562bc1c",
-      "source": "work/research/lobby_jan_icons/c262/icon-mini_hd/applied.json"
-    },
-    {
-      "character": "c262",
-      "name": "莉芙拉利奥",
-      "skin": "01",
-      "role": "standing_hd",
-      "group": "dp",
-      "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c262/00_hd_4fdc27f162bc0a4e451ca1fa6be15150.bundle",
-      "sha256": "ee2c8b33802503fee32586e5cdccaebba70ef56c6297a4baefe8cfa91b2c9700",
-      "source": "work/research/jan_standing/install/applied.json"
-    },
-    {
-      "character": "c270",
-      "name": "白兔（Blanc）",
-      "skin": "03",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c270/00/aim_hd_5a1cdec22fa9490fb2ecadb2960cb642.bundle",
-      "sha256": "e027a92b56411c6b706ae0f62f45c72dd7e5d31315d42060fcc357ca7006ddd6",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c270",
-      "name": "白兔（Blanc）",
-      "skin": "03",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c270/00/cover_hd_8b984a5971cb8215842d32441fdb4829.bundle",
-      "sha256": "a6594bf5a7849f4eb8ace30b00ca57efda79f30cf02dd5eef29386dcf985b087",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c270",
-      "name": "白兔（Blanc）",
-      "skin": "03",
-      "role": "icon-full_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-full(hd)_assets_c270_00_2e5f3d5b1f877f32cf9615f0268a42f9.bundle",
-      "sha256": "054051aa601c9084be893fb37d2da22548d019e9dea49a45329c32840fac156e",
-      "source": "work/research/lobby_jan_icons/c270/icon-full_hd/applied.json"
-    },
-    {
-      "character": "c270",
-      "name": "白兔（Blanc）",
-      "skin": "03",
-      "role": "icon-mini_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-mi(hd)_assets_mi_c270_00_s_25afdbbcd32089f487f81afd7cd75156.bundle",
-      "sha256": "ba403201620713148d6f7351e16367b69b8f2e3eb258806f216dad0f26e98a4f",
-      "source": "work/research/lobby_jan_icons/c270/icon-mini_hd/applied.json"
-    },
-    {
-      "character": "c270",
-      "name": "白兔（Blanc）",
-      "skin": "03",
-      "role": "standing_hd",
-      "group": "dp",
-      "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c270/00_hd_65bd449fa97f434ac9c49d7d2b502b1f.bundle",
-      "sha256": "84751a9a3b3ea7736c35d38ba7d7578e396b6bc00bdf46f5a4a31cc3f54996de",
-      "source": "work/research/jan_standing/install/applied.json"
-    },
-    {
-      "character": "c271",
-      "name": "黑兔（Noir）",
-      "skin": "01",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c271/00/aim_hd_c06f96f78043608eb40f4512b72480ce.bundle",
-      "sha256": "7217efb4cdc63a9b551e1bac8d90365863340f0d8b8ebbb39b7d6a68d195ac4c",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c271",
-      "name": "黑兔（Noir）",
-      "skin": "01",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c271/00/cover_hd_adb457c240ec9dfeef25bc708db4f87b.bundle",
-      "sha256": "2478d4291692600b7c6d8a534e4c9f6cd453947f36bb542c4ce6e6a423d7653a",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c271",
-      "name": "黑兔（Noir）",
-      "skin": "01",
-      "role": "icon-full_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-full(hd)_assets_c271_00_531c6a9f4036d89d99dce58c79d44c59.bundle",
-      "sha256": "fcba51fc3bdadde59285d825a8c4c2c15b15cb9a497cdbb8dfad2a66096b6d0c",
-      "source": "work/research/lobby_jan_icons/c271/icon-full_hd/applied.json"
-    },
-    {
-      "character": "c271",
-      "name": "黑兔（Noir）",
-      "skin": "01",
-      "role": "icon-mini_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-mi(hd)_assets_mi_c271_00_s_d466136068dcae94e5aca35417919b76.bundle",
-      "sha256": "f6163ec52ac503f180fff22a7ce581dd4c92139e0b408f5b3a567e57a2db0dbd",
-      "source": "work/research/lobby_jan_icons/c271/icon-mini_hd/applied.json"
-    },
-    {
-      "character": "c271",
-      "name": "黑兔（Noir）",
-      "skin": "01",
-      "role": "standing_hd",
-      "group": "dp",
-      "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c271/00_hd_0ef08b86853e2cef6a72c486a6fb16dd.bundle",
-      "sha256": "bfdeae847c0c6a72f339742d35df161b21eb646634b0b918d48617c264cc19d7",
-      "source": "work/research/jan_standing/install/applied.json"
-    },
-    {
-      "character": "c281",
-      "name": "牡丹：百花之王",
-      "skin": "02",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c281/00/aim_hd_86c58528f04ecc48e7458fe77a9ac7aa.bundle",
-      "sha256": "70988a1b945bcc4979b5700fefeef1449635930c68c2c0e9e810e7ce3888aeff",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c281",
-      "name": "牡丹：百花之王",
-      "skin": "02",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c281/00/cover_hd_5a39e08cea18dce20006087a8e02b576.bundle",
-      "sha256": "6b32ff77442bc24cd1213f2e629f9e16949448403dbca289a99602f636230572",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c281",
-      "name": "牡丹：百花之王",
-      "skin": "02",
-      "role": "icon-full_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-full(hd)_assets_c281_00_aace76e326055db8e8a2ccf797fd49e2.bundle",
-      "sha256": "212cad5f85bd67c3e93d6502dd318e0a232fbd4393f27c0e87ea7a91f68af505",
-      "source": "work/research/lobby_jan_icons/c281/icon-full_hd/applied.json"
-    },
-    {
-      "character": "c281",
-      "name": "牡丹：百花之王",
-      "skin": "02",
-      "role": "icon-mini_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-mi(hd)_assets_mi_c281_00_s_689d04bc9d6baee36a047ca0f7c1a84b.bundle",
-      "sha256": "a1c39bde894724878f318aab4b8a6d4f42973383fb976d20cfd984ebf1787846",
-      "source": "work/research/lobby_jan_icons/c281/icon-mini_hd/applied.json"
-    },
-    {
-      "character": "c281",
-      "name": "牡丹：百花之王",
-      "skin": "02",
-      "role": "standing_hd",
-      "group": "dp",
-      "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c281/00_hd_8cc867373d7e66906974e5c245aa8fdd.bundle",
-      "sha256": "fdb75112173e392c52b719fe00e574bd3f4c1e8a731662b852b3a9688d36931c",
-      "source": "work/research/jan_standing/install/applied.json"
-    },
-    {
-      "character": "c321",
-      "name": "玛律恰那",
-      "skin": "01",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c321/00/aim_hd_f329288ad2081c1427da0917027aee12.bundle",
-      "sha256": "99e1d13d1b5278739bac08f7716ff4625bf1bac5e0458c30cfd8900b95f2e902",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c321",
-      "name": "玛律恰那",
-      "skin": "01",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c321/00/cover_hd_741eed446fab3b282288a7ac4a7fd875.bundle",
-      "sha256": "32731210d90cd89d1f60bc3c2a01065c0f5a6600d4f647c38860715fc91c9f05",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c321",
-      "name": "玛律恰那",
-      "skin": "01",
-      "role": "icon-full_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-full(hd)_assets_c321_00_c6cec2ebfbd317eb216587b90cf89795.bundle",
-      "sha256": "d795dcd2819d54400de0c205018a1367782b9a64448353988cf63494e88a5779",
-      "source": "work/research/lobby_jan_icons/c321/icon-full_hd/applied.json"
-    },
-    {
-      "character": "c321",
-      "name": "玛律恰那",
-      "skin": "01",
-      "role": "icon-mini_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-mi(hd)_assets_mi_c321_00_s_3d013ce9dbad3658f408dd885234c591.bundle",
-      "sha256": "82e4d5ba73bab15150069d2009437122056a81c86b33ca6d32810bcbf69d6361",
-      "source": "work/research/lobby_jan_icons/c321/icon-mini_hd/applied.json"
-    },
-    {
-      "character": "c321",
-      "name": "玛律恰那",
-      "skin": "01",
-      "role": "standing_hd",
-      "group": "dp",
-      "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c321/00_hd_c9ddc9950a58adc8bb3576e3d3fbb031.bundle",
-      "sha256": "b5fc0a191305e17b4eca78dac7c46c23cf316b87f1c46f3d90cb77aa08e2780b",
-      "source": "work/research/jan_standing/install/applied.json"
-    },
-    {
-      "character": "c330",
-      "name": "皇冠",
-      "skin": "01",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c330/00/aim_hd_f510af5794be6721a1b28cd8b614e12a.bundle",
-      "sha256": "380096a1a5820ed5b6ffa04ceaf37e3a9a00cc1d2993ecccedcbc5ab1dbfca43",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c330",
-      "name": "皇冠",
-      "skin": "01",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c330/00/cover_hd_a69c5b2dcc629ffe4a38e2dc3c1d515e.bundle",
-      "sha256": "9f96ca0c3baaea74b2c9a802ac2dc8cfd23f918dc3800090fe9378a43e8e5ac3",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c330",
-      "name": "皇冠",
-      "skin": "01",
-      "role": "icon-full_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-full(hd)_assets_c330_00_5f054cc836fbb52b9a85e7788d31726c.bundle",
-      "sha256": "a1661715a503da57cb1fc5e0b3dcb446e31d93fcb60d450faa0eb0370661e871",
-      "source": "work/research/lobby_jan_icons/c330/icon-full_hd/applied.json"
-    },
-    {
-      "character": "c330",
-      "name": "皇冠",
-      "skin": "01",
-      "role": "icon-mini_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-mi(hd)_assets_mi_c330_00_s_dfd43c21353ad2e9b7e494088590dd82.bundle",
-      "sha256": "86c706004c026b7a1dbf065fcdc5239c7a7cf3e6c45e9033b7ecd5cce1f5e9ff",
-      "source": "work/research/lobby_jan_icons/c330/icon-mini_hd/applied.json"
-    },
-    {
-      "character": "c330",
-      "name": "皇冠",
-      "skin": "01",
-      "role": "standing_hd",
-      "group": "dp",
-      "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c330/00_hd_f07a3a3bea6e5514f922f39fafc790fa.bundle",
-      "sha256": "c66696117839e837483a22b1bb5be61358b5085fe363f1d4af54cc4e8743b142",
-      "source": "work/research/jan_standing/install/applied.json"
-    },
-    {
-      "character": "c352",
-      "name": "海伦（Helm）",
-      "skin": "02",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c352/00/aim_hd_6eaac167275e132bb1eb29435201b520.bundle",
-      "sha256": "29e5737249ac196de890d87d285cc18eb20e22c6ccb08e7cbc69e8c98289caf2",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c352",
-      "name": "海伦（Helm）",
-      "skin": "02",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c352/00/cover_hd_7d7e3020af3bf2e2c633158c8a8be43d.bundle",
-      "sha256": "b9d2990c8da79a01001f082badf9fd4e0502397cc52b2f6da94e7240db7519fd",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c352",
-      "name": "海伦（Helm）",
-      "skin": "02",
-      "role": "icon-full_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-full(hd)_assets_c352_00_428f33480e5e2e0f6a4c4edcc2fddb15.bundle",
-      "sha256": "68641921d1db9f4d6a4e2d1a42ec4f5fb115f615fa29949c22acc2ad4c7170b3",
-      "source": "work/research/lobby_jan_icons/c352/icon-full_hd/applied.json"
-    },
-    {
-      "character": "c352",
-      "name": "海伦（Helm）",
-      "skin": "02",
-      "role": "icon-mini_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-mi(hd)_assets_mi_c352_00_s_f65a0c47fbda33fc770521c4b226d2cb.bundle",
-      "sha256": "b9255ea57e4ecefaf55d3366c67954013fa361f2a82d4c4f1ce1f5567bf0ef19",
-      "source": "work/research/lobby_jan_icons/c352/icon-mini_hd/applied.json"
-    },
-    {
-      "character": "c352",
-      "name": "海伦（Helm）",
-      "skin": "02",
-      "role": "standing_hd",
-      "group": "dp",
-      "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c352/00_hd_feabdd4d99ce76e08dc2454b8a318200.bundle",
-      "sha256": "4e5f98c72e0bd436d0005cf82352d9dd2276b7818ec61b64e390f82ca2f82972",
-      "source": "work/research/jan_standing/install/applied.json"
-    },
-    {
-      "character": "c354",
-      "name": "马斯特：浪漫女仆",
-      "skin": "01",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c354/00/aim_hd_b65b04188185672108e077be33d1940d.bundle",
-      "sha256": "7f0649b9bdfbf0b2057b4bf3d7ad38b5b5e25e9df031175bc05b0d5d54401ed0",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c354",
-      "name": "马斯特：浪漫女仆",
-      "skin": "01",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c354/00/cover_hd_d7e74b6495dbfdf75d236c6e5bdaddb8.bundle",
-      "sha256": "6ec0ed88ef63910144f4e731a116f00b9a5cbb48aaf46b8e3e5bc3826d4dd474",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c354",
-      "name": "马斯特：浪漫女仆",
-      "skin": "01",
-      "role": "icon-full_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-full(hd)_assets_c354_00_0e8b4aedd862bf52a8d621d125fb8627.bundle",
-      "sha256": "9e25869f3b8637fb407b9cdd5e5e7d5beee9910323fe73d1979f9f5a79b634c0",
-      "source": "work/research/lobby_jan_icons/c354/icon-full_hd/applied.json"
-    },
-    {
-      "character": "c354",
-      "name": "马斯特：浪漫女仆",
-      "skin": "01",
-      "role": "icon-mini_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-mi(hd)_assets_mi_c354_00_s_c8a70a8a62f3a5b640c135da0fad013b.bundle",
-      "sha256": "b02f2345894731d6ff18e50d3f7e5841e2758d123a5dc4b1fe08417a718747d7",
-      "source": "work/research/lobby_jan_icons/c354/icon-mini_hd/applied.json"
-    },
-    {
-      "character": "c354",
-      "name": "马斯特：浪漫女仆",
-      "skin": "01",
-      "role": "standing_hd",
-      "group": "dp",
-      "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c354/00_hd_c6fdf1746bfbaa8bb26a696da229b148.bundle",
-      "sha256": "c796fac28c2e8ca7f4502fdb0170ab8448d75185922ec6270e40e5184a8ec4b2",
-      "source": "work/research/jan_standing/install/applied.json"
-    },
-    {
-      "character": "c511",
-      "name": "灰姑娘",
-      "skin": "01",
-      "role": "burst",
-      "group": "core",
-      "bundle_key": "spotskillcutscene_assets_c511_00_cut_scene_35f8e04e9d9ad536442520009c09f3bf.bundle",
-      "sha256": "23e35e65fceb8bac6c1eebb7bc9e6449432fea47d9a2bb1a538ba7b4d4f75aba",
-      "source": "work/research/burst_c511/repaired/applied.json"
-    },
-    {
-      "character": "c511",
-      "name": "灰姑娘",
-      "skin": "01",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c511/00/aim_hd_8a665b6e82352329fea2c0a3842f6974.bundle",
-      "sha256": "cd171deb33db60d23adcaaf299230885740c60647a34fd6ad69b355d4876b29a",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c511",
-      "name": "灰姑娘",
-      "skin": "01",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c511/00/cover_hd_c44d30ad7bd2b54b0edb31317047e84a.bundle",
-      "sha256": "cabac535e70f50e5d56701ee9b37efec0ac7f8a8f50d91fc86943c20a9f07ce8",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c511",
-      "name": "灰姑娘",
-      "skin": "01",
-      "role": "icon-full_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-full(hd)_assets_c511_00_0718f6bf83282b08c70e505ff130a9f8.bundle",
-      "sha256": "bc56da8d6f164cbecedb92e4ed975c0bb58ad5de9eb86688bb0f1009b45b06b8",
-      "source": "work/research/lobby_jan_icons/c511/icon-full_hd/applied.json"
-    },
-    {
-      "character": "c511",
-      "name": "灰姑娘",
-      "skin": "01",
-      "role": "icon-mini_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-mi(hd)_assets_mi_c511_00_s_3ccb75b18ce42e4cc7af97c7375135f6.bundle",
-      "sha256": "7e73d0d8026f2c8f16714bd5582e2c9b1b66443e321969e397d5522db201d2b0",
-      "source": "work/research/lobby_jan_icons/c511/icon-mini_hd/applied.json"
-    },
-    {
-      "character": "c511",
-      "name": "灰姑娘",
-      "skin": "01",
-      "role": "standing_hd",
-      "group": "dp",
-      "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c511/00_hd_431741c2cc88d5abb3fc6bec05a302ca.bundle",
-      "sha256": "4458f071b3393ba27dc528e2619a464e67c55a1fcd60cbb6184828a996135dc4",
-      "source": "work/research/jan_standing/install/applied.json"
-    },
-    {
-      "character": "c513",
-      "name": "小美人鱼",
-      "skin": "03",
-      "role": "combat_aim_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c513/00/aim_hd_d54a7fd95fb2a7e8397ce63f50ed8186.bundle",
-      "sha256": "268f9963d18381c7973c0de5f73968df6a165d572c32d47d52218d7b736615ba",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c513",
-      "name": "小美人鱼",
-      "skin": "03",
-      "role": "combat_cover_hd",
-      "group": "dp",
-      "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c513/00/cover_hd_8c72e093426ed75fe49ddaad75b40db4.bundle",
-      "sha256": "21fa2b7b3885b8b7d68b328ce84ccd7dd8b59c6e168d64e5c7ec8c5022e067b0",
-      "source": "work/research/jan_combat/install/applied.json"
-    },
-    {
-      "character": "c513",
-      "name": "小美人鱼",
-      "skin": "03",
-      "role": "icon-full_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-full(hd)_assets_c513_00_7b4714745fa0fb72df415daa06a3a5c5.bundle",
-      "sha256": "e86b488382c8cc19900c198919e8ddd5cc59adb4b5610ebaf11bf4be0dbc98c3",
-      "source": "work/research/lobby_jan_icons/c513/icon-full_hd/applied.json"
-    },
-    {
-      "character": "c513",
-      "name": "小美人鱼",
-      "skin": "03",
-      "role": "icon-mini_hd",
-      "group": "dp",
-      "bundle_key": "icons-char-mi(hd)_assets_mi_c513_00_s_76dc36d62f7deae3e473f511835b9e4f.bundle",
-      "sha256": "ccb69f4c96836d720b76f3e1884ebf40fcc169393ee49d710c09b876718e95f8",
-      "source": "work/research/lobby_jan_icons/c513/icon-mini_hd/applied.json"
-    },
-    {
-      "character": "c513",
-      "name": "小美人鱼",
-      "skin": "03",
-      "role": "standing_hd",
-      "group": "dp",
-      "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c513/00_hd_8eb12d0f5fddcd84174c190dcbe2d7f8.bundle",
-      "sha256": "20f466961578e73cd88ac8fa64a6019b69ec506981040948f284ce3ecd17a537",
-      "source": "work/research/jan_standing/install/applied.json"
-    }
-  ]
+    "scope": "当前已投放项（按最新一次写入的 applied.json 重建）",
+    "targets": [
+        {
+            "character": "c017",
+            "name": "阿尼斯：星光",
+            "skin": "01",
+            "role": "combat_aim_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c017/00/aim_hd_6a0563be2bc85675cba9951e7a0019d9.bundle",
+            "sha256": "726b49214beda72993aac0c0a56e8c79696d3ca946ab2f44fa32c5768d06f074",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c017",
+            "name": "阿尼斯：星光",
+            "skin": "01",
+            "role": "combat_cover_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c017/00/cover_hd_4874e1ceaa49f9e1009412d93f436f39.bundle",
+            "sha256": "48cbd74ea1d7943a4560b1b7d0d67870ceb974893c66e8a608f876049d278747",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c017",
+            "name": "阿尼斯：星光",
+            "skin": "01",
+            "role": "icon-full_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-full(hd)_assets_c017_00_3bfb928f817bdfbb783d4872533e1a7c.bundle",
+            "sha256": "15f4c6b419269245b83f84cb6c9e6ab2c7ba1df53eb97508df62e67ea90bef67",
+            "source": "work/research/lobby_jan_icons/c017/icon-full_hd/applied.json"
+        },
+        {
+            "character": "c017",
+            "name": "阿尼斯：星光",
+            "skin": "01",
+            "role": "icon-mini_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-mi(hd)_assets_mi_c017_00_s_fb118856072006d1785a5d211f310c32.bundle",
+            "sha256": "357e660e5699f8ecca227f3a8820737d14617d5fe949c56433ec18d6f25e5bcf",
+            "source": "work/research/lobby_jan_icons/c017/icon-mini_hd/applied.json"
+        },
+        {
+            "character": "c019",
+            "name": "玛丽安女王（Marian: Queen）",
+            "skin": "01",
+            "role": "combat_aim_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c019/00/aim_hd_38d91d04e444fdc79c4bb8c6de4a1d5c.bundle",
+            "sha256": "f737b90afcbb1557f6640a1593975008764025a2a06655fa294367b4cff353ec",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c019",
+            "name": "玛丽安女王（Marian: Queen）",
+            "skin": "01",
+            "role": "combat_cover_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c019/00/cover_hd_b2f628986667bf0f580ad6725b167204.bundle",
+            "sha256": "98b76759fe08ffc2ecdaa36f168206a2b368fee3020c5f6970ddc981f3eeb205",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c019",
+            "name": "玛丽安女王（Marian: Queen）",
+            "skin": "01",
+            "role": "icon-full_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-full(hd)_assets_c019_00_69df64fab9d58b372cff8a79b211eff6.bundle",
+            "sha256": "123bb953a26c51f971f34163202a3c7fc5726d0c53b74831add5bdc15976427e",
+            "source": "work/research/lobby_jan_icons/c019/icon-full_hd/applied.json"
+        },
+        {
+            "character": "c019",
+            "name": "玛丽安女王（Marian: Queen）",
+            "skin": "01",
+            "role": "icon-mini_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-mi(hd)_assets_mi_c019_00_s_e4a28598bcbbefe6388340d0ff8d443b.bundle",
+            "sha256": "466f8c1dc398b7c023cc48b1d9623680353434ba8b0cf4e78d9fe1f6991571b9",
+            "source": "work/research/lobby_jan_icons/c019/icon-mini_hd/applied.json"
+        },
+        {
+            "character": "c019",
+            "name": "玛丽安女王（Marian: Queen）",
+            "skin": "01",
+            "role": "standing_action",
+            "group": "dp",
+            "bundle_key": "spinestandingprefabgroup(hd)_assets_spine/standing/c019/00_action_d29ad21e6827cd48e9065890f884a842.bundle",
+            "sha256": "f9162fb9a3eeb544b9e7002a09fb11f922151ee263fa1c32cd013aa9ff0b4447",
+            "source": "work/research/c019_crash_rebuild/hierarchy/layout/applied.json"
+        },
+        {
+            "character": "c019",
+            "name": "玛丽安女王（Marian: Queen）",
+            "skin": "01",
+            "role": "standing_hd",
+            "group": "dp",
+            "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c019/00_hd_fcdf2a48d86db76a0f26fa775f8812bd.bundle",
+            "sha256": "e17383ad4df3acd9a5a42aca07ddfa8a496053990f76e273414a9251413c1bc1",
+            "source": "work/research/jan_standing/install/applied.json"
+        },
+        {
+            "character": "c162",
+            "name": "米哈拉：羁绊锁链",
+            "skin": "01",
+            "role": "combat_aim_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c162/00/aim_hd_f4d6de1ce6b1458b82c9d83a19d5cdb5.bundle",
+            "sha256": "51663c884136d7bc11508ddc33b43736ae47bde252814f96fad5f0f38e97e291",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c162",
+            "name": "米哈拉：羁绊锁链",
+            "skin": "01",
+            "role": "combat_cover_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c162/00/cover_hd_8ffd46c0831fac0480f9f04b4a60d86c.bundle",
+            "sha256": "9dbaa13cbbf0165471dcfc14ed0f04139944ab69c34d499fd44309e72a8ddded",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c162",
+            "name": "米哈拉：羁绊锁链",
+            "skin": "01",
+            "role": "icon-full_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-full(hd)_assets_c162_00_d989420e9d07bc92351262b133da8488.bundle",
+            "sha256": "f41afe47329a1798aed3ac088bff33a911b89a7a99cb4a61032f645d54b1adca",
+            "source": "work/research/lobby_jan_icons/c162/icon-full_hd/applied.json"
+        },
+        {
+            "character": "c162",
+            "name": "米哈拉：羁绊锁链",
+            "skin": "01",
+            "role": "icon-mini_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-mi(hd)_assets_mi_c162_00_s_634fee113b19ef7c81c6b530221e6aa2.bundle",
+            "sha256": "5b7527489fe30e445feed11e6acc2591009b547c89b945c70232859e24522e80",
+            "source": "work/research/lobby_jan_icons/c162/icon-mini_hd/applied.json"
+        },
+        {
+            "character": "c162",
+            "name": "米哈拉：羁绊锁链",
+            "skin": "01",
+            "role": "standing_hd",
+            "group": "dp",
+            "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c162/00_hd_6cde93bb1cbfed1db6b31ae3fff8378a.bundle",
+            "sha256": "826245d20bc2436113c3c3060f94956323ee43fdba71c5b54a3dcb17eb84a45b",
+            "source": "work/research/jan_standing/install/applied.json"
+        },
+        {
+            "character": "c222",
+            "name": "红莲",
+            "skin": "01",
+            "role": "combat_aim_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c222/00/aim_hd_39338238d766e4abf7d1e24cfd85d67e.bundle",
+            "sha256": "ac2cbf6ef54c34c95178e34754da3b93eb7e12d9d3b2971cb169144fafa3ab24",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c222",
+            "name": "红莲",
+            "skin": "01",
+            "role": "combat_cover_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c222/00/cover_hd_e0654f92704fc6692d026334a7e23029.bundle",
+            "sha256": "b01b3d1563b887d112046574ebcf79c083f1875bf13e2d6514129a3696278799",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c222",
+            "name": "红莲",
+            "skin": "01",
+            "role": "icon-full_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-full(hd)_assets_c222_00_da6286d2c794e30fd56299e331e846e6.bundle",
+            "sha256": "31a01f84abe05aa186ecdf4a0e0a38734fd1b297b4213b321cd2c2e77c5aa5d8",
+            "source": "work/research/lobby_jan_icons/c222/icon-full_hd/applied.json"
+        },
+        {
+            "character": "c222",
+            "name": "红莲",
+            "skin": "01",
+            "role": "icon-mini_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-mi(hd)_assets_mi_c222_00_s_229d2eb6fdf2d726ca11a37e7cb9fcaf.bundle",
+            "sha256": "9cff7ec1008f19627de4e16368e500e83069ae70dba8548d18ece8c801dbe682",
+            "source": "work/research/lobby_jan_icons/c222/icon-mini_hd/applied.json"
+        },
+        {
+            "character": "c222",
+            "name": "红莲",
+            "skin": "01",
+            "role": "standing_hd",
+            "group": "dp",
+            "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c222/00_hd_c3a77d851ed01d12fd2f11cc2123bc33.bundle",
+            "sha256": "f01443339707c110f1a9b3d80ecdc5dfbf2dcd65d66e32f250afc5ff720cae24",
+            "source": "work/research/jan_standing/install/applied.json"
+        },
+        {
+            "character": "c223",
+            "name": "娜由塔",
+            "skin": "01",
+            "role": "combat_aim_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c223/00/aim_hd_b4f5e7392fc5167a8adf8551b93ee2af.bundle",
+            "sha256": "3fffc3733267b26f968456f4b61b9b700f4d1bb4372ddc77c3f1f2b7aeee8e1d",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c223",
+            "name": "娜由塔",
+            "skin": "01",
+            "role": "combat_cover_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c223/00/cover_hd_13c9462890a6b916c3a70f31c92a1e52.bundle",
+            "sha256": "92c7ee31c11a9d71048a0dc084a07e4570e9000752d7939904bda4323239228a",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c223",
+            "name": "娜由塔",
+            "skin": "01",
+            "role": "icon-full_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-full(hd)_assets_c223_00_dae3961b06d8c148a56b1f69448f7bfc.bundle",
+            "sha256": "414fbc8783fab62cbe9b4d8041588f7b8f5b353383732dd38a9268889464088d",
+            "source": "work/research/lobby_jan_icons/c223/icon-full_hd/applied.json"
+        },
+        {
+            "character": "c223",
+            "name": "娜由塔",
+            "skin": "01",
+            "role": "icon-mini_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-mi(hd)_assets_mi_c223_00_s_3f100a4857e2c3f84b4ee02c95e1b98a.bundle",
+            "sha256": "7349df25a7f029c5ff448555dc9d829631163fb44baa6e4e9bdb957bf8a1997d",
+            "source": "work/research/lobby_jan_icons/c223/icon-mini_hd/applied.json"
+        },
+        {
+            "character": "c223",
+            "name": "娜由塔",
+            "skin": "01",
+            "role": "standing_action",
+            "group": "dp",
+            "bundle_key": "spinestandingprefabgroup(hd)_assets_spine/standing/c223/00_action_1a15ae6da8f8718cfd557abe21082b2d.bundle",
+            "sha256": "8ea5ae1cefeff2287c9da3ff29a42c10bee10db05a6e755332c95a2521ed7818",
+            "source": "work/post-update-standing-sources/c223/joint_layout/layout/applied.json"
+        },
+        {
+            "character": "c223",
+            "name": "娜由塔",
+            "skin": "01",
+            "role": "standing_hd",
+            "group": "dp",
+            "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c223/00_hd_713490ddd2c786329dcdd9fc2b081298.bundle",
+            "sha256": "12d73fc8459ffbb8f04da3468f9eccb0d740336012f1fc006eb062a2f5fb9ccd",
+            "source": "work/post-update-standing-sources/c223/joint_layout/layout/applied.json"
+        },
+        {
+            "character": "c225",
+            "name": "红莲：暗影",
+            "skin": "01",
+            "role": "burst",
+            "group": "core",
+            "bundle_key": "spotskillcutscene_assets_c225_00_cut_scene_fa9bbf5afb6a74cfadcc268a537715b2.bundle",
+            "sha256": "b5a68f59a74cea5aca76067b2fefb48017c9a385b4e6025b9b57a99bc1cc4d3d",
+            "source": "work/research/burst_c225/rebuild/applied.json"
+        },
+        {
+            "character": "c225",
+            "name": "红莲：暗影",
+            "skin": "01",
+            "role": "combat_aim_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c225/00/aim_hd_390351353c6588f98c8a6dd0af426003.bundle",
+            "sha256": "e6fed65146c241399f8d995948982f298baf9516a02d52a477190f87a0d20945",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c225",
+            "name": "红莲：暗影",
+            "skin": "01",
+            "role": "combat_cover_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c225/00/cover_hd_b761106fe99ca807f2878d988b65fac3.bundle",
+            "sha256": "ef2d8cdf918bd7680584ee7b2ba9b5e5334cbcbf8cd3b58e258e43f119371751",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c225",
+            "name": "红莲：暗影",
+            "skin": "01",
+            "role": "icon-full_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-full(hd)_assets_c225_00_135096d10b2ea0de41c1e82630ea5356.bundle",
+            "sha256": "6fdda021604013a16a997f4a64b33bebbb551b2286ff92fe2bb9e689141dfe05",
+            "source": "work/research/lobby_jan_icons/c225/icon-full_hd/applied.json"
+        },
+        {
+            "character": "c225",
+            "name": "红莲：暗影",
+            "skin": "01",
+            "role": "icon-mini_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-mi(hd)_assets_mi_c225_00_s_e58500bed54680d6546a1361eab95e6b.bundle",
+            "sha256": "8cc4a1032796f05a9fa347e3c2a0f8ed391313d9cc6f7652c7d203aa91a4782a",
+            "source": "work/research/lobby_jan_icons/c225/icon-mini_hd/applied.json"
+        },
+        {
+            "character": "c225",
+            "name": "红莲：暗影",
+            "skin": "01",
+            "role": "standing_hd",
+            "group": "dp",
+            "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c225/00_hd_b859cc94f1f261fe9aa79f5196ab690a.bundle",
+            "sha256": "d0135bdf669070fb38507e147ee5846b798dac0cdd0b243c65599385668b4fc9",
+            "source": "work/research/jan_standing/install/applied.json"
+        },
+        {
+            "character": "c262",
+            "name": "莉芙拉利奥",
+            "skin": "01",
+            "role": "combat_aim_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c262/00/aim_hd_6b931e6571bd73bd4fdd98a3d65699f6.bundle",
+            "sha256": "12945b143a73b3a9164189016763483a138de1f7e96e8376a73fc5c255838093",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c262",
+            "name": "莉芙拉利奥",
+            "skin": "01",
+            "role": "combat_cover_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c262/00/cover_hd_eca0e1d5634f58dc5cf3bd5100c20218.bundle",
+            "sha256": "b81572eb4be6d6e604ff19a7415d7097bb3ec46375df71691898caa565cf29c9",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c262",
+            "name": "莉芙拉利奥",
+            "skin": "01",
+            "role": "icon-full_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-full(hd)_assets_c262_00_f28c204fb9f96ae90cff12416b93609e.bundle",
+            "sha256": "f1dd82d8a612490970742f6cbfaa9990b095e7236462e789c028806c2f785206",
+            "source": "work/research/lobby_jan_icons/c262/icon-full_hd/applied.json"
+        },
+        {
+            "character": "c262",
+            "name": "莉芙拉利奥",
+            "skin": "01",
+            "role": "icon-mini_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-mi(hd)_assets_mi_c262_00_s_9c5959a9d9bceb71f18aad8b31c699ed.bundle",
+            "sha256": "6618f37f1417e9fe9a45269c3de7cc7617a71ade9918cc7ff707d5b92562bc1c",
+            "source": "work/research/lobby_jan_icons/c262/icon-mini_hd/applied.json"
+        },
+        {
+            "character": "c262",
+            "name": "莉芙拉利奥",
+            "skin": "01",
+            "role": "standing_hd",
+            "group": "dp",
+            "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c262/00_hd_4fdc27f162bc0a4e451ca1fa6be15150.bundle",
+            "sha256": "ee2c8b33802503fee32586e5cdccaebba70ef56c6297a4baefe8cfa91b2c9700",
+            "source": "work/research/jan_standing/install/applied.json"
+        },
+        {
+            "character": "c270",
+            "name": "白兔（Blanc）",
+            "skin": "03",
+            "role": "combat_aim_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c270/00/aim_hd_5a1cdec22fa9490fb2ecadb2960cb642.bundle",
+            "sha256": "e027a92b56411c6b706ae0f62f45c72dd7e5d31315d42060fcc357ca7006ddd6",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c270",
+            "name": "白兔（Blanc）",
+            "skin": "03",
+            "role": "combat_cover_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c270/00/cover_hd_8b984a5971cb8215842d32441fdb4829.bundle",
+            "sha256": "a6594bf5a7849f4eb8ace30b00ca57efda79f30cf02dd5eef29386dcf985b087",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c270",
+            "name": "白兔（Blanc）",
+            "skin": "03",
+            "role": "icon-full_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-full(hd)_assets_c270_00_2e5f3d5b1f877f32cf9615f0268a42f9.bundle",
+            "sha256": "054051aa601c9084be893fb37d2da22548d019e9dea49a45329c32840fac156e",
+            "source": "work/research/lobby_jan_icons/c270/icon-full_hd/applied.json"
+        },
+        {
+            "character": "c270",
+            "name": "白兔（Blanc）",
+            "skin": "03",
+            "role": "icon-mini_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-mi(hd)_assets_mi_c270_00_s_25afdbbcd32089f487f81afd7cd75156.bundle",
+            "sha256": "ba403201620713148d6f7351e16367b69b8f2e3eb258806f216dad0f26e98a4f",
+            "source": "work/research/lobby_jan_icons/c270/icon-mini_hd/applied.json"
+        },
+        {
+            "character": "c270",
+            "name": "白兔（Blanc）",
+            "skin": "03",
+            "role": "standing_hd",
+            "group": "dp",
+            "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c270/00_hd_65bd449fa97f434ac9c49d7d2b502b1f.bundle",
+            "sha256": "84751a9a3b3ea7736c35d38ba7d7578e396b6bc00bdf46f5a4a31cc3f54996de",
+            "source": "work/research/jan_standing/install/applied.json"
+        },
+        {
+            "character": "c271",
+            "name": "黑兔（Noir）",
+            "skin": "01",
+            "role": "combat_aim_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c271/00/aim_hd_c06f96f78043608eb40f4512b72480ce.bundle",
+            "sha256": "7217efb4cdc63a9b551e1bac8d90365863340f0d8b8ebbb39b7d6a68d195ac4c",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c271",
+            "name": "黑兔（Noir）",
+            "skin": "01",
+            "role": "combat_cover_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c271/00/cover_hd_adb457c240ec9dfeef25bc708db4f87b.bundle",
+            "sha256": "2478d4291692600b7c6d8a534e4c9f6cd453947f36bb542c4ce6e6a423d7653a",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c271",
+            "name": "黑兔（Noir）",
+            "skin": "01",
+            "role": "icon-full_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-full(hd)_assets_c271_00_531c6a9f4036d89d99dce58c79d44c59.bundle",
+            "sha256": "fcba51fc3bdadde59285d825a8c4c2c15b15cb9a497cdbb8dfad2a66096b6d0c",
+            "source": "work/research/lobby_jan_icons/c271/icon-full_hd/applied.json"
+        },
+        {
+            "character": "c271",
+            "name": "黑兔（Noir）",
+            "skin": "01",
+            "role": "icon-mini_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-mi(hd)_assets_mi_c271_00_s_d466136068dcae94e5aca35417919b76.bundle",
+            "sha256": "f6163ec52ac503f180fff22a7ce581dd4c92139e0b408f5b3a567e57a2db0dbd",
+            "source": "work/research/lobby_jan_icons/c271/icon-mini_hd/applied.json"
+        },
+        {
+            "character": "c271",
+            "name": "黑兔（Noir）",
+            "skin": "01",
+            "role": "standing_hd",
+            "group": "dp",
+            "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c271/00_hd_0ef08b86853e2cef6a72c486a6fb16dd.bundle",
+            "sha256": "bfdeae847c0c6a72f339742d35df161b21eb646634b0b918d48617c264cc19d7",
+            "source": "work/research/jan_standing/install/applied.json"
+        },
+        {
+            "character": "c281",
+            "name": "牡丹：百花之王",
+            "skin": "02",
+            "role": "combat_aim_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c281/00/aim_hd_86c58528f04ecc48e7458fe77a9ac7aa.bundle",
+            "sha256": "70988a1b945bcc4979b5700fefeef1449635930c68c2c0e9e810e7ce3888aeff",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c281",
+            "name": "牡丹：百花之王",
+            "skin": "02",
+            "role": "combat_cover_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c281/00/cover_hd_5a39e08cea18dce20006087a8e02b576.bundle",
+            "sha256": "6b32ff77442bc24cd1213f2e629f9e16949448403dbca289a99602f636230572",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c281",
+            "name": "牡丹：百花之王",
+            "skin": "02",
+            "role": "icon-full_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-full(hd)_assets_c281_00_aace76e326055db8e8a2ccf797fd49e2.bundle",
+            "sha256": "212cad5f85bd67c3e93d6502dd318e0a232fbd4393f27c0e87ea7a91f68af505",
+            "source": "work/research/lobby_jan_icons/c281/icon-full_hd/applied.json"
+        },
+        {
+            "character": "c281",
+            "name": "牡丹：百花之王",
+            "skin": "02",
+            "role": "icon-mini_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-mi(hd)_assets_mi_c281_00_s_689d04bc9d6baee36a047ca0f7c1a84b.bundle",
+            "sha256": "a1c39bde894724878f318aab4b8a6d4f42973383fb976d20cfd984ebf1787846",
+            "source": "work/research/lobby_jan_icons/c281/icon-mini_hd/applied.json"
+        },
+        {
+            "character": "c281",
+            "name": "牡丹：百花之王",
+            "skin": "02",
+            "role": "standing_hd",
+            "group": "dp",
+            "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c281/00_hd_8cc867373d7e66906974e5c245aa8fdd.bundle",
+            "sha256": "fdb75112173e392c52b719fe00e574bd3f4c1e8a731662b852b3a9688d36931c",
+            "source": "work/research/jan_standing/install/applied.json"
+        },
+        {
+            "character": "c321",
+            "name": "玛律恰那",
+            "skin": "01",
+            "role": "combat_aim_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c321/00/aim_hd_f329288ad2081c1427da0917027aee12.bundle",
+            "sha256": "99e1d13d1b5278739bac08f7716ff4625bf1bac5e0458c30cfd8900b95f2e902",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c321",
+            "name": "玛律恰那",
+            "skin": "01",
+            "role": "combat_cover_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c321/00/cover_hd_741eed446fab3b282288a7ac4a7fd875.bundle",
+            "sha256": "32731210d90cd89d1f60bc3c2a01065c0f5a6600d4f647c38860715fc91c9f05",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c321",
+            "name": "玛律恰那",
+            "skin": "01",
+            "role": "icon-full_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-full(hd)_assets_c321_00_c6cec2ebfbd317eb216587b90cf89795.bundle",
+            "sha256": "d795dcd2819d54400de0c205018a1367782b9a64448353988cf63494e88a5779",
+            "source": "work/research/lobby_jan_icons/c321/icon-full_hd/applied.json"
+        },
+        {
+            "character": "c321",
+            "name": "玛律恰那",
+            "skin": "01",
+            "role": "icon-mini_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-mi(hd)_assets_mi_c321_00_s_3d013ce9dbad3658f408dd885234c591.bundle",
+            "sha256": "82e4d5ba73bab15150069d2009437122056a81c86b33ca6d32810bcbf69d6361",
+            "source": "work/research/lobby_jan_icons/c321/icon-mini_hd/applied.json"
+        },
+        {
+            "character": "c321",
+            "name": "玛律恰那",
+            "skin": "01",
+            "role": "standing_hd",
+            "group": "dp",
+            "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c321/00_hd_c9ddc9950a58adc8bb3576e3d3fbb031.bundle",
+            "sha256": "b5fc0a191305e17b4eca78dac7c46c23cf316b87f1c46f3d90cb77aa08e2780b",
+            "source": "work/research/jan_standing/install/applied.json"
+        },
+        {
+            "character": "c330",
+            "name": "皇冠",
+            "skin": "01",
+            "role": "combat_aim_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c330/00/aim_hd_f510af5794be6721a1b28cd8b614e12a.bundle",
+            "sha256": "380096a1a5820ed5b6ffa04ceaf37e3a9a00cc1d2993ecccedcbc5ab1dbfca43",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c330",
+            "name": "皇冠",
+            "skin": "01",
+            "role": "combat_cover_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c330/00/cover_hd_a69c5b2dcc629ffe4a38e2dc3c1d515e.bundle",
+            "sha256": "9f96ca0c3baaea74b2c9a802ac2dc8cfd23f918dc3800090fe9378a43e8e5ac3",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c330",
+            "name": "皇冠",
+            "skin": "01",
+            "role": "icon-full_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-full(hd)_assets_c330_00_5f054cc836fbb52b9a85e7788d31726c.bundle",
+            "sha256": "a1661715a503da57cb1fc5e0b3dcb446e31d93fcb60d450faa0eb0370661e871",
+            "source": "work/research/lobby_jan_icons/c330/icon-full_hd/applied.json"
+        },
+        {
+            "character": "c330",
+            "name": "皇冠",
+            "skin": "01",
+            "role": "icon-mini_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-mi(hd)_assets_mi_c330_00_s_dfd43c21353ad2e9b7e494088590dd82.bundle",
+            "sha256": "86c706004c026b7a1dbf065fcdc5239c7a7cf3e6c45e9033b7ecd5cce1f5e9ff",
+            "source": "work/research/lobby_jan_icons/c330/icon-mini_hd/applied.json"
+        },
+        {
+            "character": "c330",
+            "name": "皇冠",
+            "skin": "01",
+            "role": "standing_hd",
+            "group": "dp",
+            "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c330/00_hd_f07a3a3bea6e5514f922f39fafc790fa.bundle",
+            "sha256": "c66696117839e837483a22b1bb5be61358b5085fe363f1d4af54cc4e8743b142",
+            "source": "work/research/jan_standing/install/applied.json"
+        },
+        {
+            "character": "c352",
+            "name": "海伦（Helm）",
+            "skin": "02",
+            "role": "combat_aim_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c352/00/aim_hd_6eaac167275e132bb1eb29435201b520.bundle",
+            "sha256": "29e5737249ac196de890d87d285cc18eb20e22c6ccb08e7cbc69e8c98289caf2",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c352",
+            "name": "海伦（Helm）",
+            "skin": "02",
+            "role": "combat_cover_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c352/00/cover_hd_7d7e3020af3bf2e2c633158c8a8be43d.bundle",
+            "sha256": "b9d2990c8da79a01001f082badf9fd4e0502397cc52b2f6da94e7240db7519fd",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c352",
+            "name": "海伦（Helm）",
+            "skin": "02",
+            "role": "icon-full_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-full(hd)_assets_c352_00_428f33480e5e2e0f6a4c4edcc2fddb15.bundle",
+            "sha256": "68641921d1db9f4d6a4e2d1a42ec4f5fb115f615fa29949c22acc2ad4c7170b3",
+            "source": "work/research/lobby_jan_icons/c352/icon-full_hd/applied.json"
+        },
+        {
+            "character": "c352",
+            "name": "海伦（Helm）",
+            "skin": "02",
+            "role": "icon-mini_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-mi(hd)_assets_mi_c352_00_s_f65a0c47fbda33fc770521c4b226d2cb.bundle",
+            "sha256": "b9255ea57e4ecefaf55d3366c67954013fa361f2a82d4c4f1ce1f5567bf0ef19",
+            "source": "work/research/lobby_jan_icons/c352/icon-mini_hd/applied.json"
+        },
+        {
+            "character": "c352",
+            "name": "海伦（Helm）",
+            "skin": "02",
+            "role": "standing_hd",
+            "group": "dp",
+            "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c352/00_hd_feabdd4d99ce76e08dc2454b8a318200.bundle",
+            "sha256": "4e5f98c72e0bd436d0005cf82352d9dd2276b7818ec61b64e390f82ca2f82972",
+            "source": "work/research/jan_standing/install/applied.json"
+        },
+        {
+            "character": "c354",
+            "name": "马斯特：浪漫女仆",
+            "skin": "01",
+            "role": "combat_aim_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c354/00/aim_hd_b65b04188185672108e077be33d1940d.bundle",
+            "sha256": "7f0649b9bdfbf0b2057b4bf3d7ad38b5b5e25e9df031175bc05b0d5d54401ed0",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c354",
+            "name": "马斯特：浪漫女仆",
+            "skin": "01",
+            "role": "combat_cover_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c354/00/cover_hd_d7e74b6495dbfdf75d236c6e5bdaddb8.bundle",
+            "sha256": "6ec0ed88ef63910144f4e731a116f00b9a5cbb48aaf46b8e3e5bc3826d4dd474",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c354",
+            "name": "马斯特：浪漫女仆",
+            "skin": "01",
+            "role": "icon-full_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-full(hd)_assets_c354_00_0e8b4aedd862bf52a8d621d125fb8627.bundle",
+            "sha256": "9e25869f3b8637fb407b9cdd5e5e7d5beee9910323fe73d1979f9f5a79b634c0",
+            "source": "work/research/lobby_jan_icons/c354/icon-full_hd/applied.json"
+        },
+        {
+            "character": "c354",
+            "name": "马斯特：浪漫女仆",
+            "skin": "01",
+            "role": "icon-mini_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-mi(hd)_assets_mi_c354_00_s_c8a70a8a62f3a5b640c135da0fad013b.bundle",
+            "sha256": "b02f2345894731d6ff18e50d3f7e5841e2758d123a5dc4b1fe08417a718747d7",
+            "source": "work/research/lobby_jan_icons/c354/icon-mini_hd/applied.json"
+        },
+        {
+            "character": "c354",
+            "name": "马斯特：浪漫女仆",
+            "skin": "01",
+            "role": "standing_hd",
+            "group": "dp",
+            "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c354/00_hd_c6fdf1746bfbaa8bb26a696da229b148.bundle",
+            "sha256": "c796fac28c2e8ca7f4502fdb0170ab8448d75185922ec6270e40e5184a8ec4b2",
+            "source": "work/research/jan_standing/install/applied.json"
+        },
+        {
+            "character": "c511",
+            "name": "灰姑娘",
+            "skin": "01",
+            "role": "burst",
+            "group": "core",
+            "bundle_key": "spotskillcutscene_assets_c511_00_cut_scene_35f8e04e9d9ad536442520009c09f3bf.bundle",
+            "sha256": "23e35e65fceb8bac6c1eebb7bc9e6449432fea47d9a2bb1a538ba7b4d4f75aba",
+            "source": "work/research/burst_c511/repaired/applied.json"
+        },
+        {
+            "character": "c511",
+            "name": "灰姑娘",
+            "skin": "01",
+            "role": "combat_aim_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c511/00/aim_hd_8a665b6e82352329fea2c0a3842f6974.bundle",
+            "sha256": "cd171deb33db60d23adcaaf299230885740c60647a34fd6ad69b355d4876b29a",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c511",
+            "name": "灰姑娘",
+            "skin": "01",
+            "role": "combat_cover_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c511/00/cover_hd_c44d30ad7bd2b54b0edb31317047e84a.bundle",
+            "sha256": "cabac535e70f50e5d56701ee9b37efec0ac7f8a8f50d91fc86943c20a9f07ce8",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c511",
+            "name": "灰姑娘",
+            "skin": "01",
+            "role": "icon-full_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-full(hd)_assets_c511_00_0718f6bf83282b08c70e505ff130a9f8.bundle",
+            "sha256": "bc56da8d6f164cbecedb92e4ed975c0bb58ad5de9eb86688bb0f1009b45b06b8",
+            "source": "work/research/lobby_jan_icons/c511/icon-full_hd/applied.json"
+        },
+        {
+            "character": "c511",
+            "name": "灰姑娘",
+            "skin": "01",
+            "role": "icon-mini_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-mi(hd)_assets_mi_c511_00_s_3ccb75b18ce42e4cc7af97c7375135f6.bundle",
+            "sha256": "7e73d0d8026f2c8f16714bd5582e2c9b1b66443e321969e397d5522db201d2b0",
+            "source": "work/research/lobby_jan_icons/c511/icon-mini_hd/applied.json"
+        },
+        {
+            "character": "c511",
+            "name": "灰姑娘",
+            "skin": "01",
+            "role": "standing_hd",
+            "group": "dp",
+            "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c511/00_hd_431741c2cc88d5abb3fc6bec05a302ca.bundle",
+            "sha256": "4458f071b3393ba27dc528e2619a464e67c55a1fcd60cbb6184828a996135dc4",
+            "source": "work/research/jan_standing/install/applied.json"
+        },
+        {
+            "character": "c513",
+            "name": "小美人鱼",
+            "skin": "03",
+            "role": "combat_aim_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c513/00/aim_hd_d54a7fd95fb2a7e8397ce63f50ed8186.bundle",
+            "sha256": "268f9963d18381c7973c0de5f73968df6a165d572c32d47d52218d7b736615ba",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c513",
+            "name": "小美人鱼",
+            "skin": "03",
+            "role": "combat_cover_hd",
+            "group": "dp",
+            "bundle_key": "spinecombatcharactergroup(hd)_assets_spine/combat/c513/00/cover_hd_8c72e093426ed75fe49ddaad75b40db4.bundle",
+            "sha256": "21fa2b7b3885b8b7d68b328ce84ccd7dd8b59c6e168d64e5c7ec8c5022e067b0",
+            "source": "work/research/jan_combat/install/applied.json"
+        },
+        {
+            "character": "c513",
+            "name": "小美人鱼",
+            "skin": "03",
+            "role": "icon-full_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-full(hd)_assets_c513_00_7b4714745fa0fb72df415daa06a3a5c5.bundle",
+            "sha256": "e86b488382c8cc19900c198919e8ddd5cc59adb4b5610ebaf11bf4be0dbc98c3",
+            "source": "work/research/lobby_jan_icons/c513/icon-full_hd/applied.json"
+        },
+        {
+            "character": "c513",
+            "name": "小美人鱼",
+            "skin": "03",
+            "role": "icon-mini_hd",
+            "group": "dp",
+            "bundle_key": "icons-char-mi(hd)_assets_mi_c513_00_s_76dc36d62f7deae3e473f511835b9e4f.bundle",
+            "sha256": "ccb69f4c96836d720b76f3e1884ebf40fcc169393ee49d710c09b876718e95f8",
+            "source": "work/research/lobby_jan_icons/c513/icon-mini_hd/applied.json"
+        },
+        {
+            "character": "c513",
+            "name": "小美人鱼",
+            "skin": "03",
+            "role": "standing_hd",
+            "group": "dp",
+            "bundle_key": "spinestandingcharactergroup(hd)_assets_spine/standing/c513/00_hd_8eb12d0f5fddcd84174c190dcbe2d7f8.bundle",
+            "sha256": "20f466961578e73cd88ac8fa64a6019b69ec506981040948f284ce3ecd17a537",
+            "source": "work/research/jan_standing/install/applied.json"
+        }
+    ]
 }
